@@ -29,8 +29,19 @@ jobs:
       - name: Install deps
         run: pip install requests
 
-      - name: Sync feeds from dl.openwrt.ai
-        run: python3 scripts/sync.py
-
-      - name: Commit and push in batches (2 GiB push limit)
-        run: bash scripts/commit-batches.sh
+      - name: Sync feeds, commit per feed (progress survives failures)
+        run: |
+          for feed in \
+            releases/25.12/targets/ramips/mt7621/6.12.116 \
+            releases/25.12/packages/mipsel_24kc/base \
+            releases/25.12/packages/mipsel_24kc/packages \
+            releases/25.12/packages/mipsel_24kc/luci \
+            releases/25.12/packages/mipsel_24kc/routing \
+            releases/25.12/packages/mipsel_24kc/video \
+            releases/25.12/packages/mipsel_24kc/kiddin9 \
+            releases/25.12/packages/mipsel_24kc/small_flash
+          do
+            echo "### $feed"
+            python3 scripts/sync.py "$feed" || echo "WARN sync failed for $feed, continuing"
+            bash scripts/commit-batches.sh
+          done

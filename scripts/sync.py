@@ -71,7 +71,7 @@ def parse_size(s):
 
 def get(url, stream=False):
     """GET with backoff on 429/520/5xx. Returns response or None on 404."""
-    for attempt in range(10):
+    for attempt in range(6):
         try:
             r = sess().get(url, timeout=(15, 300), stream=stream)
         except requests.RequestException as e:
@@ -90,7 +90,8 @@ def get(url, stream=False):
             continue
         r.raise_for_status()
         return r
-    raise RuntimeError(f"giving up on {url}")
+    print(f"  WARN giving up on {url}, skipped (next run retries)", flush=True)
+    return None
 
 
 def crawl(feed_dir):

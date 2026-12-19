@@ -1,0 +1,36 @@
+name: sync-openwrt-feeds
+
+on:
+  schedule:
+    # 19:17 UTC = 03:17 Asia/Shanghai
+    - cron: "17 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-openwrt-feeds
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install requests
+
+      - name: Sync feeds from dl.openwrt.ai
+        run: python3 scripts/sync.py
+
+      - name: Commit and push in batches (2 GiB push limit)
+        run: bash scripts/commit-batches.sh

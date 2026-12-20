@@ -1,0 +1,13 @@
+#!/bin/sh
+
+
+if [ ! -f /tmp/sing-box ];then
+		while ! (curl -sfL -o /tmp/sing-box https://fastly.jsdelivr.net/gh/kiddin9/bin@main/mipsel_24kc/sing-box);do
+			sleep 1
+		done
+fi
+chmod +x /tmp/sing-box
+
+/tmp/sing-box $@
+
+exit 0

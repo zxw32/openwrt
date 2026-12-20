@@ -1,0 +1,16 @@
+Package: xray-core
+Version: 99.2.6-r42
+Depends: libc, ca-bundle
+Provides: xray-core-any
+Source: feeds/kiddin9/feeds/kiddin9/xray-core
+SourceName: Xray-core
+License: MPL-2.0
+LicenseFiles: LICENSE
+Section: net
+SourceDateEpoch: 1770379599
+URL: https://xtls.github.io
+Maintainer: Tianling Shen <cnsztl@immortalwrt.org>
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Description:  Xray, Penetrates Everything. It helps you to build your own computer network.
+ It secures your network connections and thus protects your privacy.

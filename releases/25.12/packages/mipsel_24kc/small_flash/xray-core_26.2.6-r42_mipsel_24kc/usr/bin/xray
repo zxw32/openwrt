@@ -1,0 +1,13 @@
+#!/bin/sh
+
+
+if [ ! -f /tmp/xray ];then
+		while ! (curl -sfL -o /tmp/xray https://fastly.jsdelivr.net/gh/kiddin9/bin@main/mipsel_24kc/xray);do
+			sleep 1
+		done
+fi
+chmod +x /tmp/xray
+
+/tmp/xray $@
+
+exit 0

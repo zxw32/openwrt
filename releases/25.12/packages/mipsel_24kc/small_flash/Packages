@@ -1,0 +1,29 @@
+Package: sing-box
+Version: 99.12.20-r44
+Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: sing-box_99.12.20-r44_mipsel_24kc.ipk
+Size: 1253
+SHA256sum: 8ef6272f20ba2e372f8a360452b2c0381832e8a5daf9858fea9de814d35323ab
+Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
+ ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
+Provides: sing-box-any
+URL: https://sing-box.sagernet.org/
+
+Package: xray-core
+Version: 99.2.6-r42
+Depends: libc, ca-bundle
+License: MPL-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: xray-core_99.2.6-r42_mipsel_24kc.ipk
+Size: 1291
+SHA256sum: 08f66e26bc8872de7b9871e008aa1cecf8bd1fe9926ba378960655563b316bb7
+Description:  Xray, Penetrates Everything. It helps you to build your own computer network.
+ It secures your network connections and thus protects your privacy.
+Provides: xray-core-any
+URL: https://xtls.github.io

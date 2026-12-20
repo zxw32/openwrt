@@ -45,9 +45,43 @@ FEED_DIRS = [
     "releases/25.12/packages/mipsel_24kc/small_flash",
 ]
 WORKERS = 4
+# Cap new downloads per feed per run so progress is committed in chunks
+# instead of being lost when a huge feed hits the job timeout. Existing
+# files are skipped, so the next run resumes where this one stopped.
+MAX_NEW_PER_FEED = int(os.environ.get("SYNC_MAX_NEW_PER_FEED", "2000"))
+# Circuit breaker: after this many consecutive 429/520/5xx responses the
+# upstream is throttling this IP; stop hammering it and let the workflow
+# commit what already downloaded. Next scheduled run retries.
+BREAKER_LIMIT = int(os.environ.get("SYNC_BREAKER_LIMIT", "24"))
+
+
+class UpstreamUnavailable(Exception):
+    """Listing/index could not be fetched completely; abort the feed
+    WITHOUT deleting or re-indexing anything (2026-12-19 lesson: a failed
+    listing must never look like 'upstream deleted everything')."""
 ROW = re.compile(r'<a href="([^"]+)"[^>]*>[^<]*</a></td><td class="size">([^<]+)</td>')
 
 _local = threading.local()
+_breaker_lock = threading.Lock()
+_breaker = {"consecutive": 0, "tripped": False}
+
+
+def _breaker_hit():
+    with _breaker_lock:
+        _breaker["consecutive"] += 1
+        if _breaker["consecutive"] >= BREAKER_LIMIT:
+            _breaker["tripped"] = True
+        return _breaker["tripped"]
+
+
+def _breaker_ok():
+    with _breaker_lock:
+        _breaker["consecutive"] = 0
+
+
+def breaker_tripped():
+    with _breaker_lock:
+        return _breaker["tripped"]
 
 
 def sess():
@@ -70,28 +104,41 @@ def parse_size(s):
 
 
 def get(url, stream=False):
-    """GET with backoff on 429/520/5xx. Returns response or None on 404."""
-    for attempt in range(6):
+    """GET with short backoff on 429/520/5xx.
+
+    Returns the response, or None ONLY on a real 404. Raises
+    UpstreamUnavailable when retries are exhausted or the circuit
+    breaker has tripped, so callers can tell "gone" from "unknown".
+    """
+    for attempt in range(3):
+        if breaker_tripped():
+            raise UpstreamUnavailable(f"circuit breaker tripped: {url}")
         try:
             r = sess().get(url, timeout=(15, 300), stream=stream)
         except requests.RequestException as e:
             print(f"  retry {url}: {e}", flush=True)
-            time.sleep(min(60, 5 * (attempt + 1)) + random.uniform(0, 3))
+            if _breaker_hit():
+                raise UpstreamUnavailable(str(e))
+            time.sleep(min(30, 5 * (attempt + 1)) + random.uniform(0, 3))
             continue
         if r.status_code == 404:
             r.close()
+            _breaker_ok()
             return None
         if r.status_code in (429, 520, 502, 503):
             wait = r.headers.get("Retry-After")
+            code = r.status_code
             r.close()
-            delay = min(int(wait), 120) if wait and wait.isdigit() else min(120, 10 * (attempt + 1))
-            print(f"  {r.status_code} {url}, wait {delay}s", flush=True)
+            if _breaker_hit():
+                raise UpstreamUnavailable(f"{code} {url} (breaker)")
+            delay = min(int(wait), 60) if wait and wait.isdigit() else min(60, 10 * (attempt + 1))
+            print(f"  {code} {url}, wait {delay}s", flush=True)
             time.sleep(delay + random.uniform(0, 5))
             continue
         r.raise_for_status()
+        _breaker_ok()
         return r
-    print(f"  WARN giving up on {url}, skipped (next run retries)", flush=True)
-    return None
+    raise UpstreamUnavailable(f"giving up on {url}")
 
 
 def crawl(feed_dir):
@@ -100,10 +147,9 @@ def crawl(feed_dir):
     stack = [feed_dir + "/"]
     while stack:
         path = stack.pop()
-        r = get(BASE + path)
+        r = get(BASE + path)  # raises UpstreamUnavailable if unknown
         if r is None:
-            print(f"  WARN listing 404: {path}", flush=True)
-            continue
+            raise UpstreamUnavailable(f"listing 404: {path}")
         html = r.text
         r.close()
         for href, size in ROW.findall(html):
@@ -115,6 +161,8 @@ def crawl(feed_dir):
                 stack.append(rel)
             else:
                 files[rel] = parse_size(size)
+    if not files:
+        raise UpstreamUnavailable(f"empty listing for {feed_dir}")
     return files
 
 
@@ -147,17 +195,32 @@ def sha256_of(path):
 def download(path):
     dest = path
     os.makedirs(os.path.dirname(dest), exist_ok=True)
-    r = get(BASE + path, stream=True)
-    if r is None:
-        return path, "404"
     tmp = dest + ".part"
-    with open(tmp, "wb") as f:
-        for chunk in r.iter_content(262144):
-            f.write(chunk)
-    r.close()
+    try:
+        r = get(BASE + path, stream=True)
+        if r is None:
+            return path, "404"
+        with open(tmp, "wb") as f:
+            for chunk in r.iter_content(262144):
+                f.write(chunk)
+        r.close()
+    except UpstreamUnavailable:
+        _remove_quietly(tmp)
+        return path, "throttled"
+    except Exception as e:  # stream reset etc: skip file, keep the feed
+        print(f"  WARN download failed {path}: {e}", flush=True)
+        _remove_quietly(tmp)
+        return path, "failed"
     os.replace(tmp, dest)
     time.sleep(random.uniform(0.05, 0.3))
     return path, "ok"
+
+
+def _remove_quietly(path):
+    try:
+        os.remove(path)
+    except OSError:
+        pass
 
 
 def ipk_control(path):
@@ -246,28 +309,50 @@ def sync_feed(feed_dir):
                 continue
         to_fetch.append(path)
 
-    print(f"  to download: {len(to_fetch)}", flush=True)
+    partial = len(to_fetch) > MAX_NEW_PER_FEED
+    if partial:
+        print(f"  to download: {len(to_fetch)}, capping this run at "
+              f"{MAX_NEW_PER_FEED} (rest next run)", flush=True)
+        to_fetch = to_fetch[:MAX_NEW_PER_FEED]
+    else:
+        print(f"  to download: {len(to_fetch)}", flush=True)
     failed = []
+    throttled = 0
     with ThreadPoolExecutor(max_workers=WORKERS) as ex:
         futs = {ex.submit(download, p): p for p in to_fetch}
         done = 0
         for fut in as_completed(futs):
             done += 1
             path, status = fut.result()
-            if status != "ok":
+            if status == "throttled":
+                throttled += 1
+            elif status != "ok":
                 failed.append(path)
             if done % 500 == 0:
                 print(f"  downloaded {done}/{len(to_fetch)}", flush=True)
     if failed:
-        print(f"  WARN {len(failed)} files 404 upstream, skipped: {failed[:5]}",
+        print(f"  WARN {len(failed)} files failed/404, skipped: {failed[:5]}",
               flush=True)
+    if throttled:
+        print(f"  WARN {throttled} files throttled by upstream, "
+              "deferred to next run", flush=True)
+
+    if partial or throttled:
+        # Incomplete sync: keep every local file, only refresh the index
+        # from what is actually present, and let the workflow commit.
+        regen_index(feed_dir, upstream_entries)
+        return "partial"
 
     # Delete local files upstream no longer lists (keep generated index).
+    # Only reached with a complete listing and a complete download pass.
     removed = 0
     for root, _dirs, names in os.walk(feed_dir):
         for name in names:
             path = os.path.join(root, name)
             if name in ("Packages", "Packages.gz") and root == feed_dir:
+                continue
+            if name.endswith(".part"):
+                os.remove(path)
                 continue
             if path not in listing:
                 os.remove(path)
@@ -276,14 +361,24 @@ def sync_feed(feed_dir):
         print(f"  removed stale local files: {removed}", flush=True)
 
     regen_index(feed_dir, upstream_entries)
+    return "ok"
 
 
 def main():
     feeds = sys.argv[1:] or FEED_DIRS
+    status = 0
     for feed_dir in feeds:
-        sync_feed(feed_dir)
-    print("SYNC DONE", flush=True)
+        try:
+            if sync_feed(feed_dir) == "partial":
+                status = max(status, 3)
+        except UpstreamUnavailable as e:
+            # Nothing in this feed was deleted or re-indexed.
+            print(f"  SKIP {feed_dir}: {e}", flush=True)
+            status = max(status, 3)
+    print("SYNC DONE" if status == 0 else "SYNC PARTIAL (progress kept)",
+          flush=True)
+    return status
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

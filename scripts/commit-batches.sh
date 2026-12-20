@@ -10,7 +10,7 @@ git config user.email "openwrt-sync@users.noreply.github.com"
 
 # All changed/untracked/deleted paths, NUL-separated.
 mapfile -d '' -t paths < <(
-  { git diff --name-only -z; git ls-files --others --exclude-standard -z; } | sort -zu
+  { git diff --name-only -z; git ls-files --others --exclude-standard -z; } | grep -zv '\.part$' | sort -zu
 )
 if [ "${#paths[@]}" -eq 0 ]; then
   echo "no changes"

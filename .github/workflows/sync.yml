@@ -31,15 +31,18 @@ jobs:
 
       - name: Sync feeds, commit per feed (progress survives failures)
         run: |
+          # Small feeds first, biggest (luci/packages) last: if upstream
+          # throttles mid-run, the small feeds are already committed and
+          # the big ones resume next run (per-feed download cap in sync.py).
           for feed in \
-            releases/25.12/targets/ramips/mt7621/6.12.116 \
-            releases/25.12/packages/mipsel_24kc/base \
-            releases/25.12/packages/mipsel_24kc/packages \
-            releases/25.12/packages/mipsel_24kc/luci \
             releases/25.12/packages/mipsel_24kc/routing \
             releases/25.12/packages/mipsel_24kc/video \
+            releases/25.12/packages/mipsel_24kc/small_flash \
             releases/25.12/packages/mipsel_24kc/kiddin9 \
-            releases/25.12/packages/mipsel_24kc/small_flash
+            releases/25.12/packages/mipsel_24kc/base \
+            releases/25.12/targets/ramips/mt7621/6.12.116 \
+            releases/25.12/packages/mipsel_24kc/luci \
+            releases/25.12/packages/mipsel_24kc/packages
           do
             echo "### $feed"
             python3 scripts/sync.py "$feed" || echo "WARN sync failed for $feed, continuing"

@@ -1,0 +1,653 @@
+Package: cage
+Version: 0.2.0
+Depends: libc, wlroots, xkeyboard-config
+License: MIT
+Section: frameworks
+Architecture: mipsel_24kc
+Installed-Size: 40960
+Filename: cage_0.2.0_mipsel_24kc.ipk
+Size: 14830
+SHA256sum: ba351c8f6ea9963045b24b61baf2f790c345fa9a1436bd6973911b92b3399e64
+Description:  This is Cage, a Wayland kiosk. A kiosk runs a single, maximized application.
+Provides: cage-any
+URL: https://wayland.freedesktop.org/
+
+Package: fribidi
+Version: 1.0.16-r1
+Depends: libc
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 112640
+Filename: fribidi_1.0.16-r1_mipsel_24kc.ipk
+Size: 18584
+SHA256sum: 588065a4a7adecfe097cd07c56ed6347e09faedcf50d38953917f90b05c4fdbc
+Description:  fribidi
+Provides: fribidi-any
+URL: https://github.com/fribidi/fribidi
+
+Package: harfbuzz
+Version: 11.2.1-r1
+Depends: glib2, icu78, libc, libcairo, libfreetype
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 1638400
+Filename: harfbuzz_11.2.1-r1_mipsel_24kc.ipk
+Size: 781247
+SHA256sum: 5457ed811dd095d8544f0a728fe1f0177951bd84281160f61e8d81a41879938f
+Description:  hafbuzz
+Provides: harfbuzz-any
+URL: http://www.harfbuzz.org/
+
+Package: kmscube
+Version: 2024.11.06~311eaaaa-r1
+Depends: glib2, gstreamer1-plugins-base, libc, libgst1allocators, libgst1app, libgst1video, libgstreamer1, libmesa, libpng
+License: MIT
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 1556480
+Filename: kmscube_2024.11.06~311eaaaa-r1_mipsel_24kc.ipk
+Size: 92952
+SHA256sum: 0e13326088162b998b438b2c972cebdc105af1a02b47c6361418004148ce7cdf
+Description:  kmscube KMS/DRM/EGL example
+Provides: kmscube-any
+URL: https://www.mesa3d.org
+
+Package: libcairo
+Version: 1.18.4-r1
+Depends: fontconfig, glib2, libc, libfreetype, libjpeg, liblzo2, libmesa, libpng, pixman, zlib
+License: LGPL-2.1-or-later MPL-1.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 1064960
+Filename: libcairo_1.18.4-r1_mipsel_24kc.ipk
+Size: 534266
+SHA256sum: 5220d713c83f48e9fc665a7a9e15bee8b09cde068e1a3ae4bc87d3a2bd3333f2
+Description:  Cairo is a 2D graphics library with support for multiple output devices.
+Provides: libcairo-any
+URL: https://cairo.freedesktop.org/
+
+Package: libclang-cpp
+Version: 21.1.3
+Depends: libatomic1, libc, libstdcpp6
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 70410240
+Filename: libclang-cpp_21.1.3_mipsel_24kc.ipk
+Size: 27493697
+SHA256sum: e0aa961916cbce97897f08389d6ca7bc3776abde4525d2d28c199c6615db7964
+Description:  LLVM Clang C++ library
+Provides: libclang-cpp-any
+URL: https://llvm.org/
+
+Package: libclang
+Version: 21.1.3
+Depends: libatomic1, libc, libstdcpp6
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 62402560
+Filename: libclang_21.1.3_mipsel_24kc.ipk
+Size: 20711316
+SHA256sum: 019aa5d55f9fd0cc29885d3f76c65214a2a9bdde8c2ff551ddac673a2346f34d
+Description:  LLVM Clang library
+Provides: libclang-any
+URL: https://llvm.org/
+
+Package: libdisplay-info
+Version: 0.2.0-r1
+Depends: edid-decode, libc
+License: MIT
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 245760
+Filename: libdisplay-info_0.2.0-r1_mipsel_24kc.ipk
+Size: 78489
+SHA256sum: a6a21b3402ba211e9c8e2c464b835fdcd6b3d188fcea1c591e00bda75dc17145
+Description:  EDID and DisplayID library for use with compositors.
+Provides: libdisplay-info-any
+URL: https://gitlab.freedesktop.org/emersion/libdisplay-info
+
+Package: libdouble-conversion
+Version: 3.3.1-r1
+Depends: libc, libstdcpp6
+License: BSD-3c
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 51200
+Filename: libdouble-conversion_3.3.1-r1_mipsel_24kc.ipk
+Size: 24191
+SHA256sum: eb9109189fc05ae514b78f6c31d4d6aa3f8de048b7b7bc08a70bfb19a80b77a5
+Description:  double-conversion provides binary-decimal and decimal-binary routines for IEEE doubles. The library consists of efficient conversion routines that have been extracted from the V8 JavaScript engine. The code has been refactored and improved so that it can be used more easily in other projects.
+Provides: libdouble-conversion-any
+URL: https://github.com/google/double-conversion
+
+Package: libepoxy
+Version: 1.5.10-r1
+Depends: libc, libmesa
+License: MIT
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 706560
+Filename: libepoxy_1.5.10-r1_mipsel_24kc.ipk
+Size: 177108
+SHA256sum: 45bc44cf69e5aa5a2da0c2067522fdee111dec97cd8f90086f6c7713c530a10f
+Description:  Epoxy is a library for handling OpenGL function pointer management for you.
+Provides: libepoxy-any
+URL: https://github.com/anholt/libepoxy
+
+Package: libgdk-pixbuf
+Version: 2.42.12-r1
+Depends: giflib, libc, libjpeg, libpng, libtiff6, shared-mime-info
+License: LGPL-2.1-or-later
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 174080
+Filename: libgdk-pixbuf_2.42.12-r1_mipsel_24kc.ipk
+Size: 69197
+SHA256sum: f8637ea41eb5581e245496e012b711f80a902cc0423efeb9904c7ee7a712dc77
+Description:  GdkPixbuf is a library that loads image data in various formats and stores it as linear buffers in memory.
+Provides: libgdk-pixbuf-any
+URL: http://www.gtk.org/
+
+Package: libglm
+Version: 1.0.1-r1
+Depends: libc, libstdcpp6
+License: MIT
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 450560
+Filename: libglm_1.0.1-r1_mipsel_24kc.ipk
+Size: 80590
+SHA256sum: 51001d05751200097e1865aaba68babe0156d9abacd5904ae11a6aa261c1f5d6
+Description:  OpenGL Mathematics (GLM) is a header only C++ mathematics library for graphics software based on the OpenGL Shading Language (GLSL) specifications.
+Provides: libglm-any
+URL: https://github.com/g-truc/glm
+
+Package: libgraphene
+Version: 2025.01.23~47b503d6-r1
+Depends: glib2, libc
+License: MIT
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 368640
+Filename: libgraphene_2025.01.23~47b503d6-r1_mipsel_24kc.ipk
+Size: 137330
+SHA256sum: b949fd53efe71b5aca699c0515f35d11a60fc44f2f82e430fc55dc0cead93650
+Description:  A thin layer of types for graphic libraries
+Provides: libgraphene-any
+URL: https://github.com/ebassi/graphene
+
+Package: libgtk-demos
+Version: 4.18.6-r1
+Depends: libc, libgtk
+License: LGPL-2.1-or-later
+Section: frameworks
+Architecture: mipsel_24kc
+Installed-Size: 14090240
+Filename: libgtk-demos_4.18.6-r1_mipsel_24kc.ipk
+Size: 8874421
+SHA256sum: 4fb30bbca9763d3dcc0d8fda81a91100ae459669c82fa4479ff4b7ed6db80928
+Description:  The GTK Project - A free and open-source cross-platform widget toolkit Demo programs which come with the GTK library.
+Provides: libgtk-demos-any
+URL: http://www.gtk.org/
+
+Package: libgtk-utils
+Version: 4.18.6-r1
+Depends: libc, libgtk
+License: LGPL-2.1-or-later
+Section: frameworks
+Architecture: mipsel_24kc
+Installed-Size: 9277440
+Filename: libgtk-utils_4.18.6-r1_mipsel_24kc.ipk
+Size: 3918201
+SHA256sum: 31d817bdd6282f46518f93589986c1b7ee5a369f3a31bb80d9e10129df74344a
+Description:  The GTK Project - A free and open-source cross-platform widget toolkit Utility programs which come with the GTK library.
+Provides: libgtk-utils-any
+URL: http://www.gtk.org/
+
+Package: libgtk
+Version: 4.18.6-r1
+Depends: fribidi, glib2, harfbuzz, libc, libcairo, libepoxy, libgdk-pixbuf, libgraphene, libgst1player, libgstreamer1, libpango, libxkbcommon
+License: LGPL-2.1-or-later
+Section: frameworks
+Architecture: mipsel_24kc
+Installed-Size: 7925760
+Filename: libgtk_4.18.6-r1_mipsel_24kc.ipk
+Size: 2850768
+SHA256sum: 7c7f1ede0b8ced714646a1b2c3c52636d5009da90f7a6b85c835b4bfda77b6cf
+Description:  The GTK Project - A free and open-source cross-platform widget toolkit Shared library and basic files needed at runtime.
+Provides: libgtk-any
+URL: http://www.gtk.org/
+
+Package: liblto
+Version: 21.1.3
+Depends: libatomic1, libc, libstdcpp6
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 48353280
+Filename: liblto_21.1.3_mipsel_24kc.ipk
+Size: 15650280
+SHA256sum: 65c460e1d0f50422c12c9a5d9f01654491a4da4a62e79bac8c2ea9852c22611c
+Description:  LLVM LTO library
+Provides: liblto-any
+URL: https://llvm.org/
+
+Package: libmesa-amd
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libdrm-amdgpu, libdrm-radeon, libelf1, libsensors5, libstdcpp6, libwayland, libzstd, wayland-protocols, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 66078720
+Filename: libmesa-amd_25.2.4-r2_mipsel_24kc.ipk
+Size: 20866663
+SHA256sum: e9aa5a89f9d06f3e255428ae76af3890b19733750b04f10b73029398f80b076f
+Description:  A collection of drivers for AMD Radeon dedicated GPUs. AMD R300 The R300 driver supports AMD's Radeon R300 GPU series. AMD R600 The R600 driver supports AMD's Radeon HD 2000 GPU series. It's officially supported by AMD. AMD RadeonSI The RadeonSI OpenGL driver supports AMD's Southern Island GPUs and later. It's officially supported by AMD.
+Provides: libmesa, libmesa-amd-any
+URL: https://www.mesa3d.org
+
+Package: libmesa-etnaviv
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libdrm-etnaviv, libsensors5, libstdcpp6, libwayland, libzstd, wayland-protocols, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 38072320
+Filename: libmesa-etnaviv_25.2.4-r2_mipsel_24kc.ipk
+Size: 14804976
+SHA256sum: 890848ca45b48fd9aee1ef0448aac012334a7c7c3662b2ff3e7ecc90281e7f38
+Description:  The Etnaviv driver supports the Vivante GCxxx series of embedded GPUs. It's a reverse-engineered, community-developed driver, and is not endorsed by Vivante.
+Provides: libmesa, libmesa-etnaviv-any
+URL: https://www.mesa3d.org
+
+Package: libmesa-llvmpipe
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libsensors5, libstdcpp6, libwayland, libzstd, wayland-protocols, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 38225920
+Filename: libmesa-llvmpipe_25.2.4-r2_mipsel_24kc.ipk
+Size: 14907946
+SHA256sum: 8ed556b8fc46a4da581a01f19b4f9c446293d0432e39d65bb5a436221becaa2b
+Description:  The Gallium LLVMpipe driver is a software rasterizer that uses LLVM to do runtime code generation. Shaders, point/line/triangle rasterization and vertex processing are implemented with LLVM IR which is translated to native CPU machine code. Also, the driver is multithreaded to take advantage of multiple CPU cores (up to 32 at this time). It's the fastest software rasterizer for Mesa.
+Provides: libmesa, libmesa-llvmpipe-any
+URL: https://www.mesa3d.org
+
+Package: libmesa-nouveau
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libdrm-nouveau, libsensors5, libstdcpp6, libwayland, libzstd, wayland-protocols, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 40970240
+Filename: libmesa-nouveau_25.2.4-r2_mipsel_24kc.ipk
+Size: 15685195
+SHA256sum: a407edd39d53f8aa06f486fc8b83f7f18b53e2e7f5cdf71fcf8ebf5981258a5b
+Description:  The Nouveau drivers supports a large set of NVIDIA chips, ranging from NV04 found in the Riva TNT card to NVF0 found in the GeForce GTX 780. It's a reverse-engineered, community-developed driver, and is not endorsed by NVIDIA.
+Provides: libmesa, libmesa-nouveau-any
+URL: https://www.mesa3d.org
+
+Package: libmesa-softpipe
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libsensors5, libstdcpp6, libwayland, libzstd, wayland-protocols, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 37877760
+Filename: libmesa-softpipe_25.2.4-r2_mipsel_24kc.ipk
+Size: 14721342
+SHA256sum: 3331d85d0802b02c74c053b94cce96c4aea2095b76e9b7598bf46d6f59b6f482
+Description:  The Softpipe driver is a reference software rasterizer; it's slow but accurate. It's mostly useful for testing, and on systems that lack support for LLVM.
+Provides: libmesa, libmesa-softpipe-any
+URL: https://www.mesa3d.org
+
+Package: libmesa-virgl
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libsensors5, libstdcpp6, libwayland, libzstd, wayland-protocols, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 37949440
+Filename: libmesa-virgl_25.2.4-r2_mipsel_24kc.ipk
+Size: 14769823
+SHA256sum: fa6ef10ffbc815dff15254aae472a5ac437c5667b807d786edf8856765ab5a86
+Description:  VirGL is a virtual 3D GPU for use inside QEMU virtual machines, that allows the guest operating system to use the capabilities of the host GPU to accelerate 3D rendering. The plan is to have a guest GPU that is fully independent of the host GPU.
+Provides: libmesa, libmesa-virgl-any
+URL: https://www.mesa3d.org
+
+Package: libmesa-zink
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libsensors5, libstdcpp6, libwayland, libzstd, wayland-protocols, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 39127040
+Filename: libmesa-zink_25.2.4-r2_mipsel_24kc.ipk
+Size: 15255909
+SHA256sum: 2f2374178b3247953acee6b09fcf93484d1629056d2146554de718e69ae5b43d
+Description:  The Zink driver is a Gallium driver that emits Vulkan API calls instead of targeting a specific GPU architecture. This can be used to get full desktop OpenGL support on devices that only support Vulkan.
+Provides: libmesa, libmesa-zink-any
+URL: https://www.mesa3d.org
+
+Package: libpango
+Version: 1.56.3-r1
+Depends: fribidi, glib2, harfbuzz, libc, libcairo
+License: LGPL-2.0-or-later
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 450560
+Filename: libpango_1.56.3-r1_mipsel_24kc.ipk
+Size: 202367
+SHA256sum: 13415dc3d132bcf64512e701add2ecf77b35849a6422a6d3701a87b3aaa93aed
+Description:  libpango
+Provides: libpango-any
+URL: https://www.pango.org/
+
+Package: libremarks
+Version: 21.1.3
+Depends: libatomic1, libc, libstdcpp6
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: libremarks_21.1.3_mipsel_24kc.ipk
+Size: 1691
+SHA256sum: 4c2717db5068a7672116f0193c1f57363dbc96f7f1a2a4e925b11d29d3c3bf65
+Description:  LLVM diagnostic remarks library
+Provides: libremarks-any
+URL: https://llvm.org/
+
+Package: libsdl2-mixer
+Version: 2.8.1-r1
+Depends: libc, libfluidsynth, libopusfile, libsdl2, libwavpack, libxmp
+License: BSD-3c
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 256000
+Filename: libsdl2-mixer_2.8.1-r1_mipsel_24kc.ipk
+Size: 128664
+SHA256sum: 4edcba7c8125f1995740c6deb9983945cdd836cec8f92614b9a8670723b93f34
+Description:  SDL Audio Mixer library
+Provides: libsdl2-mixer-any
+URL: https://www.libsdl.org/
+
+Package: libsdl2-tests
+Version: 2.32.8-r1
+Depends: libc, libsdl2
+License: BSD-3c
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 71895040
+Filename: libsdl2-tests_2.32.8-r1_mipsel_24kc.ipk
+Size: 29822735
+SHA256sum: 6f701958eac5e9686a3375ba711b484be8171fa46426a53f73199e467856c1a6
+Description:  Various test programs to validate SDL is working correctly, and some benchmarks.
+Provides: libsdl2-tests-any
+URL: https://www.libsdl.org
+
+Package: libsdl2
+Version: 2.32.8-r1
+Depends: alsa-lib, libc, libmesa, libsamplerate, libstdcpp6, libudev-zero, libwayland, pulseaudio, wayland-protocols
+License: BSD-3c
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 1269760
+Filename: libsdl2_2.32.8-r1_mipsel_24kc.ipk
+Size: 502062
+SHA256sum: f5ad10815109d914ef127b0b41ecdc3ea7e1914609c05de4ace31d77823ddda2
+Description:  Simple DirectMedia Layer is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D.
+Provides: libsdl2-any
+URL: https://www.libsdl.org
+
+Package: libseat
+Version: 0.9.1-r2
+Depends: libc
+License: MIT
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 20480
+Filename: libseat_0.9.1-r2_mipsel_24kc.ipk
+Size: 8486
+SHA256sum: 7ef2ceb5953a4d1e1191a9e7de4b1e4cc3f91cbde44870c50055a160d002d7f8
+Description:  A universal seat management library.
+Provides: libseat-any
+URL: https://git.sr.ht/~kennylevinsen/seatd
+
+Package: libva
+Version: 2.22.0-r1
+Depends: libc, libdrm, libwayland
+License: MIT
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 194560
+Filename: libva_2.22.0-r1_mipsel_24kc.ipk
+Size: 62766
+SHA256sum: 3ea5e79cf974301e7a8d83054f2becae113437ed771428cae22d8146d2835e59
+Description:  Libva is an implementation for VA-API (Video Acceleration API) VA-API is an open-source library and API specification, which provides access to graphics hardware acceleration capabilities for video processing. It consists of a main library and driver-specific acceleration backends for each supported hardware vendor.
+Provides: libva-any
+URL: https://intel.github.io/libva/
+
+Package: libvulkan-imagination
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libexpat, libstdcpp6, libudev, libwayland, libzstd, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 13854720
+Filename: libvulkan-imagination_25.2.4-r2_mipsel_24kc.ipk
+Size: 1628210
+SHA256sum: 8529b662623acd1fae490e04b3f7826156d4e0d0db9df5a6e292b11b625f434f
+Description:  PowerVR is a Vulkan driver for Imagination Technologies PowerVR GPUs, starting with those based on the Rogue architecture. The driver is not yet fully conformant so it requires exporting PVR_I_WANT_A_BROKEN_VULKAN_DRIVER=1 to the environment before running any Vulkan content. The following hardware is currently in active development: Product Series B.V.N.C Vulkan Conformant GX6250 Series 6XT 4.40.2.51 1.0 No AXE-1-16M A-Series 33.15.11.3 1.0 No BXS-4-64 B-Series 36.53.104.796 1.0 No
+Provides: libvulkan-imagination-any
+URL: https://www.mesa3d.org
+
+Package: libvulkan-lvp
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm, libstdcpp6, libudev, libwayland, libzstd, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 42557440
+Filename: libvulkan-lvp_25.2.4-r2_mipsel_24kc.ipk
+Size: 16344163
+SHA256sum: e9194824a08c6038e50150c9d4a193508a9e168000afbaa07000c0d7d13ec580
+Description:  The Vulkan LLVMpipe driver is a software rasterizer that uses LLVM to do runtime code generation.
+Provides: libvulkan-lvp-any
+URL: https://www.mesa3d.org
+
+Package: libvulkan-radeon
+Version: 25.2.4-r2
+Depends: libatomic1, libc, libdrm-amdgpu, libelf1, libexpat, libstdcpp6, libudev, libwayland, libzstd, zlib
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 49776640
+Filename: libvulkan-radeon_25.2.4-r2_mipsel_24kc.ipk
+Size: 13604481
+SHA256sum: 80ff023dad874b2c852733015015e4ef8cdad869de339ae2095887d6227892b5
+Description:  RADV is a Vulkan driver for AMD GCN/RDNA GPUs.
+Provides: libvulkan-radeon-any
+URL: https://www.mesa3d.org
+
+Package: libwayland
+Version: 1.23.0-r1
+Depends: libc, libexpat, libffi
+License: MIT
+Section: frameworks
+Architecture: mipsel_24kc
+Installed-Size: 133120
+Filename: libwayland_1.23.0-r1_mipsel_24kc.ipk
+Size: 50258
+SHA256sum: a7c39af2f24d8ae465583e69b19ca5b97e9e9610bbd7a9dd8af6e045ab1d3f01
+Description:  wayland
+Provides: libwayland-any
+URL: https://wayland.freedesktop.org/
+
+Package: libwpe
+Version: 1.16.3-r1
+Depends: libc, libstdcpp6, libxkbcommon
+License: BSD-2-clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 40960
+Filename: libwpe_1.16.3-r1_mipsel_24kc.ipk
+Size: 13291
+SHA256sum: badb7a4ecc92f56482246e8404e40eb604d52df599da789f46a456177670a91e
+Description:  An Open Source WebKit port for Linux-based embedded devices designed with flexibility and hardware acceleration in mind, leveraging common 3D graphics APIs for best performance.
+Provides: libwpe-any
+URL: https://wpewebkit.org/
+
+Package: libxkbcommon
+Version: 1.10.0-r2
+Depends: libc, libwayland, libxml2-16, wayland-protocols
+License: BSD-3-Clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 430080
+Filename: libxkbcommon_1.10.0-r2_mipsel_24kc.ipk
+Size: 167831
+SHA256sum: af15a055488728537ffec07e96ef03c119a20e04e33e991cd02fc676f96c216a
+Description:  libxkbcommon
+Provides: libxkbcommon-any
+URL: https://xkbcommon.org/
+
+Package: libzmusic
+Version: 1.1.14-r1
+Depends: alsa-lib, glib2, libc, libsndfile, libstdcpp6
+License: GPL-3.0
+Section: games
+Architecture: mipsel_24kc
+Installed-Size: 2734080
+Filename: libzmusic_1.1.14-r1_mipsel_24kc.ipk
+Size: 1271996
+SHA256sum: b13f40261fde06ff7a150dd79037f270b474ebc6ef79301c61db18348af32f98
+Description:  GZDoom's music system as a standalone library
+Provides: libzmusic-any
+URL: https://zdoom.org/
+
+Package: sdl2-doom
+Version: 2024.05.31~fbbfb86b-r1
+Depends: libc, libsdl2, libsdl2-mixer, libstdcpp6
+License: GPL-2.0-or-later
+Section: games
+Architecture: mipsel_24kc
+Installed-Size: 296960
+Filename: sdl2-doom_2024.05.31~fbbfb86b-r1_mipsel_24kc.ipk
+Size: 156049
+SHA256sum: e8070da2c593ebf193f13436e4babfc6328b47687f0456dbe5137646d1fe5f43
+Description:  This is a source port of the ID Software source release of DOOM. Using low-resolution software rendering designed in 1993 by idSoftware for (from today's perspective) very slow CPUs it runs with good performance even on low-end devices.
+Provides: sdl2-doom-any
+URL: https://github.com/AlexOberhofer/sdl2-doom
+
+Package: seatd
+Version: 0.9.1-r2
+Depends: libc, libseat
+License: MIT
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: seatd_0.9.1-r2_mipsel_24kc.ipk
+Size: 13095
+SHA256sum: 9ae22eff695d9391d7830488972f6028aa47ef1920f6efa1a6fa824b6f41bbab
+Description:  A minimal seat management daemon.
+Provides: seatd-any
+URL: https://git.sr.ht/~kennylevinsen/seatd
+
+Package: vulkan-loader
+Version: 1.4.328
+Depends: libc
+License: Apache-2.0
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 440320
+Filename: vulkan-loader_1.4.328_mipsel_24kc.ipk
+Size: 118216
+SHA256sum: 9b6815feb4e2d02caab9122182e31f6b44329d1dfa5523d870fabfce15c9dce2
+Description:  This project provides the Khronos official Vulkan Loader.
+Provides: vulkan-loader-any
+URL: https://github.com/KhronosGroup/Vulkan-Loader
+
+Package: wayland-info
+Version: 1.2.0-r1
+Depends: libc, libdrm, libwayland, wayland-protocols
+License: MIT
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: wayland-info_1.2.0-r1_mipsel_24kc.ipk
+Size: 9709
+SHA256sum: 805c9daf44fd1f236672d70c95190945bb31ddd61c8408f5cbc9c9156ef9d283
+Description:  wayland-utils
+Provides: wayland-info-any
+URL: https://wayland.freedesktop.org/
+
+Package: wayland-protocols
+Version: 1.45-r1
+Depends: libc
+License: MIT
+Section: frameworks
+Architecture: all
+Installed-Size: 931840
+Filename: wayland-protocols_1.45-r1_all.ipk
+Size: 171340
+SHA256sum: 4e9a96bab596d6fe412680c824c9f694ce96ffd75d20ebbc73c8622c6a8e4105
+Description:  wayland-protocols
+Provides: wayland-protocols-any
+URL: https://wayland.freedesktop.org/
+
+Package: wayland-scanner
+Version: 1.23.0-r1
+Depends: libc, libexpat, libxml2-16
+License: MIT
+Section: frameworks
+Architecture: mipsel_24kc
+Installed-Size: 40960
+Filename: wayland-scanner_1.23.0-r1_mipsel_24kc.ipk
+Size: 13271
+SHA256sum: 0caa080546eb49306b23d88dd9d77d7eec33b0fbac1b43cc27fb4231edb54770
+Description:  wayland
+Provides: wayland-scanner-any
+URL: https://wayland.freedesktop.org/
+
+Package: weston
+Version: 14.0.2-r2
+Depends: gstreamer1-plugins-base, libc, libcairo, libdisplay-info, libevdev, libgst1allocators, libgst1app, libgst1video, libgstreamer1, libinput, libmesa, libpango, libseat, libwayland, libwebp, libxkbcommon, pixman, seatd, wayland-protocols, xkeyboard-config
+License: MIT
+Section: frameworks
+Architecture: mipsel_24kc
+Installed-Size: 3635200
+Filename: weston_14.0.2-r2_mipsel_24kc.ipk
+Size: 1834970
+SHA256sum: afbec370df7e6f026afad52908519fcc94b155029ef276a167c3b3f787d0ac52
+Description:  weston
+Provides: weston-any
+URL: https://wayland.freedesktop.org/
+
+Package: wlroots
+Version: 0.18.2
+Depends: libc, libdisplay-info, libdrm, libinput, libmesa, libseat, libudev, libwayland, libxkbcommon, pixman, xkeyboard-config
+License: MIT
+Section: frameworks
+Architecture: mipsel_24kc
+Installed-Size: 716800
+Filename: wlroots_0.18.2_mipsel_24kc.ipk
+Size: 289937
+SHA256sum: ace588c128f1a5701cf85fefbafd898a08e375ece3966a6d332311486d629023
+Description:  Pluggable, composable, unopinionated modules for building a Wayland compositor; or about 60,000 lines of code you were going to write anyway.
+Provides: wlroots-any
+URL: https://gitlab.freedesktop.org/wlroots/wlroots
+
+Package: wpebackend-fdo
+Version: 1.16.0-r1
+Depends: glib2, libc, libepoxy, libstdcpp6, libwayland, libwpe
+License: BSD-2-clause
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 61440
+Filename: wpebackend-fdo_1.16.0-r1_mipsel_24kc.ipk
+Size: 24033
+SHA256sum: 8c9e107ba797e9dcf05cdcf69579ba5bcf3cf236ad39ca572a736db3c64aa39b
+Description:  An Open Source WebKit port for Linux-based embedded devices designed with flexibility and hardware acceleration in mind, leveraging common 3D graphics APIs for best performance.
+Provides: wpebackend-fdo-any
+URL: https://wpewebkit.org/

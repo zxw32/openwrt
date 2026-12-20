@@ -546,15 +546,15 @@ Provides: aihelper-any
 URL: https://github.com/Carseason/openwrt-packages
 
 Package: airconnect
-Version: 1.12.8-r14
+Version: 1.12.8-r15
 Depends: libc, libpthread, libopenssl3, libupnp, libflac, shine, jansson4
 License: MIT
 Section: multimedia
 Architecture: mipsel_24kc
 Installed-Size: 266240
-Filename: airconnect_1.12.8-r14_mipsel_24kc.ipk
-Size: 128660
-SHA256sum: bae28e51715684cea2a7051819267db35d36f04486f07cb009f35e1103759401
+Filename: airconnect_1.12.8-r15_mipsel_24kc.ipk
+Size: 128683
+SHA256sum: 1c911d719389f6f08862622e50b930298a8a4989b7f8a4c05b68ba5e266c97b1
 Description:  AirConnect enables AirPlay streaming to UPnP/Sonos and Chromecast devices.
 Provides: airconnect-any
 URL: https://github.com/philippe44/AirConnect
@@ -947,15 +947,15 @@ Provides: chinadns-ng-any
 URL: https://github.com/zfl9/chinadns-ng
 
 Package: clashoo
-Version: 2026.12.14.1.19.35-r48
-Depends: libc, ca-bundle, curl, yq, firewall4, ip-full, coreutils-nohup, coreutils-timeout, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, unzip
+Version: 2026.12.20.1.19.35-r49
+Depends: libc, ca-bundle, curl, yq, firewall4, ucode, ucode-mod-fs, ucode-mod-uci, ip-full, coreutils-nohup, coreutils-timeout, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, unzip
 License: GPL3.0+
 Section: net
 Architecture: mipsel_24kc
-Installed-Size: 63989760
-Filename: clashoo_2026.12.14.1.19.35-r48_mipsel_24kc.ipk
-Size: 21083517
-SHA256sum: 1074d9977d8eaa16ca5e51b20ef18d8a691a85bad9a08516c7ba921714a4a98e
+Installed-Size: 63979520
+Filename: clashoo_2026.12.20.1.19.35-r49_mipsel_24kc.ipk
+Size: 21073615
+SHA256sum: f7f979163f5dbfb955eaaa2ed3443d9f4ec15ec5743b8844c4ad018276ac7549
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 Provides: clashoo-any, mihomo, clash-meta
 
@@ -1439,29 +1439,29 @@ Provides: dogcom-any
 URL: https://github.com/mchome/dogcom
 
 Package: doti-kids-router-updater
-Version: 2.1.1-r7
+Version: 2.1.1-r8
 Depends: libc, ucode, ucode-mod-fs, uclient-fetch, ca-bundle, usign
 License: Apache-2.0
 Section: net
 Architecture: all
 Installed-Size: 81920
-Filename: doti-kids-router-updater_2.1.1-r7_all.ipk
-Size: 26613
-SHA256sum: b6983d30ce5d20c4232f8c1e4fb17a2472adb4da8c75915295fac59a263f2691
+Filename: doti-kids-router-updater_2.1.1-r8_all.ipk
+Size: 26606
+SHA256sum: 4b617859ef15751a1379fcb0e92c875b0c4dfe0c9c65f2b5ad93ff529dffaea1
 Description:  一点守护升级程序：每日报到、在线升级（验签、体检、回滚）。
 Provides: doti-kids-router-updater-any
 URL: https://github.com/xautlx/doti-kids-router
 
 Package: doti-kids-router
-Version: 2.4.3-r7
+Version: 2.4.4-r8
 Depends: libc, ucode, ucode-mod-fs, ucode-mod-socket, nftables-json, firewall4, uclient-fetch, ca-bundle, mosquitto-client-nossl, doti-kids-router-updater
 License: Apache-2.0
 Section: net
 Architecture: all
-Installed-Size: 512000
-Filename: doti-kids-router_2.4.3-r7_all.ipk
-Size: 149537
-SHA256sum: 7dafba9ff99368b7fadbd9a321da02c3f4fb53bd972b7fe851ba025f70dba014
+Installed-Size: 532480
+Filename: doti-kids-router_2.4.4-r8_all.ipk
+Size: 153388
+SHA256sum: 97a8d612d23925aa683255e2087aa7b9de1a2d5bef95cfba1a7ad49d142050c7
 Description:  一点守护·孩子上网时间管理：孩子网络用一会儿、慢一会儿，到点只限速不断网。家长在微信小程序「一点守护」里管理。
 Provides: doti-kids-router-any
 URL: https://github.com/xautlx/doti-kids-router
@@ -3293,15 +3293,15 @@ Provides: luci-app-adbyby-plus-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-adguardhome
-Version: 27.348.60604~b722468
+Version: 27.354.61487~094932e
 Depends: libc, luci-base, adguardhome
 License: GPL-2.0-only
 Section: luci
 Architecture: all
 Installed-Size: 153600
-Filename: luci-app-adguardhome_27.348.60604~b722468_all.ipk
-Size: 42752
-SHA256sum: 9f43936dff1c84d6941ecbff380fed58eb4c841d7c63dfe18a986d58f80b1b25
+Filename: luci-app-adguardhome_27.354.61487~094932e_all.ipk
+Size: 42745
+SHA256sum: 48823b7ab80725ed4b285bbebc46db5b6ba19869f095db8e9d909049f98adea1
 Description:  LuCI support for AdGuard Home
 Provides: luci-app-adguardhome-any
 URL: https://github.com/openwrt/luci
@@ -3334,14 +3334,14 @@ Provides: luci-app-aihelper-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-airconnect
-Version: 1.0.3-r2
+Version: 1.0.4-r3
 Depends: libc, airconnect
 Section: luci
 Architecture: all
 Installed-Size: 30720
-Filename: luci-app-airconnect_1.0.3-r2_all.ipk
-Size: 3657
-SHA256sum: 7a3a72423c6c7df1f70fce53fb370095cbed37d97fbdad8f8ca737409ec9ff5a
+Filename: luci-app-airconnect_1.0.4-r3_all.ipk
+Size: 3722
+SHA256sum: 82029766d182bab24b300f21f1e66ba70e5306885b05b16ba8079a30e721cfa0
 Description:  LuCI support for AirConnect
 Provides: luci-app-airconnect-any
 URL: https://github.com/openwrt/luci
@@ -4027,15 +4027,15 @@ Description:  Luci Interface for clash.
 Provides: luci-app-clash-any
 
 Package: luci-app-clashoo
-Version: 27.335.59042~b3e50fe
+Version: 27.354.61487~094932e
 Depends: libc, luci-base, clashoo
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
-Installed-Size: 1013760
-Filename: luci-app-clashoo_27.335.59042~b3e50fe_all.ipk
-Size: 418637
-SHA256sum: e1dc171a04024db499d392cfb9410f73133b4865a36f4219463b3fc50e97fc13
+Installed-Size: 993280
+Filename: luci-app-clashoo_27.354.61487~094932e_all.ipk
+Size: 411848
+SHA256sum: 8add7d968a6d04dc5125c851a90d0e3fc37b5069aa44af8c5539a6a148b556ed
 Description:  LuCI app for Clashoo
 Provides: luci-app-clashoo-any
 URL: https://github.com/openwrt/luci
@@ -4698,14 +4698,14 @@ Provides: luci-app-easymesh-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-easytier-next
-Version: 1.0.0-r6
+Version: 1.0.0-r7
 Depends: libc, easytier-next, luci-base, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-ubus
 Section: luci
 Architecture: all
-Installed-Size: 153600
-Filename: luci-app-easytier-next_1.0.0-r6_all.ipk
-Size: 35381
-SHA256sum: a3921986ff95f6a31c6b6604fdddef9f279801081a26d7294b00f25537cd061c
+Installed-Size: 163840
+Filename: luci-app-easytier-next_1.0.0-r7_all.ipk
+Size: 37168
+SHA256sum: c205f0ec418aecb2c2b2fc317d0bb41854b505d8f086305bc7cdfa550157bff3
 Description:  LuCI support for EasyTier Next
 Provides: luci-app-easytier-next-any
 URL: https://github.com/EasyTier/EasyTier
@@ -4815,14 +4815,14 @@ Provides: luci-app-fancontrol-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-fchomo
-Version: 27.353.64589~8b584fb
+Version: 27.354.61487~094932e
 Depends: libc, mihomo, ca-bundle, firewall4, kmod-inet-diag, kmod-nft-tproxy, ip-full, yq, wget-ssl, coreutils-timeout
 Section: luci
 Architecture: all
 Installed-Size: 839680
-Filename: luci-app-fchomo_27.353.64589~8b584fb_all.ipk
-Size: 333812
-SHA256sum: 07665d33bb5a2ac60208dab7fe81f2516714087fcf37242859430f488a37caf7
+Filename: luci-app-fchomo_27.354.61487~094932e_all.ipk
+Size: 333857
+SHA256sum: 5ace73e6a3230655899fc2384b46c2a00f7899cbedd2fbdc09813d86adfa0c4f
 Description:  FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
 Provides: luci-app-fchomo-any
 URL: https://github.com/openwrt/luci
@@ -4947,17 +4947,17 @@ Provides: luci-app-forcedata-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-frpc-next
-Version: 1.0.0-r2
-Depends: libc, frpc-next, curl
+Version: 1.0.0-r4
+Depends: libc, frpc-next, curl, luci-base, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
 License: MIT
 Section: luci
 Architecture: all
-Installed-Size: 61440
-Filename: luci-app-frpc-next_1.0.0-r2_all.ipk
-Size: 12730
-SHA256sum: c558aece4129d28b73d73292adfb5bd33d6b10c9b631db68f6bf488ad9219575
-Description:  LuCI support for frp client (v0.68.x/v0.69.x+)
-Provides: luci-app-frpc-next-any, luci-app-frpc
+Installed-Size: 71680
+Filename: luci-app-frpc-next_1.0.0-r4_all.ipk
+Size: 14215
+SHA256sum: 157e5cbdfdc8973613d485bda14cb64ca8e444a4dd3bbacafe06fb1844e9ec5f
+Description:  LuCI support for frp client (frpc-next)
+Provides: luci-app-frpc-next-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-frpc
@@ -5015,29 +5015,29 @@ Description:  Luci Simple Tunnel Client for Mihomo (Clash Meta Core). Provides t
 Provides: luci-app-fusiontunx-any
 
 Package: luci-app-fwlive
-Version: 0.1.67-r101
+Version: 0.1.68-r102
 Depends: libc, luci-base, logd, jsonfilter, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 532480
-Filename: luci-app-fwlive_0.1.67-r101_all.ipk
-Size: 130455
-SHA256sum: 1fd76ab0f6dfeb2e817729376e125afa2d499a7f6161b1b32110688885bbc7c1
+Filename: luci-app-fwlive_0.1.68-r102_all.ipk
+Size: 130448
+SHA256sum: 4f3accd1b8adb4651a24faa7fa6afe4e47a0910e9262faaa4b935095c2e5ecbe
 Description:  Live firewall log table (firewall4/nft; iptables-tagged lines still classify) with filters
 Provides: luci-app-fwlive-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-gately
-Version: 0.7.8-r24
+Version: 0.7.9-r25
 Depends: libc, luci-base, ca-bundle
 License: Apache-2.0
 Section: luci
 Architecture: mipsel_24kc
-Installed-Size: 46151680
-Filename: luci-app-gately_0.7.8-r24_mipsel_24kc.ipk
-Size: 15718732
-SHA256sum: 9ab1505b384c590216076b59633ec9a501aef26e2a26f0cf950b2b44a8b67c67
+Installed-Size: 47042560
+Filename: luci-app-gately_0.7.9-r25_mipsel_24kc.ipk
+Size: 16043972
+SHA256sum: fed8b4d3f0640f55b719ecbdb1a5c3a65ddcee58087ec465b17b8e56afa8a35a
 Description:  All-in-one Gately network gateway toolkit and LuCI management app.
  Integrates reverse proxy, protocol routing (SNI/ALPN/Host), ACME SSL
  certificates, DDNS, STUN NAT traversal, port forwarding, WAF (Coraza +
@@ -6448,15 +6448,15 @@ Provides: luci-app-nat6-helper-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-natmapt
-Version: 27.353.64589~8b584fb
+Version: 27.354.61487~094932e
 Depends: libc, natmapt, coreutils-timeout
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 71680
-Filename: luci-app-natmapt_27.353.64589~8b584fb_all.ipk
-Size: 12928
-SHA256sum: e29398cf702705dcbd7a48046e1e50e1ded5e6d7f53f1fec9ca878f8f8e164e0
+Filename: luci-app-natmapt_27.354.61487~094932e_all.ipk
+Size: 12938
+SHA256sum: 0ce47a21ab1a48fa9631ac8a39fac6feadb8c4b3fd18a745b2be351e3432a80e
 Description:  TCP/UDP port mapping for full cone NAT
 Provides: luci-app-natmapt-any
 URL: https://github.com/openwrt/luci
@@ -7125,27 +7125,27 @@ Provides: luci-app-partexp-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-passwall2
-Version: 26.12.1-r211
+Version: 26.12.1-r212
 Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, lyaml, resolveip, tcping, geoview, v2ray-geoip, v2ray-geosite, unzip, simple-obfs-client, luci-lua-runtime
 Section: luci
 Architecture: all
-Installed-Size: 1576960
-Filename: luci-app-passwall2_26.12.1-r211_all.ipk
-Size: 411574
-SHA256sum: 11efcd84877aa65c92a8a30e4e3dea7f0f080f32876d075257a525a81b3ff106
+Installed-Size: 1587200
+Filename: luci-app-passwall2_26.12.1-r212_all.ipk
+Size: 417067
+SHA256sum: 6c23b7d9e4eee4f4b030520a5361cf900dc075ce2dd8462abf27e1583a2fe0ac
 Description:  LuCI support for PassWall 2
 Provides: luci-app-passwall2-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-passwall
-Version: 26.12.13-r443
+Version: 26.12.13-r448
 Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, chinadns-ng, dnsmasq-full, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, resolveip, tcping, lyaml, openssl-util, sing-box, luci-lua-runtime
 Section: luci
 Architecture: all
-Installed-Size: 3901440
-Filename: luci-app-passwall_26.12.13-r443_all.ipk
-Size: 1047113
-SHA256sum: b947cddf0f696b0f407533648fcc26760fb848c4cc78fe0a1edb9fcd9aa7e9a8
+Installed-Size: 4096000
+Filename: luci-app-passwall_26.12.13-r448_all.ipk
+Size: 1097394
+SHA256sum: a483dedaa834da3641e5e54ff95a62a20ae99bcd984eda936b6a25d67482a704
 Description:  LuCI support for PassWall
 Provides: luci-app-passwall-any
 URL: https://github.com/openwrt/luci
@@ -8621,14 +8621,14 @@ Provides: luci-app-tailscale-community-any
 URL: https://github.com/tokisaki-galaxy/luci-app-tailscale-community
 
 Package: luci-app-tailscale-next
-Version: 1.0.0-r2
-Depends: libc, tailscale-next, ip-full, luci-base, ucode, ucode-mod-fs, ucode-mod-uci
+Version: 1.0.0-r3
+Depends: libc, tailscale-next, ip-full, luci-base, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-ubus
 Section: luci
 Architecture: all
 Installed-Size: 92160
-Filename: luci-app-tailscale-next_1.0.0-r2_all.ipk
-Size: 21455
-SHA256sum: 88efb014814585c84aa8dc6d4148eae928c74bc776aff2dcc682b68098cdd015
+Filename: luci-app-tailscale-next_1.0.0-r3_all.ipk
+Size: 21876
+SHA256sum: cfebeaadf286bee3bcf575bffd613b2f3ec936049844187ac80ceb7e668fd1b1
 Description:  LuCI support for Tailscale Next
 Provides: luci-app-tailscale-next-any
 URL: https://github.com/tokisaki-galaxy/luci-app-tailscale-community
@@ -9170,71 +9170,71 @@ Provides: luci-app-v2raya-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-vantage-aps
-Version: 1.4.0-r16
-Depends: luci-app-vantage (>=1.4.0), libc, luci-app-vantage, rpcd-mod-ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, ucode-mod-uloop
+Version: 1.4.1-r17
+Depends: luci-app-vantage (>=1.4.1), libc, luci-app-vantage, rpcd-mod-ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, ucode-mod-uloop
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
 Installed-Size: 163840
-Filename: luci-app-vantage-aps_1.4.0-r16_all.ipk
-Size: 47167
-SHA256sum: 510e5b453ec2c17356413c5b2ce733ed710d513dc1fbc89c53f4dbb55761306a
+Filename: luci-app-vantage-aps_1.4.1-r17_all.ipk
+Size: 47163
+SHA256sum: fcec3406c490f55b25ee6b594d3e00cc0fccbd21cbbfd77a13af821ce8e68aaf
 Description:  Shows the network's other access points on the Vantage dashboard: each one is paired once, then the router reads its SSIDs, stations and wired hosts over SSH, with a key that can only run the access point's read-only report. Needs Dropbear (server on the access points, dbclient on the router).
 Provides: luci-app-vantage-aps-any
 URL: https://github.com/anothaDev/luci-theme-vantage
 
 Package: luci-app-vantage-tailscale
-Version: 1.4.0-r12
-Depends: luci-app-vantage (>=1.4.0), libc, luci-app-vantage, ucode, ucode-mod-socket, ucode-mod-ubus, ucode-mod-uloop
+Version: 1.4.1-r13
+Depends: luci-app-vantage (>=1.4.1), libc, luci-app-vantage, ucode, ucode-mod-socket, ucode-mod-ubus, ucode-mod-uloop
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
 Installed-Size: 40960
-Filename: luci-app-vantage-tailscale_1.4.0-r12_all.ipk
-Size: 8870
-SHA256sum: e6a87a7c28ae88cb91591c36f1ae4fd24b1eedb468195f4f71eb5b65e3744cd7
+Filename: luci-app-vantage-tailscale_1.4.1-r13_all.ipk
+Size: 8874
+SHA256sum: f7848b8e3b84f2fb3ad9205bef630c2a8be38d2e624d3687a1fc5da64aca57b7
 Description:  Shows on the Vantage dashboard this router's Tailscale state, as tailscaled reports it: its addresses, subnet routes, exit node, DERP region, warnings and the devices online with their addresses, never the login link or keys. A service running as root, as OpenWrt's services do, asks tailscaled for its status and sends it nothing else. Changes nothing of Tailscale's. Does not install Tailscale.
 Provides: luci-app-vantage-tailscale-any
 URL: https://github.com/anothaDev/luci-theme-vantage
 
 Package: luci-app-vantage-traffic
-Version: 1.4.0-r13
-Depends: luci-app-vantage (>=1.4.0), libc, luci-app-vantage, rpcd, ucode, ucode-mod-fs, ucode-mod-rtnl, ucode-mod-uci
+Version: 1.4.1-r14
+Depends: luci-app-vantage (>=1.4.1), libc, luci-app-vantage, rpcd, ucode, ucode-mod-fs, ucode-mod-rtnl, ucode-mod-uci
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
 Installed-Size: 40960
-Filename: luci-app-vantage-traffic_1.4.0-r13_all.ipk
-Size: 11772
-SHA256sum: d465b4af90d850be94827f3b24fa3dc1af45353b14d0ffc8651f72c47131bcc2
+Filename: luci-app-vantage-traffic_1.4.1-r14_all.ipk
+Size: 11777
+SHA256sum: e8e02830503011b256d2ae058ef82a8f8dbf70674b82cbc7accd460b2e1f28ee
 Description:  Shows on the Vantage dashboard the traffic of devices that share a port of the router, counted from the router's connection tracking: traffic through the router, not between devices of one network. Changes nothing on the router. Experimental.
 Provides: luci-app-vantage-traffic-any
 URL: https://github.com/anothaDev/luci-theme-vantage
 
 Package: luci-app-vantage-updater
-Version: 1.4.0-r2
+Version: 1.4.1-r3
 Depends: libc, luci-base, rpcd, ucode, ucode-mod-fs
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
 Installed-Size: 81920
-Filename: luci-app-vantage-updater_1.4.0-r2_all.ipk
-Size: 16690
-SHA256sum: 997691f8341c4cb5e82bff50693ea3f57ba8b70916f173802585ba2c84090827
+Filename: luci-app-vantage-updater_1.4.1-r3_all.ipk
+Size: 16697
+SHA256sum: 34eea7456d3cedf15ed04f6f2299a8ab1beb90e2175d0e31efd2f91b5b1563c7
 Description:  Opt-in System -> Vantage Updates page for checking and upgrading installed Vantage packages from the configured signed repository (apk on OpenWrt 25.12, opkg on 24.10). Admin-only ACL.
 Provides: luci-app-vantage-updater-any
 URL: https://github.com/anothaDev/luci-theme-vantage
 
 Package: luci-app-vantage
-Version: 1.4.0-r68
+Version: 1.4.1-r69
 Depends: libc, luci-base, rpcd, rpcd-mod-iwinfo, rpcd-mod-ucode, ucode-mod-uci, ucode-mod-ubus, ucode-mod-fs, ucode-mod-rtnl, ucode-mod-nl80211
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
-Installed-Size: 1075200
-Filename: luci-app-vantage_1.4.0-r68_all.ipk
-Size: 317348
-SHA256sum: a72ab235b3e8f55f54add406784f2ac1f0834f8e4dc8897019b378c83a3b72ee
+Installed-Size: 1085440
+Filename: luci-app-vantage_1.4.1-r69_all.ipk
+Size: 319212
+SHA256sum: 041f478a1cd4997f2f7793f8585f9494cf36aea7c8bba0f234e8107af4d8b3f4
 Description:  Live network dashboard (landing page under admin/dashboard): device, uplink, radios, SSIDs and stations with health and experience scores. Read-only except for station names and stations set not to warn about their signal, which are kept in /etc/config/vantage.
 Provides: luci-app-vantage-any
 URL: https://github.com/anothaDev/luci-theme-vantage
@@ -9597,15 +9597,15 @@ Provides: luci-app-wrtbwmon-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-wwand-esim-transfer
-Version: 0.1.0-r2
+Version: 0.1.0-r3
 Depends: libc, luci-base, wwand-esim-transfer
 License: GPL-2.0-only
 Section: luci
 Architecture: all
 Installed-Size: 40960
-Filename: luci-app-wwand-esim-transfer_0.1.0-r2_all.ipk
-Size: 8840
-SHA256sum: 1a3eab37498e2ade36abc0b285045f498c2fa08fbe52f2577e39475af971a807
+Filename: luci-app-wwand-esim-transfer_0.1.0-r3_all.ipk
+Size: 8831
+SHA256sum: 34566dea1a9e92ce383dbe4edd785e68c871dbc75c7940f5eee7a44887a5b43b
 Description:  Network -> eSIM Transfer: release a profile, import a code (paste or a QR
  image), look for a queued profile, and run a TS.43 transfer.
 Provides: luci-app-wwand-esim-transfer-any
@@ -9682,15 +9682,15 @@ Description:  RRD graph definitions for the data `wwandctl collectd` feeds into 
 Provides: luci-app-wwand-statistics-any
 
 Package: luci-app-wwand
-Version: 27.340.82462~0ad9e1b
+Version: 27.354.61487~094932e
 Depends: libc, luci-base, wwand
 License: GPL-2.0-or-later
 Section: luci
 Architecture: all
 Installed-Size: 604160
-Filename: luci-app-wwand_27.340.82462~0ad9e1b_all.ipk
-Size: 202325
-SHA256sum: f5e5bdbcb29c86c5d35c56f1ada731f1a8c0c42d35ce3b0ae525520c3a488a61
+Filename: luci-app-wwand_27.354.61487~094932e_all.ipk
+Size: 202605
+SHA256sum: 5108205964809fa456f92d8427a44752b80216d41ca2506866f3d05edd15a4be
 Description:  LuCI support for the wwand cellular modem daemon
 Provides: luci-app-wwand-any
 URL: https://github.com/openwrt/luci
@@ -10378,15 +10378,15 @@ Provides: luci-theme-dashboard-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-theme-design
-Version: 7.2-r20
+Version: 7.2-r21
 Depends: libc, luci-base
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 675840
-Filename: luci-theme-design_7.2-r20_all.ipk
-Size: 323082
-SHA256sum: 896df40fe4eec49c8989521f4326a99faf59b432f44ebf1350a3a782bba7f1ac
+Filename: luci-theme-design_7.2-r21_all.ipk
+Size: 323081
+SHA256sum: 771b3ea6df1cbc00428f67eb662f89f9359e91d460c63f03d80c38e9f6d28143
 Description:  Design Theme
 Provides: luci-theme-design-any, luci-app-design-config
 URL: https://github.com/openwrt/luci
@@ -10690,15 +10690,15 @@ Provides: luci-theme-uniwrt-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-theme-vantage
-Version: 1.4.0-r83
+Version: 1.4.1-r84
 Depends: libc, luci-base, luci-app-vantage, luci-app-vantage-traffic
 License: GPL-3.0-or-later OFL-1.1
 Section: luci
 Architecture: all
 Installed-Size: 778240
-Filename: luci-theme-vantage_1.4.0-r83_all.ipk
-Size: 229578
-SHA256sum: 799247304fa66e604913387e082dc7e8760f297c999c9d428ae324254e33c38c
+Filename: luci-theme-vantage_1.4.1-r84_all.ipk
+Size: 229721
+SHA256sum: b3b49ae6ea54c2b0e547acf14af81561cb0ef1a0ba2a35f5c80a7f0019f3cc8d
 Description:  A console-style LuCI theme: icon rail with flyouts, breadcrumb, page tabs, Ctrl+K command palette, light and dark modes.
 Provides: luci-theme-vantage-any
 URL: https://github.com/anothaDev/luci-theme-vantage
@@ -11938,3 +11938,3182 @@ Size: 170003
 SHA256sum: 440260b6f3b7b1febc3e65fccf3bca4f3bf24e3bcfc50f138e34b98f395c960e
 Description:  Simple clients for NXDN. A gateway, parrot
 URL: https://github.com/lazywalker/NXDNClients.git
+
+Package: openlist2
+Version: 4.2.10-r25
+Depends: libc, ca-bundle, coreutils-stat, coreutils-timeout, jshn, jsonfilter, openssl-util
+License: AGPL-3.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 174571520
+Filename: openlist2_4.2.10-r25_mipsel_24kc.ipk
+Size: 55205569
+SHA256sum: 4b902963343ac38eeb91db9b4a03ddf98689d050e2ec3d278fbeab488e78e1b3
+Description:  A file list program that supports multiple storage, powered by Gin and Solidjs.
+Provides: openlist2-any, openlist2-helper, openlist2-tls
+URL: https://doc.oplist.org/
+CPE-ID: cpe:/a:oplist:openlist
+
+Package: openlist
+Version: 4.0.8-r23
+Depends: libc, ca-bundle
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 87377920
+Filename: openlist_4.0.8-r23_mipsel_24kc.ipk
+Size: 24967034
+SHA256sum: 92e23581328d5f172c71a45a1b0159cbb4d81b757e3676673369992a0d42924e
+Description:  A file list program that supports multiple storage, powered by Gin and Solidjs.
+URL: https://openlist.team/
+
+Package: openvpn-dns-hotplug
+Version: 0.0.1-r1
+Depends: libc, openvpn
+Section: opt
+Architecture: all
+Installed-Size: 10240
+Filename: openvpn-dns-hotplug_0.0.1-r1_all.ipk
+Size: 1822
+SHA256sum: 3609e6a1491b4f3e1fe6c3da0245dc780d720f245aaa85280311ac71a29690d6
+Description:  Hotplug script to get NS attribytes: DNS and domain search.
+Provides: openvpn-dns-hotplug-any
+
+Package: opera-proxy
+Version: 1.33.0-r14
+Depends: libc
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 9134080
+Filename: opera-proxy_1.33.0-r14_mipsel_24kc.ipk
+Size: 3326247
+SHA256sum: f189981b74cc70c770c44afe75ca879619a28f6541f00be641f204a7382cd23c
+Description:  Standalone Opera VPN client. Starts a plain HTTP/SOCKS5 proxy server
+ forwarding traffic through Opera VPN proxies.
+ Supports country selection: EU, AS, AM.
+Provides: opera-proxy-any
+URL: https://github.com/Alexey71/opera-proxy
+
+Package: opkg
+Version: 2025.11.05~80503d94-r4
+Depends: libc, uclient-fetch, libpthread, libubox20260213
+License: GPL-2.0
+Section: base
+Architecture: mipsel_24kc
+Installed-Size: 122880
+Filename: opkg_2025.11.05~80503d94-r4_mipsel_24kc.ipk
+Size: 53942
+SHA256sum: 5c5b702be72e6a5e488a914880c7913d5b258c8a2f04c214b060cacb0c2b8dd4
+Description:  Lightweight package management system
+ opkg is the opkg Package Management System, for handling
+ installation and removal of packages on a system. It can
+ recursively follow dependencies and download all packages
+ necessary to install a particular package.
+ 
+ opkg knows how to install both .ipk and .deb packages.
+Provides: opkg-any
+URL: https://git.openwrt.org/project/opkg-lede.git
+Essential: yes
+
+Package: oscam
+Version: 2024.05.10~6d9801f2-r1
+Depends: libc, libopenssl3, libusb-1.0-0, libpcsclite, librt, libpthread, libdvbcsa
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 1208320
+Filename: oscam_2024.05.10~6d9801f2-r1_mipsel_24kc.ipk
+Size: 736783
+SHA256sum: 725f307d138c3a226de6b4aa6326b6361ca60340079893c13204b63fcd51b25d
+Description:  OSCam is an Open Source Conditional Access Module software
+Provides: oscam-any
+
+Package: osinfo-db
+Version: 20251212-r1
+Depends: libc
+License: LGPL-2.0-or-later
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 5324800
+Filename: osinfo-db_20251212-r1_mipsel_24kc.ipk
+Size: 255653
+SHA256sum: 3f1a42f331b81b386faa506d2a66cb9e2e9b2447bb5e6c04ae245f3069985586
+Description:  The database of metadata about operating systems, hypervisors,
+ virtual hardware and more for libosinfo.
+Provides: osinfo-db-any
+URL: https://libosinfo.org/
+
+Package: ovmf
+Version: 202508-r1
+Depends: libc
+License: BSD-2-Clause-Patent
+Section: firmware
+Architecture: all
+Installed-Size: 8396800
+Filename: ovmf_202508-r1_all.ipk
+Size: 2780363
+SHA256sum: 4a0fbec3f5bca8cc8dceda131dd1e50736bdd34323a8a58def0bb22e29480c93
+Description:  Open Virtual Machine Firmware (OVMF) BIOS
+Provides: ovmf-any
+URL: https://github.com/tianocore/tianocore.github.io/wiki/EDK-II/
+
+Package: p25-clients
+Version: 1.3.0-r3
+Depends: libc, libpthread, libstdcpp6
+License: GPL-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 460800
+Filename: p25-clients_1.3.0-r3_mipsel_24kc.ipk
+Size: 203817
+SHA256sum: 18bbfc3165bb3488b0ade15d96112fb8aa52dafc5d16f0cadd1b5f35918aa6c0
+Description:  Simple clients for P25. A gateway, parrot
+URL: https://github.com/lazywalker/P25Clients.git
+
+Package: p910nd
+Version: 0.97-r3
+Depends: libc, kmod-usb-printer
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 92160
+Filename: p910nd_0.97-r3_mipsel_24kc.ipk
+Size: 11967
+SHA256sum: 3a00251f8ea739eb2c03c160dd49581f2834379eba6a08ec08e8236c1df526cd
+Description:  p910nd is a small daemon that copies any data received on
+ the port it is listening on to the corresponding printer
+ port. It is primarily intended for diskless Linux hosts
+ running as printer drivers but there is no reason why it
+ could not be used on diskful hosts. Port 9100 is copied
+ to /dev/lp0, 9101 to /dev/lp1 and 9102 to /dev/lp2. The
+ default is port 9100 to /dev/lp0.
+Provides: p910nd-any
+URL: https://github.com/kenyapcomau/p910nd
+
+Package: pcap-dnsproxy
+Version: 0.4.9.13-2019-05-05-1a04e646-r2
+Depends: libc, libpthread, libstdcpp6, libevent2-core7, libpcap1, libsodium, libopenssl3
+License: GPL-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 921600
+Filename: pcap-dnsproxy_0.4.9.13-2019-05-05-1a04e646-r2_mipsel_24kc.ipk
+Size: 330484
+SHA256sum: 1469348eed47d169510e2eb9c3b28d8d6ea947b4ac12f6704e7e652c152b1365
+Description:  A local DNS server based on LibPcap
+URL: https://github.com/chengr28/Pcap_DNSProxy
+
+Package: peanut
+Version: 2.4-r1
+Depends: libc, bash
+License: GPL-3.0-or-later
+Section: utils
+Architecture: all
+Installed-Size: 10240
+Filename: peanut_2.4-r1_all.ipk
+Size: 1983
+SHA256sum: 0ea22628f46f7b2230f2f48379b254933cfbc95cf43e06d3be6be31e0bddb417
+Description:  Script to list all ports that the OS is listening on, sorted by IPv4 and IPv6, then port number (ascending).
+Provides: peanut-any
+
+Package: pgyvpn
+Version: 3.1.0-r6
+Depends: libc, iptables, librt, libpthread, libstdcpp6, kmod-tun
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 4864000
+Filename: pgyvpn_3.1.0-r6_mipsel_24kc.ipk
+Size: 2109388
+SHA256sum: 2aec58c3d3fa1b326fb0c751a4062c9ac2987d53ebf2b7ae8621aad2d1fd1eed
+Description:  PuGongYing VPN is a product of Oray Company, support custom network, account security
+ system, traffic monitoring, cloud application access, virtual serial port, etc.
+Provides: pgyvpn-any
+URL: https://pgy.oray.com/
+
+Package: php-nginx
+Version: 0.2023.04.26-r1
+Depends: libc, luci-nginx, luci-ssl-nginx
+License: MIT
+Section: net
+Architecture: all
+Installed-Size: 10240
+Filename: php-nginx_0.2023.04.26-r1_all.ipk
+Size: 1722
+SHA256sum: ce0358be2f495950d11deff28410be1fcc6393e9ac9cb1a01cff5f824c27c5d9
+Description:  PHP with Nginx as Webserver
+Provides: php-nginx-any
+URL: https://github.com/muink/openwrt-php-nginx
+
+Package: phtunnel
+Version: 1.0.0-r2
+Depends: libc, libpthread, librt
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 204800
+Filename: phtunnel_1.0.0-r2_mipsel_24kc.ipk
+Size: 88269
+SHA256sum: e5d5af59121a15c0318eb6f826144ee1df1e12d754754f40ffd7f56b79b79610
+Description:  PHTunnel is the core component of HSK intranet penetration, which can easily implement high-performance
+ reverse proxy applications, supports TCP, HTTP, HTTPS protocols, end-to-end TLS encrypted communication,
+ black and white list anti-black verification, etc. Through PHTunnel, external network devices can easily
+ penetrate various complex routes and firewalls to access devices on the internal network.
+Provides: phtunnel-any
+URL: https://hsk.oray.com/
+
+Package: pikpak-webdav
+Version: 0.0.3-r2
+Depends: libc
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 2918400
+Filename: pikpak-webdav_0.0.3-r2_mipsel_24kc.ipk
+Size: 2832522
+SHA256sum: 961ac6826d7931bba6ea4843d6421bc019aa4f43b45eddab177c465219f8cba3
+Description:  WebDAV server for Pikpak.
+Provides: pikpak-webdav-any
+URL: https://github.com/ykxVK8yL5L/pikpak-webdav
+
+Package: pingcontrol
+Version: 1-r5
+Depends: libc
+Section: utils
+Architecture: all
+Installed-Size: 20480
+Filename: pingcontrol_1-r5_all.ipk
+Size: 2438
+SHA256sum: bbd27999457803324e9fd057b997593c5a2182384334ab313222e3de5fdd2c19
+Description:  This package contains a utility for managing the interface using ping requests.
+Provides: pingcontrol-any
+
+Package: polipo
+Version: 1.1.1-r1
+Depends: libc
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 215040
+Filename: polipo_1.1.1-r1_mipsel_24kc.ipk
+Size: 89203
+SHA256sum: d6b4b592899420489b19db7c14fc693b6f33682f0cd073d09d3c7109fabf23f0
+Description:  Polipo is a small and fast caching web proxy (a web cache, an HTTP proxy,
+ a proxy server). While Polipo was designed to be used by one person or a
+ small group of people, there is nothing that prevents it from being used
+ by a larger group.
+Provides: polipo-any
+URL: http://www.pps.univ-paris-diderot.fr/~jch/software/polipo/
+CPE-ID: cpe:/a:pps.jussieu:polipo
+
+Package: powersupply
+Version: 1-r2
+Depends: libc
+Section: utils
+Architecture: all
+Installed-Size: 20480
+Filename: powersupply_1-r2_all.ipk
+Size: 1810
+SHA256sum: f891268cc61474f73f43f8140c850edb4334271b470d2145f84733640424e942
+Description:  This package contains a utility for powersupply
+Provides: powersupply-any
+
+Package: pptpd-ext
+Version: 1-r1
+Depends: libc
+Section: net
+Architecture: all
+Installed-Size: 20480
+Filename: pptpd-ext_1-r1_all.ipk
+Size: 2588
+SHA256sum: cd94ad1cfc7f63782f3fc3fe22187c0319a231f4eae50826b3b11856b7b27a32
+Description:  This package contains additional scripts and configuration files for pptpd
+Provides: pptpd-ext-any
+
+Package: profiletime
+Version: 0.5.7-r1
+Depends: libc, rpcd, firewall4, nftables-json, jshn, jsonfilter, uci, ubus, ucode, ucode-mod-fs, ucode-mod-uci
+License: GPL-3.0-or-later
+Section: net
+Architecture: all
+Installed-Size: 133120
+Filename: profiletime_0.5.7-r1_all.ipk
+Size: 31053
+SHA256sum: eedf07d700d485553e1782c00b5e3a50b4e009815048f49d22ea83e9d4d72e99
+Description:  Profile-based parental control with shared daily allowances, UCI configuration,
+ local CLI and authenticated rpcd APIs. No LuCI web interface is required.
+Provides: profiletime-any
+URL: https://github.com/owrtpc/core
+
+Package: ps3netsrv
+Version: 20250803-r2
+Depends: libc, libpthread, libstdcpp6
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 102400
+Filename: ps3netsrv_20250803-r2_mipsel_24kc.ipk
+Size: 55125
+SHA256sum: 78bea87f4c1f1252a001d7a58bb7cbca5ff01f8b484ccd6c496179fa9cfe1b5d
+Description:  ps3netsrv allows you to stream games and ISOs over the network to
+ your CFW PlayStation(R) 3 system.
+ This may be useful if you have a modified PS3, and your router
+ has storage options.
+Provides: ps3netsrv-any
+URL: https://github.com/jhonathanc/ps3netsrv
+
+Package: q
+Version: 0.19.12-r1
+Depends: libc, ca-bundle
+License: GPL-3.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 12124160
+Filename: q_0.19.12-r1_mipsel_24kc.ipk
+Size: 4049531
+SHA256sum: 98fcde6db2a54abe6e6b2c4980727016f5a6030030b899a7f9ef9f36e7db99db
+Description:  A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH.
+Provides: q-any
+URL: https://github.com/natesales/q
+
+Package: qbittorrent-enhanced-edition
+Version: 5.2.4.10-r17
+Depends: libc, libtorrent-rasterbar, libQt6Core, libQt6Network, libQt6Sql, libQt6Xml, qt6-plugin-libqopensslbackend, qt6-plugin-libqsqlite
+License: GPL-2.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10496000
+Filename: qbittorrent-enhanced-edition_5.2.4.10-r17_mipsel_24kc.ipk
+Size: 8810820
+SHA256sum: f1f9e042cd08e67b9d159f89e4acc5ac45d11febbd62e2b722708f536be28038
+Description:  qBittorrent is a bittorrent client programmed in C++ / Qt that uses
+ libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg.
+ It aims to be a good alternative to all other bittorrent clients out
+ there. qBittorrent is fast, stable and provides unicode support as
+ well as many features.
+Conflicts: qbittorrent
+Provides: qbittorrent-enhanced-edition-any
+URL: https://github.com/c0re100/qBittorrent-Enhanced-Edition
+CPE-ID: cpe:/a:qbittorrent:qbittorrent
+
+Package: qbittorrent
+Version: 5.3.1-r11
+Depends: libc, libtorrent-rasterbar, libQt6Core, libQt6Network, libQt6Sql, libQt6Xml, qt6-plugin-libqopensslbackend, qt6-plugin-libqsqlite
+License: GPL-2.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 11161600
+Filename: qbittorrent_5.3.1-r11_mipsel_24kc.ipk
+Size: 9235310
+SHA256sum: 757576ffd58fe32323fe665246a6f5d83a3f6a516688c9be45b36dff37e246a3
+Description:  qBittorrent is a bittorrent client programmed in C++ / Qt that uses
+ libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg.
+ It aims to be a good alternative to all other bittorrent clients out
+ there. qBittorrent is fast, stable and provides unicode support as
+ well as many features.
+Provides: qbittorrent-any
+URL: https://www.qbittorrent.org/
+CPE-ID: cpe:/a:qbittorrent:qbittorrent
+
+Package: qemu-vms
+Version: 0.0.1-r1
+Depends: libc, qemu-x86_64-softmmu, qemu-bridge-helper, minicom, socat
+Section: utils
+Architecture: all
+Installed-Size: 20480
+Filename: qemu-vms_0.0.1-r1_all.ipk
+Size: 5399
+SHA256sum: 8cce2e5c96e1b9eb6ad4899abd8456f42e22915e2b9d44dbddb88064eda1dc4f
+Description:  Scripts to run Virtual Machines using QEMU via uci shell.
+ Support mupltiple run stop and manage machnes via tty.
+Provides: qemu-vms-any
+
+Package: qfirehose
+Version: 1.4.9-r1
+Depends: libc
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: qfirehose_1.4.9-r1_mipsel_24kc.ipk
+Size: 33363
+SHA256sum: 4e60accff242fc1adca8b6bf464c676245e87ab5d11c3fcfff85e0bc0f6f5a4e
+Description:  Utility that is able to flash firmwares on Quectel's modems.
+ Usage: qfirehose -f FW_PATH
+ 
+ Warning.
+ 
+ - Use of software is completely on your own risk.
+ Flashing wrong firmware or failed flash can brick your modem permanently.
+ Avoid flashing, if device works without issues and updated firmware does not contain new necessary changes.
+ Do not flash, if you are not willing to take this risk or do not know what you are doing.
+ 
+ - After succesful flashing, you should use terminal to issue factory reset for modem settings with AT&F command.
+ 
+ - mPCIe users (mostly): If modem has completely disappeared after succesful flashing, reason might be that some firmware updates
+ set default mode to USB3 which is unsupported by some mPCIe slots, in this case, you should connect it to USB
+ port using mPCIe -> USB adapter, even most of cheap chinese modules can reveal device. After this you should issue
+ a command to use USB2, which may vary between models, but on most Quectel modems is: AT+QUSBCFG="SS",0
+ Changing value on end of AT command 0 to 1, selects USB3 instead. Refer to documents of your modem.
+Provides: qfirehose-any
+URL: https://github.com/nippynetworks/qfirehose
+
+Package: qiyougamebooster
+Version: 1.2.0-r1
+Depends: libc, curl, ip-full, kmod-tun
+License: Proprietary
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: qiyougamebooster_1.2.0-r1_mipsel_24kc.ipk
+Size: 2321
+SHA256sum: 06eb6834d27ecce4472b5c3c5d776483ab53d0d4dd988a024fe50d74fa79fcd3
+Description:  Play console games online with less lag and more stability
+ — now supporting PS, Switch, Xbox, PC, and mobile.
+Provides: qiyougamebooster-any
+URL: https://www.qiyou.cn
+
+Package: qmbimat
+Version: 0.0.1-r2
+Depends: libc
+License: LICENSE
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 163840
+Filename: qmbimat_0.0.1-r2_mipsel_24kc.ipk
+Size: 68828
+SHA256sum: ba39266ea3e23222e4b6ee5cf83a2a60c7ff8006f7ca8f4dcdb84f196afdccb4
+Description:  Tool for send AT-command via MBIM interface
+Provides: qmbimat-any
+URL: https://github.com/quectel-official/QMbimAT
+
+Package: qosmate
+Version: 1.10.0-r14
+Depends: libc, firewall4, kmod-sched, ip-full, kmod-veth, tc-full, kmod-netem, kmod-sched-ctinfo, kmod-ifb, kmod-sched-cake, kmod-sched-red, coreutils-sleep
+License: GPL-3.0-or-later
+Section: net
+Architecture: all
+Installed-Size: 358400
+Filename: qosmate_1.10.0-r14_all.ipk
+Size: 103141
+SHA256sum: 37124c616d4ab31918615f3f875dc973dbfa9593c670deb9963cadcb1a6d9b5f
+Description:  QoSmate is a Quality of Service management tool for OpenWrt
+Provides: qosmate-any
+
+Package: qt6-plugin-libqcertonlybackend
+Version: 6.12.0-r4
+Depends: libc, libatomic1, libdouble-conversion, libstdcpp6, zlib, libQt6Network
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 122880
+Filename: qt6-plugin-libqcertonlybackend_6.12.0-r4_mipsel_24kc.ipk
+Size: 41712
+SHA256sum: 1a17d769107f9302ecc45bd6225edacaaab43a898347737aa20501c909b2f8d1
+Description:  Qt6 Plugin libqcertonlybackend
+Provides: qt6-plugin-libqcertonlybackend-any
+URL: http://qt-project.org
+CPE-ID: cpe:/a:qt:qt
+
+Package: qt6-plugin-libqminimal
+Version: 6.12.0-r4
+Depends: libc, libatomic1, libdouble-conversion, libstdcpp6, zlib, libQt6Gui
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: qt6-plugin-libqminimal_6.12.0-r4_mipsel_24kc.ipk
+Size: 9550
+SHA256sum: 2f5217579c79b3b538287229672b5f3e39f8768f6ddaf095d46f68bfd23689d5
+Description:  Qt6 Plugin libqminimal
+Provides: qt6-plugin-libqminimal-any
+URL: http://qt-project.org
+CPE-ID: cpe:/a:qt:qt
+
+Package: qt6-plugin-libqnetworkmanager
+Version: 6.12.0-r4
+Depends: libc, libatomic1, libdouble-conversion, libstdcpp6, zlib, libQt6DBus, libQt6Network
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: qt6-plugin-libqnetworkmanager_6.12.0-r4_mipsel_24kc.ipk
+Size: 28388
+SHA256sum: 601effe45c66da10c4b0040faf5432237706d81411b5d75966d3a1ff02d2dbb5
+Description:  Qt6 Plugin libqnetworkmanager
+Provides: qt6-plugin-libqnetworkmanager-any
+URL: http://qt-project.org
+CPE-ID: cpe:/a:qt:qt
+
+Package: qt6-plugin-libqoffscreen
+Version: 6.12.0-r4
+Depends: libc, libatomic1, libdouble-conversion, libstdcpp6, zlib, libQt6Gui
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 112640
+Filename: qt6-plugin-libqoffscreen_6.12.0-r4_mipsel_24kc.ipk
+Size: 40515
+SHA256sum: 50ec3d6efa182dab3126ec4d406879c585f5736d42875dd5d6acf9b1fb2e38ac
+Description:  Qt6 Plugin libqoffscreen
+Provides: qt6-plugin-libqoffscreen-any
+URL: http://qt-project.org
+CPE-ID: cpe:/a:qt:qt
+
+Package: qt6-plugin-libqopensslbackend
+Version: 6.12.0-r4
+Depends: libc, libatomic1, libdouble-conversion, libstdcpp6, zlib, libQt6Network
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 378880
+Filename: qt6-plugin-libqopensslbackend_6.12.0-r4_mipsel_24kc.ipk
+Size: 124226
+SHA256sum: df95b1de7c1ddab3f109a8aef8ef069f8ffbd126f929e21b31fb10d29c6977be
+Description:  Qt6 Plugin libqopensslbackend
+Provides: qt6-plugin-libqopensslbackend-any
+URL: http://qt-project.org
+CPE-ID: cpe:/a:qt:qt
+
+Package: qt6-plugin-libqsqlite
+Version: 6.12.0-r4
+Depends: libc, libatomic1, libdouble-conversion, libstdcpp6, zlib, libQt6Sql
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 122880
+Filename: qt6-plugin-libqsqlite_6.12.0-r4_mipsel_24kc.ipk
+Size: 41530
+SHA256sum: 35ce8cba2421db40aa165d79a34599ffe61e0d7578cc3680b2588a32829ffd58
+Description:  Qt6 Plugin libqsqlite
+Provides: qt6-plugin-libqsqlite-any
+URL: http://qt-project.org
+CPE-ID: cpe:/a:qt:qt
+
+Package: qt6-plugin-libqtuiotouchplugin
+Version: 6.12.0-r4
+Depends: libc, libatomic1, libdouble-conversion, libstdcpp6, zlib, libQt6Gui, libQt6Network
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 112640
+Filename: qt6-plugin-libqtuiotouchplugin_6.12.0-r4_mipsel_24kc.ipk
+Size: 41102
+SHA256sum: 8d0d0bcf6bc07cce6f601ba83c9a0dacdb6a132151142295567ad1fd86adbc59
+Description:  Qt6 Plugin libqtuiotouchplugin
+Provides: qt6-plugin-libqtuiotouchplugin-any
+URL: http://qt-project.org
+CPE-ID: cpe:/a:qt:qt
+
+Package: qt6-plugin-libqxdgdesktopportal
+Version: 6.12.0-r4
+Depends: libc, libatomic1, libdouble-conversion, libstdcpp6, zlib, libQt6Gui
+License: LGPL-2.1
+Section: libs
+Architecture: mipsel_24kc
+Installed-Size: 174080
+Filename: qt6-plugin-libqxdgdesktopportal_6.12.0-r4_mipsel_24kc.ipk
+Size: 56330
+SHA256sum: ac583a8bec844bac54f4b606373ad749497c13bcb787562ba332a0573697c0f9
+Description:  Qt6 Plugin libqxdgdesktopportal
+Provides: qt6-plugin-libqxdgdesktopportal-any
+URL: http://qt-project.org
+CPE-ID: cpe:/a:qt:qt
+
+Package: quectel-CM-5G
+Version: 1.6.4-r7
+Depends: libc
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 276480
+Filename: quectel-CM-5G_1.6.4-r7_mipsel_24kc.ipk
+Size: 59766
+SHA256sum: bceb412e71fb58b839c3eadde00f94a910f363efb404bdf50daadf7b215d6e3f
+Description:  quectel-CM-5G app
+
+Package: quectel-cm
+Version: 1.6.7-r4
+Depends: libc, libpthread
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: quectel-cm_1.6.7-r4_mipsel_24kc.ipk
+Size: 25838
+SHA256sum: 7684edf719981145f0589f753a80349ae1b20f4d2fb77ee70865de16dbb2357d
+Description:  Quectel dial program
+Provides: quectel-cm-any
+
+Package: rdisc6
+Version: 1.0.2-r1
+Depends: libc, libpthread, librt
+Section: ipv6
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: rdisc6_1.0.2-r1_mipsel_24kc.ipk
+Size: 6559
+SHA256sum: bbceb2c72756f8ac78ce17e6137a8e1f13294ac59c52cf41aeee8e1daa8e6074
+Description:  An ICMPv6 router discovery tool
+Provides: rdisc6-any
+URL: http://www.remlab.net/ndisc6/
+
+Package: rdnssd
+Version: 1.0.2-r1
+Depends: libc, libpthread, librt
+Section: ipv6
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: rdnssd_1.0.2-r1_mipsel_24kc.ipk
+Size: 7560
+SHA256sum: e9c6b3267e11cf8baf12f877d0f9552b9db5b8c0d939ab9dc37fbd076c7e6090
+Description:  A recursive DNS server discovery daemon gathering
+ information through stateless IPv6 autoconfiguration (RFC5006)
+Provides: rdnssd-any
+URL: http://www.remlab.net/ndisc6/
+
+Package: redsocks2
+Version: 0.72-r3
+Depends: libc, libevent2-7, libopenssl3
+License: Apache-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 112640
+Filename: redsocks2_0.72-r3_mipsel_24kc.ipk
+Size: 52519
+SHA256sum: 71d4d7418c6f9d1b809d346656a5695008dda533c819ad75b74636ddab44933d
+Description:  This is a modified version of original redsocks. The name is changed to be REDSOCKS2 since this release to distinguish with original redsocks. This variant is useful for anti-GFW (Great Fire Wall).
+Provides: redsocks2-any
+URL: https://github.com/semigodking/redsocks
+
+Package: report
+Version: 1-r1
+Depends: libc
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: report_1-r1_mipsel_24kc.ipk
+Size: 1548
+SHA256sum: 1037d82ae416d9765a6ef169a0c6a36b6c533eac256753c4dab04619192f6610
+Description:  Utility to generate report
+Provides: report-any
+
+Package: rgmac
+Version: 1.5.1-r1
+Depends: libc, bash, curl, coreutils-cksum, getopt
+License: MIT
+Section: net
+Architecture: all
+Installed-Size: 20480
+Filename: rgmac_1.5.1-r1_all.ipk
+Size: 4505
+SHA256sum: ee59ad2cf839e0aa2506953a88ed058af44c9fc2e7a04e6115cac469ddf788ed
+Description:  A random MAC address generator
+Provides: rgmac-any
+URL: https://github.com/muink/rgmac
+
+Package: rhash
+Version: 1.4.7-r2
+Depends: libc, librhash1
+License: 0BSD
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 102400
+Filename: rhash_1.4.7-r2_mipsel_24kc.ipk
+Size: 44215
+SHA256sum: 464a69d1c579a875a3cc386af3a6fb924c9c2b5645ae8738382456cc1963e9f6
+Description:  RHash (Recursive Hasher) is a console utility for calculation and
+ verification of magnet links and various message digests, including
+ CRC32, CRC32C, MD4, MD5, SHA1, SHA256, SHA512, SHA3, AICH, ED2K,
+ DC++ TTH, BitTorrent BTIH, Tiger, GOST R 34.11-94, GOST R 34.11-2012,
+ RIPEMD-160, HAS-160, EDON-R, and Whirlpool.
+Provides: rhash-any
+URL: https://rhash.sourceforge.io
+
+Package: rosy-file-server
+Version: 1.0.0-r2
+Depends: libc
+License: GPL-2.0
+Section: net
+Architecture: all
+Installed-Size: 10240
+Filename: rosy-file-server_1.0.0-r2_all.ipk
+Size: 1426
+SHA256sum: 04903001663f896c37f0526eb3296b24abb3384dd426201431efa5178d0b3290
+Description:  This package is a configuration management for luci-app-rosy-file-server.
+Provides: rosy-file-server-any
+
+Package: routelinkd
+Version: 1.0.0-r3
+Depends: libc, libubox20260213, libubus20251202, libuci20250120, libblobmsg-json20260213, libjson-c5, libmnl0, kmod-nf-conntrack-netlink, uclient-fetch, tc-tiny, kmod-sched-core, kmod-sched-flower, kmod-ifb, ca-bundle
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 163840
+Filename: routelinkd_1.0.0-r3_mipsel_24kc.ipk
+Size: 93366
+SHA256sum: bf4ff80ca42f6d02bab2988eb5ef4b5543d88075a26241ccb0d4f1f59c3d4b60
+Description:  Records upload and download traffic of every LAN device from conntrack
+ accounting, and on access points the signal, rates and channel busy time
+ of wireless stations (nl80211), the latency to probe targets with an
+ outage log, and runs router-side speed tests (uclient-fetch). Sets
+ per-device speed limits (tc) and data quotas (nftables), logs DNS answers
+ and where devices go, and sends push messages. Serves everything over
+ ubus (object "routelink") for LuCI and the RouteLink app.
+Provides: routelinkd-any
+URL: https://github.com/tsix2019/RouteLink
+
+Package: rrm-nr-distributor
+Version: 0.0.1-r1
+Depends: libc, umdns
+Section: opt
+Architecture: all
+Installed-Size: 20480
+Filename: rrm-nr-distributor_0.0.1-r1_all.ipk
+Size: 2653
+SHA256sum: 6fa6abf4512a3ec947442f4632b47ef4a2b92ea6807d2f992479694c27f253dc
+Description:  802.11k Neighbor Report distributor daemon
+Provides: rrm-nr-distributor-any
+
+Package: rsim-card-pcsc
+Version: 0.1.1_p28-r15
+Depends: libc, libusb-1.0-0, libpcsclite, pcscd, ccid
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 92160
+Filename: rsim-card-pcsc_0.1.1_p28-r15_mipsel_24kc.ipk
+Size: 46931
+SHA256sum: 0b170ccc45014b1978fcf01009226063d82771482a3c1fae2b3f68ad12061fbd
+Description:  rsim-card with the PC/SC backend as well (pcsc:<reader name or index>):
+ any CCID smart-card reader through pcscd, besides the Smartmouse USB,
+ Phoenix and AT readers. Installed instead of rsim-card; pulls in pcscd
+ and the CCID driver. `rsim-card --list` shows the readers pcscd knows.
+Conflicts: rsim-card
+Provides: rsim-card-pcsc-any, rsim-card
+
+Package: rsim-card
+Version: 0.1.1_p28-r15
+Depends: libc, libusb-1.0-0
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: rsim-card_0.1.1_p28-r15_mipsel_24kc.ipk
+Size: 45533
+SHA256sum: bb0aebedea6e2ebb49e49670c7251c1f19d987fe59877008303429baedb41db0
+Description:  The card-side helper of wwand-rsim on its own: it owns a SIM card reader
+ (Phoenix/Smartmouse serial readers, the WB Electronics Smartmouse USB over
+ libusb) or the SIM of a modem it reaches over its AT port (at:<tty>,
+ AT+CSIM; that modem's radio is switched off while its card is lent), and
+ speaks JSON lines on stdin/stdout; a paired phone's SIM over the
+ Bluetooth SIM Access Profile (bt:<address>, kernel sockets only); or a
+ card in an osmo-remsim SIM bank, as its RSPRO client
+ (rspro:<server>[:port][/<bank>:<slot>], used by the router itself — never
+ served over SSH). `rsim-card --list` shows what the machine offers; `rsim-card --serve` is
+ the forced command for the router's SSH key. Install it on a router that only holds
+ the reader or the modem (a SIM host); the router with the using modem
+ reaches it over SSH (rsim_reader ssh:<user>@<host>:<reader>). Needs
+ nothing of wwand.
+Provides: rsim-card-any
+
+Package: rtp2httpd
+Version: 3.17.2-r4
+Depends: libc
+License: GPL-2.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 563200
+Filename: rtp2httpd_3.17.2-r4_mipsel_24kc.ipk
+Size: 455746
+SHA256sum: efb1cf7231171f60ece94308073e670d19ceafc36997e7d34331c260afb44f19
+Description:  rtp2httpd converts RTP/UDP/RTSP media into http stream.
+ It acts as a tiny HTTP server. When client connect,
+ pre-configured multicast RTP service is choosen by URL.
+ Program then join pre-configured multicast address and translate
+ incoming RTP data to HTTP stream.
+Provides: rtp2httpd-any
+URL: https://github.com/stackia/rtp2httpd
+
+Package: safeshield
+Version: 0.3.29-r8
+Depends: dnsmasq (>=2.93), libc, jshn, jsonfilter, uci, uclient-fetch, curl, dnsmasq, gzip, coreutils-sort, coreutils-cksum, procd, rpcd, rpcd-mod-ucode, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
+License: GPL-3.0-or-later
+Section: net
+Architecture: all
+Installed-Size: 389120
+Filename: safeshield_0.3.29-r8_all.ipk
+Size: 82968
+SHA256sum: f7ac7230f4d799b17ae3d1753c55dbb74c05032e354f0f53dc9182cad6eb6102
+Description:  SafeShield is a Lightweight, DNS-based protection for OpenWrt — block ads and phishing sites.
+Provides: safeshield-any
+URL: https://github.com/Junatum/safeshield
+
+Package: scutclient
+Version: 3.1.3-r2
+Depends: libc
+License: AGPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: scutclient_3.1.3-r2_mipsel_24kc.ipk
+Size: 14933
+SHA256sum: 2c570625f4ae3bfa101ff27ac25f384f86fd7d9a34ac564e136ebeaa03f67b07
+Description:  Support SCUT private authentication protocol.
+Provides: scutclient-any
+URL: https://github.com/scutclient/scutclient
+
+Package: sendat
+Version: 2023.10.26~624c58f6-r4
+Depends: libc, libpthread
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: sendat_2023.10.26~624c58f6-r4_mipsel_24kc.ipk
+Size: 3294
+SHA256sum: 5866125a7e0e1436801431ddbf024e1760bcae851ec77e4b3489bb7484eaa403
+Description:  Send AT Commnad
+Provides: sendat-any
+
+Package: shadowsocks-libev-ss-local
+Version: 3.3.5-r5
+Depends: libc, libev, libmbedtls21, libpthread, libsodium, shadowsocks-libev-config, libpcre2
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 133120
+Filename: shadowsocks-libev-ss-local_3.3.5-r5_mipsel_24kc.ipk
+Size: 51536
+SHA256sum: f94252d9989c57cb04a357ef3b465ff8b3a087340a2edcc363c166c6116c6184
+Description:  shadowsocks-libev ss-local
+Provides: shadowsocks-libev-ss-local-any
+URL: https://github.com/shadowsocks/shadowsocks-libev
+CPE-ID: cpe:/a:shadowsocks:shadowsocks-libev
+
+Package: shadowsocks-libev-ss-redir
+Version: 3.3.5-r5
+Depends: libc, libev, libmbedtls21, libpthread, libsodium, shadowsocks-libev-config
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 122880
+Filename: shadowsocks-libev-ss-redir_3.3.5-r5_mipsel_24kc.ipk
+Size: 46942
+SHA256sum: d0ad8800541e711c42be4a945d67d623d1ae55d622e9eed0534c4ee15049ba26
+Description:  shadowsocks-libev ss-redir
+Provides: shadowsocks-libev-ss-redir-any
+URL: https://github.com/shadowsocks/shadowsocks-libev
+CPE-ID: cpe:/a:shadowsocks:shadowsocks-libev
+
+Package: shadowsocks-libev-ss-rules
+Version: 3.3.5-r5
+Depends: libc, firewall4, ip, resolveip, ucode, ucode-mod-fs, shadowsocks-libev-ss-redir, shadowsocks-libev-config, kmod-nft-tproxy
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 20480
+Filename: shadowsocks-libev-ss-rules_3.3.5-r5_mipsel_24kc.ipk
+Size: 2746
+SHA256sum: a3f14e5b2eef581f3bc3a5d18e37f0111688b3fdabe25fd44cff22bfaedc0d5f
+Description:  shadowsocks-libev ss-rules
+Provides: shadowsocks-libev-ss-rules-any
+URL: https://github.com/shadowsocks/shadowsocks-libev
+CPE-ID: cpe:/a:shadowsocks:shadowsocks-libev
+
+Package: shadowsocks-libev-ss-server
+Version: 3.3.5-r5
+Depends: libc, libev, libmbedtls21, libpthread, libsodium, shadowsocks-libev-config, libcares, libpcre2
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 143360
+Filename: shadowsocks-libev-ss-server_3.3.5-r5_mipsel_24kc.ipk
+Size: 56017
+SHA256sum: df60e30e826c3ac45d7cdfc1a61940284bcae874ec04d63bd887cb342677ac9a
+Description:  shadowsocks-libev ss-server
+Provides: shadowsocks-libev-ss-server-any
+URL: https://github.com/shadowsocks/shadowsocks-libev
+CPE-ID: cpe:/a:shadowsocks:shadowsocks-libev
+
+Package: shadowsocks-libev-ss-tunnel
+Version: 3.3.5-r5
+Depends: libc, libev, libmbedtls21, libpthread, libsodium, shadowsocks-libev-config
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 112640
+Filename: shadowsocks-libev-ss-tunnel_3.3.5-r5_mipsel_24kc.ipk
+Size: 45140
+SHA256sum: 9656c1f34b4bd0eeb77b1ca29c9f51603a4b39b3e6282357a1de4e870115f50c
+Description:  shadowsocks-libev ss-tunnel
+Provides: shadowsocks-libev-ss-tunnel-any
+URL: https://github.com/shadowsocks/shadowsocks-libev
+CPE-ID: cpe:/a:shadowsocks:shadowsocks-libev
+
+Package: shadowsocks-rust-sslocal
+Version: 1.25.0-r2
+Depends: libc
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10045440
+Filename: shadowsocks-rust-sslocal_1.25.0-r2_mipsel_24kc.ipk
+Size: 4159416
+SHA256sum: 4c216b7ca118cdd68678d489253c2ff358f97309fb8340c5a2e190cd8940f32c
+Description:  shadowsocks-rust sslocal
+Provides: shadowsocks-rust-sslocal-any
+URL: https://github.com/shadowsocks/shadowsocks-rust
+
+Package: shadowsocks-rust-ssmanager
+Version: 1.25.0-r2
+Depends: libc
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 8017920
+Filename: shadowsocks-rust-ssmanager_1.25.0-r2_mipsel_24kc.ipk
+Size: 3334484
+SHA256sum: 80a0bc3077d2aa1d511b0bd18dc36072cb67d48d5a1e00e6c50cdd02924bd65f
+Description:  shadowsocks-rust ssmanager
+Provides: shadowsocks-rust-ssmanager-any
+URL: https://github.com/shadowsocks/shadowsocks-rust
+
+Package: shadowsocks-rust-ssserver
+Version: 1.25.0-r2
+Depends: libc
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 7884800
+Filename: shadowsocks-rust-ssserver_1.25.0-r2_mipsel_24kc.ipk
+Size: 3269389
+SHA256sum: f738f7e2d625115aeb950c96ea963df4a045e54d97713520cb593003a46a7344
+Description:  shadowsocks-rust ssserver
+Provides: shadowsocks-rust-ssserver-any
+URL: https://github.com/shadowsocks/shadowsocks-rust
+
+Package: shadowsocks-rust-ssservice
+Version: 1.25.0-r2
+Depends: libc
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10639360
+Filename: shadowsocks-rust-ssservice_1.25.0-r2_mipsel_24kc.ipk
+Size: 4359326
+SHA256sum: 894ed51d763ea809bdffde09b8e679bbb6771bcc2a19642031d9fd4facb31d6d
+Description:  shadowsocks-rust ssservice
+Provides: shadowsocks-rust-ssservice-any
+URL: https://github.com/shadowsocks/shadowsocks-rust
+
+Package: shadowsocks-rust-ssurl
+Version: 1.25.0-r2
+Depends: libc
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 2498560
+Filename: shadowsocks-rust-ssurl_1.25.0-r2_mipsel_24kc.ipk
+Size: 1047796
+SHA256sum: 0556881839d75cbc73503d4485d476ff977d7f0e25a03080d328905de23c4f02
+Description:  shadowsocks-rust ssurl
+Provides: shadowsocks-rust-ssurl-any
+URL: https://github.com/shadowsocks/shadowsocks-rust
+
+Package: shadowsocksr-libev-ssr-check
+Version: 2.5.6-r5
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: shadowsocksr-libev-ssr-check_2.5.6-r5_mipsel_24kc.ipk
+Size: 3031
+SHA256sum: 556b7046790bc68f1937114df7a39b5df291838f65dc552b4cd2a7ffa995c719
+Description:  shadowsocksr-libev ssr-check
+Provides: shadowsocksr-libev-ssr-check-any
+URL: https://github.com/shadowsocksrr/shadowsocksr-libev
+
+Package: shadowsocksr-libev-ssr-local
+Version: 2.5.6-r5
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 153600
+Filename: shadowsocksr-libev-ssr-local_2.5.6-r5_mipsel_24kc.ipk
+Size: 63426
+SHA256sum: 852b234cd7ac8314389954201d671d5b2124d441cf9f4b783a6bd7bf58b9dba7
+Description:  shadowsocksr-libev ssr-local
+Provides: shadowsocksr-libev-ssr-local-any
+URL: https://github.com/shadowsocksrr/shadowsocksr-libev
+
+Package: shadowsocksr-libev-ssr-nat
+Version: 2.5.6-r5
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: shadowsocksr-libev-ssr-nat_2.5.6-r5_mipsel_24kc.ipk
+Size: 3024
+SHA256sum: ddfd4e384b85e2b723ad040e218754d8d9341a9dbd2a308e0bc0be7f438d54ec
+Description:  shadowsocksr-libev ssr-nat
+Provides: shadowsocksr-libev-ssr-nat-any
+URL: https://github.com/shadowsocksrr/shadowsocksr-libev
+
+Package: shadowsocksr-libev-ssr-redir
+Version: 2.5.6-r5
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 143360
+Filename: shadowsocksr-libev-ssr-redir_2.5.6-r5_mipsel_24kc.ipk
+Size: 57500
+SHA256sum: 6c6f013eb44c4311ca225de671d7adb16ec2a74bdfdc426c6050e09ba74b756f
+Description:  shadowsocksr-libev ssr-redir
+Provides: shadowsocksr-libev-ssr-redir-any
+URL: https://github.com/shadowsocksrr/shadowsocksr-libev
+
+Package: shadowsocksr-libev-ssr-server
+Version: 2.5.6-r5
+Depends: libc, libev, libsodium, libopenssl3, libpthread, libpcre2, libudns, zlib
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 163840
+Filename: shadowsocksr-libev-ssr-server_2.5.6-r5_mipsel_24kc.ipk
+Size: 66031
+SHA256sum: a743613386318ede9c0f11a351327bc82ec8fbb96e8b3ed744030850647db383
+Description:  shadowsocksr-libev ssr-server
+Provides: shadowsocksr-libev-ssr-server-any
+URL: https://github.com/shadowsocksrr/shadowsocksr-libev
+
+Package: shellsync
+Version: 0.2-r1
+Depends: libc, libpthread, kmod-macvlan
+Section: opt
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: shellsync_0.2-r1_mipsel_24kc.ipk
+Size: 2736
+SHA256sum: 0fe741b034126e697e4d2896083f6e2cb680978400991e219d2f1af5912eb0cc
+Description:  A tool to sync different shell scripts.
+ Based on syncppp patch by morfast.
+Provides: shellsync-any
+
+Package: shunt
+Version: 0.5.0-r18
+Depends: libc, ucode, ucode-mod-fs, ucode-mod-socket, ucode-mod-uci, ucode-mod-uloop, ucode-mod-resolv, ucode-mod-ubus, ucode-mod-rtnl, ucode-mod-log, rpcd-mod-ucode, nftables-json
+License: GPL-3.0-or-later
+Section: net
+Architecture: all
+Installed-Size: 174080
+Filename: shunt_0.5.0-r18_all.ipk
+Size: 51544
+SHA256sum: b80c8a6c3b7957386a652bd90a6a476ac2b6e28507992adb1f2a2add0c7ae4ba
+Description:  Routes traffic by source, destination and domain into policy interfaces.
+ Domain addresses are learned resolver-independently: a poll loop resolves the
+ configured names and a passive AF_PACKET observer picks every DNS answer off
+ the wire, so shunt works unchanged with dnsmasq, unbound or any other backend.
+ Marks are applied via an own nftables table with per-element
+ counters, routing via fwmark rules and per-policy tables written over
+ rtnetlink, with gateway discovery and interface events from netifd.
+Provides: shunt-any
+
+Package: simple-obfs-client
+Version: 0.0.5-r1
+Depends: libc, libpthread, libev
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: simple-obfs-client_0.0.5-r1_mipsel_24kc.ipk
+Size: 24870
+SHA256sum: aa1dbd094b4eeacf481b5009e2578efe090662c6b42f9ff42802f43e7a7ded6a
+Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
+Provides: simple-obfs-client-any, simple-obfs
+URL: https://github.com/shadowsocks/simple-obfs
+
+Package: simple-obfs-server
+Version: 0.0.5-r1
+Depends: libc, libpthread, libev
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: simple-obfs-server_0.0.5-r1_mipsel_24kc.ipk
+Size: 26699
+SHA256sum: 2fed51056d6142b551592b8dfe5ad1af72f56aa90cf98cefb45f119611eb5d53
+Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
+Provides: simple-obfs-server-any
+URL: https://github.com/shadowsocks/simple-obfs
+
+Package: simple-obfs
+Version: 0.0.5-r3
+Depends: libc, libpthread, libev
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: simple-obfs_0.0.5-r3_mipsel_24kc.ipk
+Size: 28737
+SHA256sum: b020f2208542ec7ffd7ceab601505eb97578d84be95fa7e6b8f9ee02b361be2c
+Description:  Simple-obfs is a simple obfusacting tool, designed as plugin server of shadowsocks.
+URL: https://github.com/shadowsocks/simple-obfs
+
+Package: simpleproxy
+Version: 3.5-r2
+Depends: libc
+License: GPLv2
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: simpleproxy_3.5-r2_mipsel_24kc.ipk
+Size: 10084
+SHA256sum: f20e9fa7b8a33aba4f38690f12fabba92eb6db68e04b586faf809931cf858b68
+Description:  Simpleproxy is a simple TCP proxy. It accepts connections on a local
+ TCP port and forward them to anoter port on a remote host via TCP.
+URL: https://github.com/vzaliva/simpleproxy
+
+Package: sing-box
+Version: 1.14.10-r43
+Depends: libc, ca-bundle, kmod-inet-diag, kmod-netlink-diag, kmod-tun
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 63764480
+Filename: sing-box_1.14.10-r43_mipsel_24kc.ipk
+Size: 19352545
+SHA256sum: cf4b064c0daea934b3373243a463c78402eab0d3aaa6223437c0c2714425799a
+Description:  Sing-box is a universal proxy platform which supports hysteria, SOCKS, Shadowsocks,
+ ShadowTLS, Tor, trojan, VLess, VMess, WireGuard and so on.
+Provides: sing-box-any
+URL: https://sing-box.sagernet.org/
+
+Package: smart-reboot
+Version: 1
+Depends: libc, busybox, uci, ucode, ucode-mod-uci, ucode-mod-log
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 20480
+Filename: smart-reboot_1_mipsel_24kc.ipk
+Size: 3313
+SHA256sum: bd0fd4abfce50198c92df45400003241fb0f86c7569118cdc5004ab194e9d6e6
+Description:  Reboot router at configured dawn time only when monitored interfaces are idle.
+Provides: smart-reboot-any
+
+Package: smart-srun
+Version: 0.0.0-r8
+Depends: libc, ca-bundle, uci, ubus, procd, rpcd, rpcd-mod-iwinfo
+License: WTFPL
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10209280
+Filename: smart-srun_0.0.0-r8_mipsel_24kc.ipk
+Size: 3419402
+SHA256sum: 79bc9da60f6ab85b412ad3877596e50e903573d62ecda4267e17e2394c31dd55
+Description:  Go authentication daemon and CLI for SMART SRun campus networks.
+Conflicts: luci-app-smart-srun-bundle
+Provides: smart-srun-any
+
+Package: smartdns-ui
+Version: 48.5-r14
+Depends: libc, smartdns
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 13742080
+Filename: smartdns-ui_48.5-r14_mipsel_24kc.ipk
+Size: 6601905
+SHA256sum: 2a799fa5a879a6c44d7df6b4513e62ec332efdbd8d2ca8722ef3fd1af6810b74
+Description:  A dashboard ui for smartdns server.
+Provides: smartdns-ui-any
+URL: https://www.github.com/pymumu/smartdns/
+
+Package: smartdns
+Version: 48.5-r14
+Depends: libc, libpthread, libopenssl3, libatomic1, zlib
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 409600
+Filename: smartdns_48.5-r14_mipsel_24kc.ipk
+Size: 202668
+SHA256sum: ab772451ef97278a2dfcbd1b45838154548ef95cbded5689343c5b07ce565511
+Description:  SmartDNS is a local DNS server which accepts DNS query requests from local network clients,
+ gets DNS query results from multiple upstream DNS servers concurrently, and returns the fastest IP to clients.
+ Unlike dnsmasq's all-servers, smartdns returns the fastest IP, and encrypt DNS queries with DoT or DoH. 
+Provides: smartdns-any
+URL: https://www.github.com/pymumu/smartdns/
+
+Package: sms-tool
+Version: 2026.08.15~866e7d72-r2
+Depends: libc
+License: Apache-2.0
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: sms-tool_2026.08.15~866e7d72-r2_mipsel_24kc.ipk
+Size: 10689
+SHA256sum: 180c387f2708cbe1cc667ac787ca2090420191fea4501e8edfb0f91ab6fe20c7
+Description:  SMS tool for 3G/4G/5G modems
+Provides: sms-tool-any
+URL: https://github.com/obsy/sms_tool
+
+Package: smscontrol
+Version: 1-r2
+Depends: libc, smstools3-fix
+Section: utils
+Architecture: all
+Installed-Size: 20480
+Filename: smscontrol_1-r2_all.ipk
+Size: 2831
+SHA256sum: db5110be40cd0c6036996fc5cebd0544814cd90ab68e988ebb610983c6c3b4c9
+Description:  Utility to send CLI commands over sms and calls
+Provides: smscontrol-any
+
+Package: smstools3-fix
+Version: 3.1.21-r1
+Depends: libc
+License: GPL-2.0
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 225280
+Filename: smstools3-fix_3.1.21-r1_mipsel_24kc.ipk
+Size: 108413
+SHA256sum: 3cdbaeb944561702acc614cf72d79d0030c1b11e02f25a9273583d4bfc1d8433
+Description:  SMS Server Tools 3
+Provides: smstools3-fix-any
+URL: http://smstools3.kekekasvi.com/
+
+Package: snmp-mibs-ssl
+Version: 5.9.4-r1
+Depends: libc
+License: MIT BSD-3-Clause-Clear
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 1955840
+Filename: snmp-mibs-ssl_5.9.4-r1_mipsel_24kc.ipk
+Size: 341800
+SHA256sum: b2c4be157cece9096f53957c8565749e68a29e8eed82a319c61d9bd07550eae9
+Description:  Simple Network Management Protocol (SNMP) is a widely used protocol for
+ monitoring the health and welfare of network equipment (eg. routers),
+ computer equipment and even devices like UPSs. Net-SNMP is a suite of
+ applications used to implement SNMP v1, SNMP v2c and SNMP v3 using both
+ IPv4 and IPv6.
+ .
+ This package contains SNMP MIB-Files.
+Provides: snmp-mibs-ssl-any
+URL: http://www.net-snmp.org/
+CPE-ID: cpe:/a:net-snmp:net-snmp
+
+Package: snmp-utils-ssl
+Version: 5.9.4-r1
+Depends: libc, libnetsnmp-ssl
+License: MIT BSD-3-Clause-Clear
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 409600
+Filename: snmp-utils-ssl_5.9.4-r1_mipsel_24kc.ipk
+Size: 21577
+SHA256sum: 06e52c3a89c0968f77ffd34d24df2c106840fbd195fc792812a636f7623f8abd
+Description:  Simple Network Management Protocol (SNMP) is a widely used protocol for
+ monitoring the health and welfare of network equipment (eg. routers),
+ computer equipment and even devices like UPSs. Net-SNMP is a suite of
+ applications used to implement SNMP v1, SNMP v2c and SNMP v3 using both
+ IPv4 and IPv6.
+ .
+ This package contains SNMP client utilities:
+ - snmpget
+ - snmpset
+ - snmpstatus
+ - snmptest
+ - snmptrap
+ - snmpwalk
+Provides: snmp-utils-ssl-any
+URL: http://www.net-snmp.org/
+CPE-ID: cpe:/a:net-snmp:net-snmp
+
+Package: snmpd-ssl
+Version: 5.9.4-r1
+Depends: libc, libnetsnmp-ssl
+License: MIT BSD-3-Clause-Clear
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 92160
+Filename: snmpd-ssl_5.9.4-r1_mipsel_24kc.ipk
+Size: 10808
+SHA256sum: 25c4231b2d45a92955bf1de063cd9412670469b05b07836fbebcc386f8d55e90
+Description:  Simple Network Management Protocol (SNMP) is a widely used protocol for
+ monitoring the health and welfare of network equipment (eg. routers),
+ computer equipment and even devices like UPSs. Net-SNMP is a suite of
+ applications used to implement SNMP v1, SNMP v2c and SNMP v3 using both
+ IPv4 and IPv6.
+ .
+ This package contains the SNMP agent, dynamically linked.
+Provides: snmpd-ssl-any
+URL: http://www.net-snmp.org/
+CPE-ID: cpe:/a:net-snmp:net-snmp
+
+Package: snmptrapd-ssl
+Version: 5.9.4-r1
+Depends: libc, libnetsnmp-ssl
+License: MIT BSD-3-Clause-Clear
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 143360
+Filename: snmptrapd-ssl_5.9.4-r1_mipsel_24kc.ipk
+Size: 19978
+SHA256sum: ed1e0afbc932a5e3c80d4c099bdc03bd143d1ca6ab1518de24dea41ac4609c98
+Description:  Simple Network Management Protocol (SNMP) is a widely used protocol for
+ monitoring the health and welfare of network equipment (eg. routers),
+ computer equipment and even devices like UPSs. Net-SNMP is a suite of
+ applications used to implement SNMP v1, SNMP v2c and SNMP v3 using both
+ IPv4 and IPv6.
+ .
+ This package contains the SNMP notification receiver.
+Provides: snmptrapd-ssl-any
+URL: http://www.net-snmp.org/
+CPE-ID: cpe:/a:net-snmp:net-snmp
+
+Package: speedtest-cli
+Version: 2.1.3-r5
+Depends: libc, python3-light, python3-pkg-resources, python3-xml, python3-email, python3-urllib, python3-codecs, python3-openssl
+License: Apache-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 133120
+Filename: speedtest-cli_2.1.3-r5_mipsel_24kc.ipk
+Size: 46043
+SHA256sum: e6687efc08b48b6bd055efd74966122e6ea84021dc9ddc42906cd3fd694bfce0
+Description:  Command line interface for testing internet bandwidth using speedtest.net
+URL: https://github.com/sivel/speedtest-cli
+
+Package: speedtestc
+Version: 0~5bd807bc-r3
+Depends: libc, libopenssl3
+License: GPL-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: speedtestc_0~5bd807bc-r3_mipsel_24kc.ipk
+Size: 9605
+SHA256sum: b70886e839f0395238305b5269303864ecec0a4a5c50c8513f1df53c294ac350
+Description:  Client for SpeedTest.net infrastructure written in pure C99 standard using only POSIX libraries.
+
+Package: sqm-autorate
+Version: 0.1-r9
+Depends: libc, bash, tsping, rpcd
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 174080
+Filename: sqm-autorate_0.1-r9_mipsel_24kc.ipk
+Size: 37252
+SHA256sum: 831833891367cfb4ae8c32a4d3a00a30e9c657acc2c0f9fbb5e004935ea8298d
+Description:  SQM Autorate
+Provides: sqm-autorate-any
+
+Package: sqm-scripts-extra
+Version: 2016-06-08-r1
+Depends: libc, sqm-scripts
+License: GPLv2
+Section: net
+Architecture: all
+Installed-Size: 40960
+Filename: sqm-scripts-extra_2016-06-08-r1_all.ipk
+Size: 3233
+SHA256sum: 9ebab077c9cd9fa65457773b999b7176a47718a8036333619f8cb45eddedb462
+Description:  A set of experimental scripts for sqm-scripts QoS package. The contents of this package may
+ change as new qdiscs like 'cake' are developed and tested.
+Provides: sqm-scripts-extra-any
+
+Package: srelay
+Version: 0.4.8p3-r2
+Depends: libc, libpthread
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: srelay_0.4.8p3-r2_mipsel_24kc.ipk
+Size: 20566
+SHA256sum: bb69dbce331deb90ffc5d65c8283db144fcf0941ee163b40b155fc79a0e91d91
+Description:  A socks 4/5 proxy server
+URL: http://www.c-wind.com/srelay/
+
+Package: ss-redir
+Version: 0.1.0-r1
+Depends: libc, shadowsocks-libev-ss-redir
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 20480
+Filename: ss-redir_0.1.0-r1_mipsel_24kc.ipk
+Size: 2673
+SHA256sum: 91244eaa6660a9c52ae5628e5df258b13fa4d84771e56b7e6c4fa2567e78f028
+Description:  simplify ss-redir usage
+Provides: ss-redir-any
+
+Package: ssd1306
+Version: 2024.10.11~7ea348e4-r1
+Depends: libc
+License: MIT
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: ssd1306_2024.10.11~7ea348e4-r1_mipsel_24kc.ipk
+Size: 5878
+SHA256sum: 01f66dd6b78fdcf8c6dc43249320ca2e24ff4c517e42c74ce7de55aa10d781d9
+Description:  SSD1306 oled I2C driver working in linux
+Provides: ssd1306-any
+URL: https://github.com/armlabs/ssd1306_linux
+
+Package: ssw
+Version: 0.0.4-r6
+Depends: libc, modemmanager, mwan3
+Section: opt
+Architecture: all
+Installed-Size: 20480
+Filename: ssw_0.0.4-r6_all.ipk
+Size: 4633
+SHA256sum: 044b3213e2a05f819b15e0d02b6a94dc46320a46e32c30d5a1efd5a206dd9a68
+Description:  SIM-card tracker for HuastLink HC-G60 and ZBTLint ZBT-WE2806-A
+ or similar CPE-routers with two SIM slots and one 4g/5G modem
+Provides: ssw-any
+
+Package: stm32flash-gd
+Version: 0.7-r1
+Depends: libc
+License: GPL-2.0-or-later
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: stm32flash-gd_0.7-r1_mipsel_24kc.ipk
+Size: 18141
+SHA256sum: 86a03c92ee58ed9d204e34c53c780b273f95f4fee4fd83dd322e2e806ecdbd85
+Description:  This tool can be used to burn firmware images to STM32 ARM processors
+ using the built-in serial bootloader.
+Provides: stm32flash-gd-any
+URL: https://sourceforge.net/projects/stm32flash
+
+Package: stuntman-client
+Version: 1.2.17~1582042c-r2
+Depends: libc, libpthread, libstdcpp6, libopenssl3
+License: Apache-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 102400
+Filename: stuntman-client_1.2.17~1582042c-r2_mipsel_24kc.ipk
+Size: 38418
+SHA256sum: 4c9006969fe144ea476dc2145573331021637bf7619f384d8ab99b3dfc9a6f33
+Description:  An open source STUN server and client code by john selbie. Compliant with the latest RFCs including 5389, 5769, and 5780. Also includes backwards compatibility for RFC 3489.
+Provides: stuntman-client-any
+URL: https://github.com/jselbie/stunserver
+
+Package: stuntman-server
+Version: 1.2.17~1582042c-r2
+Depends: libc, libpthread, libstdcpp6, libopenssl3
+License: Apache-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 225280
+Filename: stuntman-server_1.2.17~1582042c-r2_mipsel_24kc.ipk
+Size: 92589
+SHA256sum: f8e99cb149c293121befa6b68bd5a54584e88e5850637027a340e78960d8abba
+Description:  An open source STUN server and client code by john selbie. Compliant with the latest RFCs including 5389, 5769, and 5780. Also includes backwards compatibility for RFC 3489.
+Provides: stuntman-server-any
+URL: https://github.com/jselbie/stunserver
+
+Package: stuntman-testcode
+Version: 1.2.17~1582042c-r2
+Depends: libc, libpthread, libstdcpp6, libopenssl3
+License: Apache-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 163840
+Filename: stuntman-testcode_1.2.17~1582042c-r2_mipsel_24kc.ipk
+Size: 64154
+SHA256sum: 6d31d694ea00960f77cc943268453c94db900c29ec3d6f6f16ec152f53ba5a81
+Description:  An open source STUN server and client code by john selbie. Compliant with the latest RFCs including 5389, 5769, and 5780. Also includes backwards compatibility for RFC 3489.
+Provides: stuntman-testcode-any
+URL: https://github.com/jselbie/stunserver
+
+Package: sub-web
+Version: 2025.02.09~39932f55-r1
+Depends: libc, subconverter
+License: MIT
+Section: net
+Architecture: all
+Installed-Size: 51200
+Filename: sub-web_2025.02.09~39932f55-r1_all.ipk
+Size: 8435
+SHA256sum: 727755f3c9842c7d2cb3f6dcb093336ac50aa55b86b2293404cb430288826389
+Description:  A WebUI for generating proxy subscription url.
+Provides: sub-web-any
+URL: https://github.com/cmliu/SUBWEB
+
+Package: subconverter
+Version: 0.9.0~5b8d3af0-r2
+Depends: libc, libatomic1, libcron, libcurl4, libevent2-7, libpcre2, libquickjs, libstdcpp6, libyaml-cpp0.8
+License: GPL-3.0
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 5212160
+Filename: subconverter_0.9.0~5b8d3af0-r2_mipsel_24kc.ipk
+Size: 1519507
+SHA256sum: 63d248253191fc5c8c1c5e57ab5b7fab5a85862c71dbf48d29679ab940dbc48d
+Description:  Utility to convert between various proxy subscription format
+Provides: subconverter-any
+URL: https://github.com/tindy2013/subconverter
+
+Package: sunxi-tools
+Version: 2026.11.05-r3
+Depends: libc, libusb-1.0-0, zlib, libfdt
+License: GPL-2.0-or-later
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 112640
+Filename: sunxi-tools_2026.11.05-r3_mipsel_24kc.ipk
+Size: 39927
+SHA256sum: b28d18e9bd580e0f8d9b45ab3f28fbb68b948a96ec926be7ad6814809aea3a6c
+Description:  Utilities for Allwinner SoCs, including FEL USB communication,
+ FEX conversion, boot image inspection, NAND partition management,
+ GPIO access and DRAM information.
+Provides: sunxi-tools-any
+URL: https://github.com/linux-sunxi/sunxi-tools
+
+Package: supervisor-src
+Version: 4.1.0-r1
+Depends: libc
+License: MIT
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 1413120
+Filename: supervisor-src_4.1.0-r1_mipsel_24kc.ipk
+Size: 228915
+SHA256sum: f8849df1ce8236dc9e35afdc511495051c5c77f4b2c18d782b0dc6156122b875
+Description:  Supervisor is a client/server system that allows its users
+ to control a number of processes on UNIX-like operating systems.
+ 
+ This package contains the Python source files for supervisor.
+URL: http://supervisord.org
+
+Package: supervisor
+Version: 4.1.0-r1
+Depends: libc, python3, python3-setuptools
+License: MIT
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 2222080
+Filename: supervisor_4.1.0-r1_mipsel_24kc.ipk
+Size: 636506
+SHA256sum: f007dfd504a07ac21f02f54904b82788efd9edb10cc3631ef86ce602811ccfa7
+Description:  Supervisor is a client/server system that allows its users
+ to control a number of processes on UNIX-like operating systems.
+URL: http://supervisord.org
+
+Package: svcontrol
+Version: 1-r1
+Depends: libc
+Section: utils
+Architecture: all
+Installed-Size: 10240
+Filename: svcontrol_1-r1_all.ipk
+Size: 1339
+SHA256sum: 667660705a5a493a90d49478b54c3c42cbe4fcd973aca58889a15d5d70b058c7
+Description:  This package contains a utility
+Provides: svcontrol-any
+
+Package: svupgrade
+Version: 48.7.1.2.1-r1
+Depends: libc
+Section: utils
+Architecture: all
+Installed-Size: 71680
+Filename: svupgrade_48.7.1.2.1-r1_all.ipk
+Size: 58734
+SHA256sum: b2a7d9c8333a69c511f64017419447b7d6a10f213da2b600ff1f7758a1b76f3d
+Description:  This package contains a script and fw for supervisor update
+Provides: svupgrade-any
+
+Package: switch-lan-play
+Version: 0.2.3-r1
+Depends: libc, libpcap1, libpthread, libstdcpp6, libatomic1
+License: GPLv3
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 337920
+Filename: switch-lan-play_0.2.3-r1_mipsel_24kc.ipk
+Size: 137898
+SHA256sum: 2f129e58c97c071a69c51f675881485603663c53c7e16191e0e802ed1c7985ef
+Description:  Make you and your friends play games like in a LAN.
+Provides: switch-lan-play-any
+
+Package: sysuh3c
+Version: 2019.03.01~8a3e0b5a-r1
+Depends: libc
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: sysuh3c_2019.03.01~8a3e0b5a-r1_mipsel_24kc.ipk
+Size: 7655
+SHA256sum: 33087bf1f0ed5a62c67b130b16064b414aeb5ac3625c4bbb490f8432bcc9823c
+Description:  H3C client for Sun Yat-sen University
+Provides: sysuh3c-any
+
+Package: tailscale-next
+Version: 1.106.6-r9
+Depends: libc, ca-bundle, kmod-tun, iptables
+License: BSD-3-Clause
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 55664640
+Filename: tailscale-next_1.106.6-r9_mipsel_24kc.ipk
+Size: 18051259
+SHA256sum: 4d8c935eea6edd8cb979d4ce64ce9820efc9a0722a73b521a8c1531029e3c327
+Description:  It creates a secure network between your servers, computers,
+ and cloud instances. Even when separated by firewalls or subnets.
+ This package contains official pre-built static binaries.
+Conflicts: tailscale, tailscaled
+Provides: tailscale-next-any, tailscale, tailscaled
+URL: https://tailscale.com
+CPE-ID: cpe:/a:tailscale:tailscale
+
+Package: taskd
+Version: 1.0.3-r1
+Depends: libc, procd, script-utils, coreutils, coreutils-stty
+Section: utils
+Architecture: all
+Installed-Size: 20480
+Filename: taskd_1.0.3-r1_all.ipk
+Size: 2496
+SHA256sum: 21ddbe395bfbabfd20fb380ee88627f97d3db86c13ff833d2430e4e03ec8da82
+Description:  Simple Task Manager based on procd
+Provides: taskd-any
+
+Package: tcping-simple
+Version: 1.3.5-r1
+Depends: libc
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: tcping-simple_1.3.5-r1_mipsel_24kc.ipk
+Size: 3334
+SHA256sum: 83fcb83eafca8a5d5f62791d23eaf04080bf3ea0ac80c9add672b5035ca7c8a8
+Description:  tcping support ipv4/ipv6 dual-stack in linux, the operation is similar
+ to ping but it does not use the ICMP protocol.
+URL: https://github.com/MushrooM93/tcping
+
+Package: tcping
+Version: 0.3-r1
+Depends: libc
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 20480
+Filename: tcping_0.3-r1_mipsel_24kc.ipk
+Size: 4550
+SHA256sum: 758c95d204f1f9c9cd4887fb04b9657444f0905a30e5f50ec808567022fc25b9
+Description:  tcping measures the latency of a tcp-connection
+Provides: tcping-any
+URL: https://github.com/jlyo/tcping
+
+Package: tcpping
+Version: 0.2-r2
+Depends: libc, libnet-1.2.x, libpcap1
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: tcpping_0.2-r2_mipsel_24kc.ipk
+Size: 7570
+SHA256sum: 8b7a241c5baecf3ef76e03fd22daf7873149e4de51497f5d328c879664074230
+Description:  Ping look-alike that uses TCP SYN packets to
+ get around firewalls and ICMP blackholes.
+
+Package: tcptraceroute
+Version: 1.5_beta7-r2
+Depends: libc, libpcap1, libnet-1.2.x
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: tcptraceroute_1.5_beta7-r2_mipsel_24kc.ipk
+Size: 12852
+SHA256sum: 61d5e1fd39cb46945c3adf33ae07dc8d0969d9ae9607df831a888d0bcb219a11
+Description:  A traceroute implementation using TCP packets.
+Provides: tcptraceroute-any
+URL: http://michael.toren.net/code/tcptraceroute/
+
+Package: telegrambot
+Version: 0.0.4-r2
+Depends: libc, curl
+Section: opt
+Architecture: all
+Installed-Size: 40960
+Filename: telegrambot_0.0.4-r2_all.ipk
+Size: 6565
+SHA256sum: b2099c517b16ab2b8352e41dd0a05395e881891097793c5cbd1a55b533b3ded9
+Description:  Telegram bot for router with firmware Lede/Openwrt.
+Provides: telegrambot-any
+
+Package: teleproxy
+Version: 4.16.1-r29
+Depends: libc, libopenssl3, zlib, libatomic1
+License: GPLv2
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 665600
+Filename: teleproxy_4.16.1-r29_mipsel_24kc.ipk
+Size: 302723
+SHA256sum: 56f3e2fce6f318d52a6255fba14ce2a9641091237d8fd518f8477789db84fb14
+Description:  MTProxy OpenWRT package
+Provides: teleproxy-any
+
+Package: thermal-guard
+Version: 2.1.2.0-r3
+Depends: libc, libubox20260213, ubus, coreutils-timeout, jsonfilter
+License: GPL-2.0-only
+Section: utils
+Architecture: all
+Installed-Size: 337920
+Filename: thermal-guard_2.1.2.0-r3_all.ipk
+Size: 96530
+SHA256sum: ae373dc864c47bb783fe78108e4481323c73a53e56e686ad76d083ca6962b17b
+Description:  Watches SoC and modem temperature and escalates in stages when a router runs
+ hot, typically after a fan failure: fan to full speed, modem radio off, Wi-Fi
+ off. Stages do not roll back on their own, clearing them is an operator
+ decision, and they survive a reboot. One optional exception, off by default:
+ the second stage clears itself when the modem alone caused it and has read
+ cool for a while. Fan control works either through the
+ kernel thermal zone or through sysfs PWM, modem temperature through Quectel or
+ Fibocom AT commands, a file or a hook script. Warnings are posted to a URL.
+ Where the kernel drives the fan, it can lower the fan's trip points while the
+ modem runs hotter than the CPU.
+Provides: thermal-guard-any
+
+Package: tinyPortMapper
+Version: 20261129.0-r2
+Depends: libc, libstdcpp6, librt
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 102400
+Filename: tinyPortMapper_20261129.0-r2_mipsel_24kc.ipk
+Size: 41305
+SHA256sum: f376a1534dd14cb7611038841f18bcafae88adde67090af107b07d10f09eda68
+Description:  A Lightweight High-Performance Port Mapping/Forwarding Utility
+ using epoll/libev, supports IPv4 and IPv6 for both TCP and UDP.
+Provides: tinyPortMapper-any
+URL: https://github.com/wangyu-/tinyPortMapper
+
+Package: tinyfecvpn
+Version: 20230206.0-r1
+Depends: libc, libstdcpp6, kmod-tun
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 235520
+Filename: tinyfecvpn_20230206.0-r1_mipsel_24kc.ipk
+Size: 96967
+SHA256sum: a38bf6a054abf43b26f249c6482a1283f5624db1a00ff00a3d3d4f380b1b5357
+Description:  A Lightweight VPN with Build-in Forward Error Correction Support
+ (or A Network Improving Tool which works at VPN mode). Improves
+ your Network Quality on a High-latency Lossy Link.
+Provides: tinyfecvpn-any
+URL: https://github.com/wangyu-/tinyfecVPN
+
+Package: tinymembench
+Version: 0.4-r1
+Depends: libc
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: tinymembench_0.4-r1_mipsel_24kc.ipk
+Size: 8625
+SHA256sum: 336dc8d599c5216b9cc837e3c97b5d378b949a5d81fd8ab996241db7ae5a41bf
+Description:  Simple benchmark for memory throughput and latency.
+Provides: tinymembench-any
+URL: https://github.com/ssvb/tinymembench
+
+Package: torrserver
+Version: 142-r25
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 60088320
+Filename: torrserver_142-r25_mipsel_24kc.ipk
+Size: 21603973
+SHA256sum: 2f339558532f63c5feed92cc39c8a6ad6efcda95626e788045a08fc4f9e84e86
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.137-r2
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 58163200
+Filename: torrserver_MatriX.137-r2_mipsel_24kc.ipk
+Size: 20856494
+SHA256sum: e328fa71493235c70e0bb0feaa3fe34a2c03bc54798ce8782e093487c8ebd6db
+Description:  TorrServer is a tool for streaming torrent files.
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.142-r13
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 60078080
+Filename: torrserver_MatriX.142-r13_mipsel_24kc.ipk
+Size: 21457328
+SHA256sum: bcf1c12f789b30a1395a0a397c641b069564f851a661a4f24d21db2b371a3cfc
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.142.1-r14
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 60078080
+Filename: torrserver_MatriX.142.1-r14_mipsel_24kc.ipk
+Size: 21461575
+SHA256sum: af1ff9d3dc66e386f6822e70a0c42eef1406a9b3f15ca97cbffa645f90b5817d
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.142.2-r15
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 63436800
+Filename: torrserver_MatriX.142.2-r15_mipsel_24kc.ipk
+Size: 22417118
+SHA256sum: 8d5943a83dc54e7670e794a7c3c99b3abffa280f2b3c62d6e9a50b1ecdbfe9d2
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.143-r17
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 63467520
+Filename: torrserver_MatriX.143-r17_mipsel_24kc.ipk
+Size: 22436370
+SHA256sum: f8e3f3ca0d3d0f299eb5e6deb2ef46bb074a2ffd633cbe80e23b33dd04593cf4
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.144.1-r19
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 63610880
+Filename: torrserver_MatriX.144.1-r19_mipsel_24kc.ipk
+Size: 22577204
+SHA256sum: 83829608e1bce667d3927457fd420b3c0f7d26ebc8fbd732c72851f7fe67852d
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.144.2-r21
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 65669120
+Filename: torrserver_MatriX.144.2-r21_mipsel_24kc.ipk
+Size: 23092507
+SHA256sum: e6babf370dd17c0db3737164710671d8d7dad060bf406d3045e5da5bdf2e58bc
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.144.3-r22
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 65669120
+Filename: torrserver_MatriX.144.3-r22_mipsel_24kc.ipk
+Size: 23093119
+SHA256sum: b54270927832df7771424edadefa4b098315a756c3077508f89a98f15d825332
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.144.4-r23
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 65740800
+Filename: torrserver_MatriX.144.4-r23_mipsel_24kc.ipk
+Size: 23090660
+SHA256sum: 9c07fb8cbe18b615beddd5722a977444858f2828f9fe87a1d3fd87ac531e59cf
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: torrserver
+Version: MatriX.144.5-r24
+Depends: libc, ca-bundle
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 65740800
+Filename: torrserver_MatriX.144.5-r24_mipsel_24kc.ipk
+Size: 23096541
+SHA256sum: 53adaa054f7f93db15b8037ce58d810c4c60098a1165da0783bdcb49e8e26837
+Description:  TorrServer is a tool for streaming torrent files.
+Provides: torrserver-any
+URL: https://github.com/YouROK/TorrServer
+
+Package: totd
+Version: 1.5.3-r3
+Depends: libc
+License: LICENSE
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 61440
+Filename: totd_1.5.3-r3_mipsel_24kc.ipk
+Size: 27714
+SHA256sum: a58c999086f08078f6575583ebd2933e95cd79383eebcc4e6d748351fc549fd9
+Description:  Totd is a small DNS64 proxy nameserver that supports IPv6 only hosts/networks
+ that communicate with the IPv4 world using some translation mechanism. 
+Provides: totd-any
+URL: https://github.com/fwdillema/totd
+
+Package: tracebox
+Version: 0.4.4-r2
+Depends: libc, liblua5.1.5, libpcap1, libpthread, librt, curl, libjson-c5, libnetfilter-queue1, libstdcpp6
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 409600
+Filename: tracebox_0.4.4-r2_mipsel_24kc.ipk
+Size: 151079
+SHA256sum: 0dfd5da3490f620ab649cf14dd5388438f5479d0f8c66cfbbdd988f1bc0cbd5a
+Description:  Tracebox is a tool that allows to detect middleboxes on any paths, i.e.,
+ between a source and any destination. Tracebox can be viewed as a tool similar
+ to traceroute as it uses ICMP replies to identify changes in the packets.
+Provides: tracebox-any
+
+Package: traceroute6
+Version: 1.0.2-r1
+Depends: libc, libpthread, librt
+Section: ipv6
+Architecture: mipsel_24kc
+Installed-Size: 143360
+Filename: traceroute6_1.0.2-r1_mipsel_24kc.ipk
+Size: 12981
+SHA256sum: e66227da827aae46836beb1029d08a4002139cca1c2a8019a2519940c4d8eebf
+Description:  An IPv6-based traceroute implementation
+Provides: traceroute6-any
+URL: http://www.remlab.net/ndisc6/
+
+Package: transfer
+Version: 0.4.17-r4
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 9912320
+Filename: transfer_0.4.17-r4_mipsel_24kc.ipk
+Size: 3284076
+SHA256sum: a0e7cd745379e84d0e7c6a8d2e7f449b86b04cd78c706f81b516e6745cbbaeba
+Description:  Large file transfer tool with multiple file transfer services support
+Provides: transfer-any
+URL: https://github.com/Mikubill/transfer
+
+Package: transmission-web-control
+Version: 2026.10.10~a2818c1f-r4
+Depends: libc, transmission-daemon
+License: MIT
+Section: net
+Architecture: all
+Installed-Size: 768000
+Filename: transmission-web-control_2026.10.10~a2818c1f-r4_all.ipk
+Size: 168978
+SHA256sum: 6536cd52e99e45c6e6d254753d640691bd656e4c7bdf0fcced183e43a35641c3
+Description:  Transmission Web Control is a custom Web UI for Transmission.
+Provides: transmission-web-control-any
+URL: https://github.com/ronggang/transmission-web-control
+
+Package: trojan-plus
+Version: 10.0.3-r1
+Depends: libc, libpthread, libstdcpp6, libopenssl3, boost, boost-program_options
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 870400
+Filename: trojan-plus_10.0.3-r1_mipsel_24kc.ipk
+Size: 398745
+SHA256sum: eb20605a100d3160753b0b9875b940fd001375f957cc4833f04d5f0ba759ccee
+Description:  An unidentifiable mechanism that helps you bypass GFW. It's compatible with original trojan with experimental features.
+Provides: trojan-plus-any
+URL: https://github.com/Trojan-Plus-Group/trojan-plus
+
+Package: trojan
+Version: 1.16.0-r5
+Depends: libc, libpthread, libstdcpp6, libopenssl3, boost, boost-program_options, boost-date_time
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 645120
+Filename: trojan_1.16.0-r5_mipsel_24kc.ipk
+Size: 284781
+SHA256sum: dca6d1e0c949f537782e0268a155f4d8009a2c03b06d328633f0c4afca0654d5
+Description:  An unidentifiable mechanism that helps you bypass GFW
+Provides: trojan-any
+URL: https://github.com/trojan-gfw/trojan
+
+Package: tsping
+Version: 0.2.3-r1
+Depends: libc
+License: BSD-3-Clause
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: tsping_0.2.3-r1_mipsel_24kc.ipk
+Size: 15898
+SHA256sum: 6bd48dcfd08daa1e70712fa0c2e4844b3607d239d14038326de96ef87b69a958
+Description:  A simple application to send ICMP echo/timestamp requests
+Provides: tsping-any
+URL: https://github.com/Lochnair/tsping
+
+Package: ttyd
+Version: 1.7.7-r2
+Depends: libc, libcap, libopenssl3, libjson-c5, libuv1, zlib, libwebsockets-full
+License: MIT
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 491520
+Filename: ttyd_1.7.7-r2_mipsel_24kc.ipk
+Size: 368645
+SHA256sum: 86c35be95cbfcd15c80c80a966ac7e0c744cc7c1117accf9d0c34d8d11dd755f
+Description:  ttyd is a command-line tool for sharing terminal over the web.
+Provides: ttyd-any
+URL: https://github.com/tsl0922/ttyd
+CPE-ID: cpe:/a:ttyd_project:ttyd
+
+Package: tun2socks
+Version: 2.7.0-r23
+Depends: libc, ca-bundle, kmod-tun, ip-full, coreutils-base64
+License: GPL-3.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 13271040
+Filename: tun2socks_2.7.0-r23_mipsel_24kc.ipk
+Size: 4517194
+SHA256sum: 97f57b82ed89ed4980d89d152e0404a9bd68ec2fe7c67b65a34292c70113f07f
+Description:  tun to socks proxy redirector written on golang
+Provides: tun2socks-any
+URL: https://github.com/xjasonlyu/tun2socks
+
+Package: tvhelper
+Version: 2.0.5-r1
+Depends: libc, bash
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 51200
+Filename: tvhelper_2.0.5-r1_mipsel_24kc.ipk
+Size: 11509
+SHA256sum: af4152fe94a9a0d9d793446508c6fbf6814f43449a6776f245c3a99da836aa44
+Description:  tv.sh script from @wukongdaily.
+Provides: tvhelper-any
+
+Package: ua2f
+Version: 5.0.0-r2
+Depends: libc, libuci20250120, libnetfilter-conntrack3, libnetfilter-queue1, kmod-nft-queue
+License: GPL-3.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 921600
+Filename: ua2f_5.0.0-r2_mipsel_24kc.ipk
+Size: 249646
+SHA256sum: 91a076ec84533b0ddfd0f225972b9b0592ca3321b1f9d177880c4485c8dd6f23
+Description:  Change User-agent to Fwords to prevent being checked by Dr.Com.
+Provides: ua2f-any
+URL: https://github.com/Zxilly/UA2F
+
+Package: uci-alwaysonline
+Version: 0.2025.01.25
+Depends: libc, alwaysonline, kmod-tun, ip-full, rgmac
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 20480
+Filename: uci-alwaysonline_0.2025.01.25_mipsel_24kc.ipk
+Size: 3416
+SHA256sum: d52099e64519a2a67a2d4daece51c239b062015a848061f4e69327a2a858c07a
+Description:  alwaysonline uci metapackage
+Provides: uci-alwaysonline-any
+
+Package: udp2raw
+Version: 20261129.0-r2
+Depends: libc, libstdcpp6, libpthread, librt
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 307200
+Filename: udp2raw_20261129.0-r2_mipsel_24kc.ipk
+Size: 138822
+SHA256sum: c4d5773ac5a27ff42513f28c2f232a441d5721c7243a372d5a23b6bbd4723c4a
+Description:  udp2raw-tunnel is a tunnel which turns UDP Traffic into Encrypted FakeTCP/UDP/ICMP Traffic by using Raw Socket.
+Provides: udp2raw-any, udp2raw-tunnel
+URL: https://github.com/wangyu-/udp2raw
+
+Package: unishare
+Version: 1.1.2-r2
+Depends: libc, samba4-server, webdav2
+Section: net
+Architecture: all
+Installed-Size: 20480
+Filename: unishare_1.1.2-r2_all.ipk
+Size: 3382
+SHA256sum: 82faed578987b2be5420c716d7062e8cebdec3a7f8b78323029b9585f25fca93
+Description:  Configure samba, webdav (maybe more?) in one app
+Provides: unishare-any
+
+Package: upx-static
+Version: 3.96-r1
+Depends: libc
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 450560
+Filename: upx-static_3.96-r1_mipsel_24kc.ipk
+Size: 441429
+SHA256sum: 81d456ad64761c124fbd9493d58b5923ee13560c579c5a8464770ea79e233309
+Description:  UPX - The Ultimate Packer for eXecutables
+Provides: upx-static-any
+URL: https://upx.github.io
+
+Package: upx
+Version: 3.96-32
+Depends: libc, libucl, libstdcpp6, zlib
+License: GPL-2.0-only
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 490037
+Filename: upx_3.96-32_mipsel_24kc.ipk
+Size: 488604
+SHA256sum: c48466acc7fdbcea106c51ff6e0652e4e3940020509590469eb26cbc600a945c
+Description:  UPX is a free, secure, portable, extendable, high-performance
+ executable packer for several executable formats.
+
+Package: uugamebooster
+Version: 14.6.24-r4
+Depends: libc, kmod-tun
+License: Proprietary
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 7772160
+Filename: uugamebooster_14.6.24-r4_mipsel_24kc.ipk
+Size: 2780017
+SHA256sum: 1a37364dfd47cce37694966075e02b9db861b9f9ddec62b82b7068591c91702d
+Description:  NetEase's UU Game Booster Accelerates Triple-A Gameplay and Market.
+Provides: uugamebooster-any
+URL: https://uu.163.com
+
+Package: v2dat
+Version: 2022.12.15~47b8ee51-r2
+Depends: libc
+License: GPL-3.0
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 10065920
+Filename: v2dat_2022.12.15~47b8ee51-r2_mipsel_24kc.ipk
+Size: 3278123
+SHA256sum: f3f163c1c9715cab4cc7174f2133355c1c8e45d883435fa3b684f308d96de3e2
+Description:  V2ray geo/ip data unpack tools
+Provides: v2dat-any
+URL: https://github.com/urlesistiana/v2dat
+
+Package: v2ray-plugin
+Version: 5.57.0-r7
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 19640320
+Filename: v2ray-plugin_5.57.0-r7_mipsel_24kc.ipk
+Size: 6325769
+SHA256sum: 0a76c448dc2a27c736102d9fde3048069a2f74bd07c76cd05c58f20724d546af
+Description:  SIP003 plugin for shadowsocks, based on v2ray
+Provides: v2ray-plugin-any
+URL: https://github.com/teddysun/v2ray-plugin
+
+Package: v2raya-core
+Version: 2.5.18-r10
+Depends: libc, ca-bundle
+License: MPL-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 39157760
+Filename: v2raya-core_2.5.18-r10_mipsel_24kc.ipk
+Size: 12356492
+SHA256sum: 12eaec8a23a1d7489dead9575ee0ca40d6fce07ee190609d224a5daa11f3487c
+Description:  v2raya_core combines xray-core with the MultiObservatory support and the
+ extra protocols required by v2rayA 2.5.x.  The service and the core must
+ always be installed at the same version.
+Conflicts: v2raya-core-nextgen
+Provides: v2raya-core-any
+URL: https://github.com/v2rayA/v2rayA
+
+Package: v2raya-geoip
+Version: 202612050636-r4
+Depends: libc
+License: CC-BY-SA-4.0
+Section: net
+Architecture: all
+Installed-Size: 23439360
+Filename: v2raya-geoip_202612050636-r4_all.ipk
+Size: 4248353
+SHA256sum: 18f6542c973cefcbe4fc9ceec554cf004829100dfdbcd5d04f337adb373309c8
+Description:  GeoIP database (geoip.dat) used by v2rayA and v2raya_core for routing.
+Provides: v2raya-geoip-any
+URL: https://github.com/v2fly/geoip
+
+Package: v2raya-geosite
+Version: 20261220040742-r30
+Depends: libc
+License: MIT
+Section: net
+Architecture: all
+Installed-Size: 2467840
+Filename: v2raya-geosite_20261220040742-r30_all.ipk
+Size: 706963
+SHA256sum: 8e448a8b80afdabcec9e37364d1900e9dbf811d67e39fd91d71eade5b463cbb6
+Description:  GeoSite database (geosite.dat) used by v2rayA and v2raya_core for routing.
+Provides: v2raya-geosite-any
+URL: https://github.com/v2fly/domain-list-community
+
+Package: v2raya
+Version: 2.5.18-r23
+Depends: libc, v2raya-core, ca-bundle, nftables, kmod-nft-tproxy, ip-full, kmod-tun
+License: AGPL-3.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 29767680
+Filename: v2raya_2.5.18-r23_mipsel_24kc.ipk
+Size: 9686296
+SHA256sum: 7b5fe689dd1bbea656c622f287faa2c2486dafa052f9457f16f2dd16d239dea8
+Description:  v2rayA is a web client for its own Xray-based core. It imports
+ subscriptions and share links, selects the fastest node, and provides
+ transparent proxy on Linux.
+ 
+ This package tracks the current upstream 2.5.x release. It installs the
+ service together with the matching v2raya_core binary.
+Conflicts: v2raya-nextgen
+Provides: v2raya-any
+URL: https://github.com/v2rayA/v2rayA
+
+Package: verysync
+Version: 2.21.3-r1
+Depends: libc
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 35061760
+Filename: verysync_2.21.3-r1_mipsel_24kc.ipk
+Size: 14223674
+SHA256sum: 79d88b9233d3a692d71c6879ff7cd366aafd04ed4ba0a82b80189090ef42d75f
+Description:  A efficient data transmission tool
+Provides: verysync-any
+URL: http://www.verysync.com
+
+Package: vless-core-cli
+Version: 2.0.2-r11
+Depends: libc, libopenssl3, zlib, libbrotli1, libzstd, libatomic1
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 409600
+Filename: vless-core-cli_2.0.2-r11_mipsel_24kc.ipk
+Size: 166540
+SHA256sum: ecf9b85c1853b3e92d65831b610d0000296a8accd0304394d183abc07119cf8e
+Description:  Standalone C client for VLESS, Trojan, VMess, Shadowsocks and SOCKS5
+ upstreams (TCP/WS/gRPC/XHTTP/HTTPUpgrade, TLS/Reality).
+ Listens on a local SOCKS5 port on 127.0.0.1.
+Provides: vless-core-cli-any
+URL: https://github.com/notfence/vless-core-cli
+
+Package: vlmcsd
+Version: 2020.03.30~70e03572-r1
+Depends: libc, libpthread
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 51200
+Filename: vlmcsd_2020.03.30~70e03572-r1_mipsel_24kc.ipk
+Size: 23484
+SHA256sum: 6e897785b10c582c170f5f4a3447fd611304c985465ed4e43eb8a67dd934ca13
+Description:  KMS Emulator in C (currently runs on Linux including Android, FreeBSD,
+ Solaris, Minix, Mac OS, iOS, Windows with or without Cygwin)
+Provides: vlmcsd-any
+URL: https://github.com/Wind4/vlmcsd
+
+Package: vlmcsd
+Version: svn1113-r2
+Depends: libc, libpthread
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 92160
+Filename: vlmcsd_svn1113-r2_mipsel_24kc.ipk
+Size: 28971
+SHA256sum: ce83aae13c0dd40cbbeeec32277777d66ea13906ea73da880e6fdd2206c4bda8
+Description:  vlmcsd is a KMS Emulator in C.
+Provides: vlmcsd-any
+URL: http://forums.mydigitallife.info/threads/50234
+
+Package: vlmcsd
+Version: svn1113-r3
+Depends: libc, libpthread
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 61440
+Filename: vlmcsd_svn1113-r3_mipsel_24kc.ipk
+Size: 28810
+SHA256sum: a9419f9a661eba23738ffd1f5dd30642d74f8e7a7c74fdcb22b5798f75903f1e
+Description:  vlmcsd is a KMS Emulator in C.
+Provides: vlmcsd-any
+URL: http://forums.mydigitallife.info/threads/50234
+
+Package: vlmcsd
+Version: svn1113-r4
+Depends: libc, libpthread
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 61440
+Filename: vlmcsd_svn1113-r4_mipsel_24kc.ipk
+Size: 28815
+SHA256sum: 513a880ebd3dcf82428873d6e8dfc33b79aa2e65ac3dee28b3b255e50f94ffe8
+Description:  vlmcsd is a KMS Emulator in C.
+Provides: vlmcsd-any
+URL: http://forums.mydigitallife.info/threads/50234
+
+Package: vncrepeater
+Version: 0.14-r1
+Depends: libc, libstdcpp6
+License: GPL-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: vncrepeater_0.14-r1_mipsel_24kc.ipk
+Size: 18045
+SHA256sum: bc4b734457173c9b0cbb5b45284e9913353656bbd7afbf6c88cf1d5a14b53b46
+Description:  Viewer can be behind Nat router or directly connected to the internet 
+ instead of forwarding serveral ports, you only need to forward 1 port. 
+ If the PC that runs the Repeater has access to the local DNS server, 
+ you can use your local DNS names instead of 10.10.10.12.
+ This could be handy when you have a dynamic DHCP server allocating 
+ ip adresses for your PC.
+Provides: vncrepeater-any
+URL: http://www.uvnc.com/addons/repeater.html
+
+Package: vpn-policy-routing
+Version: 0.3.2-r2
+Depends: libc, jshn, ipset, iptables, resolveip, kmod-ipt-ipset, iptables-mod-ipopt, ip-full
+License: GPL-3.0-or-later
+Section: net
+Architecture: all
+Installed-Size: 61440
+Filename: vpn-policy-routing_0.3.2-r2_all.ipk
+Size: 14476
+SHA256sum: b7ba42dc88670a11c4a6dbde6d283651e96e81bbc41716958bb3309e13adc5e7
+Description:  This service allows policy-based routing for L2TP, Openconnect, OpenVPN, PPTP and Wireguard tunnels and WAN interface.
+ Policies can specify domains, local IPs/subnets and ports, as well as remote IPs/subnets and ports.
+Provides: vpn-policy-routing-any
+URL: https://docs.openwrt.melmac.net/vpn-policy-routing/
+
+Package: vpnbypass
+Version: 1.3.1-r2
+Depends: libc, ipset, iptables
+License: GPL-3.0-or-later
+Section: net
+Architecture: all
+Installed-Size: 20480
+Filename: vpnbypass_1.3.1-r2_all.ipk
+Size: 3474
+SHA256sum: 5062269ebb2a8ed739b7ff102cb49dbad247a4745c9777bdd6ba5c613b5efc00
+Description:  This service can be used to enable simple VPN split tunnelling.
+ Supports accessing domains, IP ranges outside of your VPN tunnel.
+ Also supports dedicating local ports/IP ranges for direct
+ internet access (outside of your VPN tunnel).
+ Please see the README for further information.
+Provides: vpnbypass-any
+
+Package: vsftpd-tls
+Version: 3.0.5-r5
+Depends: libc, libuci20250120, libopenssl3
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 102400
+Filename: vsftpd-tls_3.0.5-r5_mipsel_24kc.ipk
+Size: 46258
+SHA256sum: b9ddfffca48c5e18e5eb4595a26aa58658fbc6c92b9485c0e9e2d804e34399ca
+Description:  Fast and secure FTP server (TLS)
+Conflicts: vsftpd
+Provides: vsftpd-tls-any
+URL: https://security.appspot.com/vsftpd.html
+CPE-ID: cpe:/a:vsftpd_project:vsftpd
+
+Package: vsftpd
+Version: 3.0.5-r5
+Depends: libc, libuci20250120
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 92160
+Filename: vsftpd_3.0.5-r5_mipsel_24kc.ipk
+Size: 42516
+SHA256sum: d3bc22adc8165e7d623e245e05c19e20262595c6208cf36415507e3163380e9a
+Description:  Fast and secure FTP server (no TLS)
+Provides: vsftpd-any
+URL: https://security.appspot.com/vsftpd.html
+CPE-ID: cpe:/a:vsftpd_project:vsftpd
+
+Package: watchcat
+Version: 1-r6
+Depends: libc
+License: GPL-2.0
+Section: utils
+Architecture: all
+Installed-Size: 30720
+Filename: watchcat_1-r6_all.ipk
+Size: 5911
+SHA256sum: b821bd545623b5300bbf7519bc6ea0d6c222b6ae5b9a956bb1a6e80cca267bee
+Description:  Restart network interfaces or reboot if pings to hosts fail, or set up periodic reboots. Configured via UCI /etc/config/watchcat
+Provides: watchcat-any
+
+Package: watchdog
+Version: 1-r2
+Depends: libc, curl, bash
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: watchdog_1-r2_mipsel_24kc.ipk
+Size: 8251
+SHA256sum: a2d1c61f9c76a1dfecbbd3d197612da30767fac80a1edd2a55d5b5347ed7dbe4
+Description:  Routing Security Watchdog for OpenWrt  @sirpdboy  <herboy2008@gmail.com>
+Provides: watchdog-any
+
+Package: webd
+Version: 20240223-r3
+Depends: libc
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: webd_20240223-r3_mipsel_24kc.ipk
+Size: 37956
+SHA256sum: 46df3b8fc5086b9e23de4a3547630a9bba2d64dc7bc1fbddce5269903f5fd415
+Description:  A Lightweight self-hosted netdisk application
+Provides: webd-any
+URL: https://webd.cf
+
+Package: wifidog-wiwiz
+Version: 20261129
+Depends: libc, luci-app-eqos, dcc2-wiwiz-nossl, iptables-mod-extra, iptables-mod-ipopt, iptables-mod-nat-extra, libpthread, curl, jsonfilter
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 174080
+Filename: wifidog-wiwiz_20261129_mipsel_24kc.ipk
+Size: 54284
+SHA256sum: 453f1625e878a6dc8ca3ec29ca6d8e8cedb7f214d4ecc4d9152c0ce4cedcc581
+Description:  Wifidog modified by Wiwiz.com
+Provides: wifidog-wiwiz-any
+URL: http://www.wiwiz.com
+
+Package: wol
+Version: 0.7.1-r1
+Depends: libc
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: wol_0.7.1-r1_mipsel_24kc.ipk
+Size: 8212
+SHA256sum: 1203ec6017a0f1f95f634497d47bdfec26d9505c34dc663d143e3a4393d9813d
+Description:  wol implements Wake On LAN functionality in a small program.
+ It wakes up hardware that is Magic Packet compliant.
+Provides: wol-any
+URL: http://ahh.sourceforge.net/wol/
+
+Package: wrtbwmon
+Version: 1.2.1-r2
+Depends: libc, iptables
+Section: net
+Architecture: all
+Installed-Size: 40960
+Filename: wrtbwmon_1.2.1-r2_all.ipk
+Size: 8096
+SHA256sum: 7794c0864e5e5ae8dc1ee0fdfc03c8e6b23c5b5602e4e6fde8c9f6a4bc604013
+Description:  An CERNET client daemon,
+ Most usually used in China collages.
+Provides: wrtbwmon-any
+
+Package: wwand-apntest
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 61440
+Filename: wwand-apntest_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 16800
+SHA256sum: a144955d48ad702e81948cb13c3bf675a5ba1c91db583500d88fc52f880e8ca1
+Description:  Runs the configured APN tests in sequence on a dedicated test box: selects the
+ SIM (physical slot), dials each APN through wwand and netifd, checks the address
+ pool and resolvers, pings, and reports one verdict per check to an NSCA monitor
+ (send_nsca, when `monitor` is configured). Tests are grouped by SIM so each slot
+ switch happens once per run. Scheduled from cron (globals.schedule).
+Provides: wwand-apntest-any
+
+Package: wwand-datapath-rmnet_nss
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand-qmi
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 30720
+Filename: wwand-datapath-rmnet_nss_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 10598
+SHA256sum: 61978489fbbf284b3632dbe0455a0577634371d16b579cd4a06993a98fc94039
+Description:  Datapath add-on for Qualcomm NSS builds (ipq807x and friends), where the modem
+ datapath is offloaded to the NSS cores. The attach point is a global callback
+ contract: rmnet_nss publishes rmnet_nss_callbacks and the vendor qmi_wwan_q
+ driver calls nss_create() on each QMAP netdev it registers. Mainline rmnet
+ makes no such call, so wwand's built-in rmnet/qmimux datapaths produce children
+ that never reach the NSS shim — traffic forwards, but on the CPU.
+ 
+ This datapath therefore creates nothing: qmi_wwan_q registers the children in
+ its USB probe, one per its qmap_mode module parameter, and wwand adopts them,
+ drives the per-channel link_state gate and binds each WDS session to the QMAP
+ id the driver expects (0x81 upwards, not the config channel number).
+ 
+ It claims any parent carrying those vendor children, with or without the NSS
+ shim: they need adopting either way, and leaving a non-NSS vendor box to
+ mainline rmnet makes it build a second set of children on a parent that
+ already demuxes QMAP itself. For the offload, rmnet_nss must be LOADED BEFORE
+ the modem's driver binds — qmi_wwan_q captures whether NSS is available at the
+ moment it creates each child, so a module loaded afterwards leaves them
+ without an NSS context; that case is logged and shown on the status page.
+ 
+ That constraint belongs to the STOCK driver, not to NSS itself: the single
+ nss_create() attempt can be turned into a bounded delayed-work retry, and the
+ child then attaches whenever the NSS data plane comes up, in any order. If you
+ build the vendor driver yourself, kuncy7/aw1000-nss-builder carries such a
+ patch (package-patches/quectel-qmi-wwan/950-rmnet-nss-deferred-attach.patch).
+ It is a change to the quectel-qmi-wwan kernel module, not to wwand, so nothing
+ here can apply it for you — but it removes the ordering requirement at its
+ source rather than working around it.
+ 
+ Install it on a box with the vendor qmi_wwan_q driver; anywhere else it probes
+ false and changes nothing.
+Provides: wwand-datapath-rmnet_nss-any
+
+Package: wwand-datapath-rmnet_nss_mhi
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 20480
+Filename: wwand-datapath-rmnet_nss_mhi_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 5996
+SHA256sum: b023dd1686c5e4f63d67931735171ab76af59b7d3a1b9c1d2d9826d97051acf2
+Description:  The PCIe/MHI sibling of wwand-datapath-rmnet_nss, for Quectel's vendor
+ pcie_mhi driver (mhi_netdev_quectel). That driver registers the QMAP children
+ itself and calls the rmnet_nss callbacks on each, so wwand adopts them rather
+ than creating any -- mainline rmnet would build a second set on a parent that
+ already demuxes.
+ 
+ It serves QMI and MBIM alike, because the driver does. The wire id differs:
+ QMAP framing uses 0x81 upwards, MBIM framing uses the MBIM session id, which
+ equals wwand's channel number on ordinary hardware and is offset by 112 on an
+ SDX7x (PCI 17cb:0309).
+ 
+ NOT hardware-verified: written from the driver sources. On any board without
+ that driver it probes false and changes nothing.
+Provides: wwand-datapath-rmnet_nss_mhi-any
+
+Package: wwand-esim-transfer
+Version: 0.1.0-r3
+Depends: ucode (>=2026.07.09), libucode20230711 (>=2026.07.09), libc, wwand-esim, wwand-lpac-curl
+License: GPL-2.0-only
+Section: net
+Architecture: all
+Installed-Size: 122880
+Filename: wwand-esim-transfer_0.1.0-r3_all.ipk
+Size: 36604
+SHA256sum: fa7514330bee9bd76bd4bc305f65706b3d095bd4312d066fc2630eb14e51d976
+Description:  Moves an eSIM subscription off or onto the router. Release: disable and
+ delete a profile and keep sending its delete notification until the
+ operator's SM-DP+ acknowledged it (so the operator lets it be issued
+ elsewhere). Import: an activation code (QR / ePIN) or a profile an
+ operator queued for the card's EID (SM-DS). TS.43 (experimental): the
+ router's SIM proves the subscription to the operator's entitlement server
+ and gets an activation code for this router's eUICC or another device.
+ Shows the SGP.22 v3 Device Change settings of profiles that carry them.
+ `wwandctl transfer`; LuCI page in luci-app-wwand-esim-transfer.
+Provides: wwand-esim-transfer-any
+
+Package: wwand-esim
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand, lpac
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Filename: wwand-esim_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 25207
+SHA256sum: a64495f848f71bdb571f869357e96435283886b5f5ce0ecd90dd7c6358cef77b
+Description:  Optional ES10c (SGP.22) profile management for wwand: EID, profile list,
+ enable/disable/delete over the modem UIM APDU channel. SM-DP+ profile
+ downloads and notification acknowledgements are driven by lpac: its ES10
+ APDUs are relayed through wwand's own APDU channel (ubus modem_apdu) by the
+ stdio bridge, so wwand stays the sole owner of the modem — no separate AT
+ port. lpac runs the ES9+ HTTPS on the router; no dedicated modem APN is
+ required.
+ 
+ The download is handled by an lpac binary (the +lpac dependency): either the
+ generic openwrt-packages lpac, or the self-contained wwand-lpac (which PROVIDES
+ lpac) — a single ~0.9 MB binary with a minimal static wolfSSL + libcurl linked
+ in, needing no libcurl/libssl/libcrypto .so (vs the ~6.4 MB stock libcurl+
+ OpenSSL pulls in) and carrying the GSMA-capable TLS itself. Either works via
+ /usr/bin/lpac; the stdio APDU bridge needs lpac >= 2.3.0 (upstream PR #399).
+ See wwand-lpac/Makefile.
+Provides: wwand-esim-any
+
+Package: wwand-gps
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 40960
+Filename: wwand-gps_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 11978
+SHA256sum: 9cb5a353d2b6bcd9f53ced79b0dee76f28b7b16b132acdec4dfa70f901ee9abb
+Description:  wwand finds the modem's NMEA port during enumeration (reported as `gps_port`)
+ and `option gnss` starts the receiver with the vendor AT command — QMI's LOC
+ service is broken on Quectel and AT is what works, and only wwand has the
+ port. This package reads that port: NMEA 0183 framing, checksums, RMC/GGA/GSA/
+ GSV/GLL/VTG/ZDA from ANY talker, reported through `modem_gps` as numbers, with
+ the satellites in view and their SNR, the fix type and the DOP values.
+ 
+ A modem WITHOUT an NMEA port gets the same NMEA over QMI LOC instead — on a
+ QMI modem natively, on an MBIM modem over the QMI passthrough. The port wins
+ where there is one. The LOC session is stopped before its client is released.
+ 
+ ONE READER PER MODEM, so a two-modem router has two positions. `option
+ gnss_set_time` hands the receiver's clock to wwand's own set_clock, which only
+ ever steps a clock that is plainly unset and so never fights sysntpd.
+ 
+ Good citizen: it writes no config at all and does not claim the `gps` ubus
+ name, so ugps and an operator's own receiver are unaffected by installing it.
+ One port is only ever read once — a second modem naming a tty that is already
+ being read is refused rather than given half a stream.
+Provides: wwand-gps-any
+
+Package: wwand-ims-vowifi
+Version: 0.2.0_pre17-r12
+Depends: libc, wwand-ims, ip-full, kmod-xfrm-interface, xfrm, strongswan-charon, strongswan-mod-vici, strongswan-mod-kernel-netlink, strongswan-mod-socket-default, strongswan-mod-random, strongswan-mod-kdf, strongswan-mod-aes, strongswan-mod-gcm, strongswan-mod-sha1, strongswan-mod-sha2, strongswan-mod-hmac, strongswan-mod-gmp, strongswan-mod-curve25519, strongswan-mod-x509, strongswan-mod-pubkey, strongswan-mod-pkcs1, strongswan-mod-pem, strongswan-mod-constraints, strongswan-mod-eap-identity, strongswan-mod-eap-aka, strongswan-mod-fips-prf, strongswan-mod-ext-aka, strongswan-mod-p-cscf, strongswan-mod-epdg-idr
+License: GPL-2.0-only
+Section: net
+Architecture: all
+Installed-Size: 51200
+Filename: wwand-ims-vowifi_0.2.0_pre17-r12_all.ipk
+Size: 13631
+SHA256sum: 30813fa2fbaf11cd5aa04156e6392c27209ca2311b033e9cac48888eda3104a8
+Description:  VoWiFi for the router's own IMS UE: an IKEv2 tunnel to the operator's ePDG
+ (EAP-AKA through the modem's USIM, the P-CSCF from the ePDG), the IMS
+ traffic on an XFRM interface in a VRF of its own. On with ims_modem option
+ access 'vowifi'; `wwand-ims-vowifi up|down|status` drives the tunnel by hand.
+Provides: wwand-ims-vowifi-any
+
+Package: wwand-ims
+Version: 0.2.0_pre17-r12
+Depends: wwand (>=1.10.0_pre20), libc, wwand, kmod-ipsec, kmod-ipsec4, kmod-ipsec6, kmod-vrf, ip-full, ucode-mod-fs, ucode-mod-uloop, ucode-mod-ubus, ucode-mod-socket, ucode-mod-uci, ucode-mod-digest, ucode-mod-struct
+License: GPL-2.0-only
+Section: net
+Architecture: all
+Installed-Size: 378880
+Filename: wwand-ims_0.2.0_pre17-r12_all.ipk
+Size: 122115
+SHA256sum: c65e8f04654a61105bf33848612c0da36816576e6136713e4c19162bea325b34
+Description:  VoLTE for a LAN SIP phone or a PBX trunk through a cellular modem. The
+ router is its own IMS UE: it registers over the modem's IMS PDN, borrows the
+ USIM over wwand's APDU channel, runs sec-agree ESP in an IMS VRF, and bridges
+ RTP to the LAN (sipd, a SIP registrar/B2BUA). A wwand plugin also drives the
+ modem's own IMS over QMI, and "wwandctl ims" sets the router up from the
+ carrier MBN. Not for upstream.
+Provides: wwand-ims-any
+
+Package: wwand-ipa
+Version: 0.2.0_p4-r14
+Depends: libc, wwand-esim, wwand-ipad
+License: GPL-2.0-only
+Section: net
+Architecture: all
+Installed-Size: 71680
+Filename: wwand-ipa_0.2.0_p4-r14_all.ipk
+Size: 21382
+SHA256sum: 5d1a49bd9aa92e5aa30bf0e59f116dc1838ee15b60f2fd0d9d47f370ee02f6d3
+Description:  Lets an eIM manage the modem's eSIM (GSMA SGP.32): wwand polls it (after
+ the connection comes up, then every ipa_interval seconds) with the ipad
+ assistant, relays the assistant's card traffic over the modem's APDU
+ channel, resets the SIM (or the modem) after a profile change and waits for
+ the session on the new profile, runs direct downloads through lpac, and
+ writes the enabled profile's APN into a wwand_sim section for its ICCID.
+ Drives an IoT eUICC, or an SGP.22 consumer eUICC through ipad's emulation,
+ whose results are signed with a device key the eIM imports
+ (`wwandctl ipa export`). Enable per modem with `wwandctl ipa [modem] eim
+ <file>`. While enabled, manual profile changes on that card are refused
+ unless forced.
+Provides: wwand-ipa-any
+
+Package: wwand-ipad
+Version: 0.2.0_p2-r11
+Depends: libc, ca-bundle
+License: GPL-2.0-only Apache-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 634880
+Filename: wwand-ipad_0.2.0_p2-r11_mipsel_24kc.ipk
+Size: 306772
+SHA256sum: 87b6ad1e27a56397feb2e77e18b48a68ecba3bec40079dee996a49fc818e652d
+Description:  ipad, a GSMA SGP.32 v1.3 IoT Profile Assistant: eIM packages (every PSMO
+ and eCO), profile rollback, IPA/eUICC data, direct and indirect profile
+ download, notifications and the connectivity parameters of the enabled
+ profile. Drives an IoT eUICC, or an SGP.22 consumer eUICC through an
+ emulation that signs its results with a device key the eIM imports.
+ Reaches the card through wwand (lpac's stdio APDU protocol); mbedTLS
+ linked in statically. Installed as /usr/lib/wwand/ipad; wwand-ipa runs it.
+Provides: wwand-ipad-any
+URL: https://github.com/ddimension/ipad
+
+Package: wwand-lpac-curl
+Version: 2.3.0-r3
+Depends: libc
+License: AGPL-3.0-only GPL-3.0-or-later curl
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 1034240
+Filename: wwand-lpac-curl_2.3.0-r3_mipsel_24kc.ipk
+Size: 517986
+SHA256sum: 1de46b87178f7cae0be14d1ac3b43327686401bf534dd907f6d4318bb4c855e3
+Description:  The curl command-line tool from the same static build as wwand-lpac: a
+ minimal libcurl (HTTPS only) and wolfSSL linked in, no shared libraries.
+ Installed as /usr/libexec/wwand/curl for wwand's own HTTPS clients (the TS.43
+ entitlement client of wwand-esim-transfer), not as /usr/bin/curl.
+Provides: wwand-lpac-curl-any
+URL: https://curl.se
+
+Package: wwand-lpac
+Version: 2.3.0-r3
+Depends: libc
+License: AGPL-3.0-only GPL-3.0-or-later curl
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 942080
+Filename: wwand-lpac_2.3.0-r3_mipsel_24kc.ipk
+Size: 470545
+SHA256sum: 21bd85dde0a9fa3c1fe7a4d44675219ee81de6b8df0e81e97637ccffa761b774
+Description:  A single self-contained lpac binary for wwand-esim: minimal static wolfSSL
+ (TLS 1.2/1.3, ECDHE, ECDSA+RSA, NIST + Brainpool curves, x25519, AES-GCM,
+ SHA-2; built with WOLFSSL_NO_ASN_STRICT so the GSMA id-rspRole critical
+ extension is accepted) and a minimal static libcurl (HTTPS only) are linked
+ straight into lpac. No libcurl/libssl/libcrypto .so — ~1 MB total instead of
+ the ~6.4 MB that libcurl+OpenSSL pulls in. Only the stdio + curl drivers are
+ built (the wwand stdio bridge relays the eUICC APDUs through wwand's own
+ modem_apdu channel). Drop-in replacement for the stock lpac package.
+ 
+ Includes patch 110 (backport of upstream #399, the v2.3.0 stdio-driver fix).
+Provides: wwand-lpac-any, lpac
+URL: https://github.com/estkme-group/lpac
+
+Package: wwand-mbim
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand-qmi, ucode-mod-digest, kmod-usb-net-cdc-mbim
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 204800
+Filename: wwand-mbim_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 60976
+SHA256sum: bde4e7066237dbd07e4db2ff808eab66463b83691906d7592a0c83d2731ad022
+Description:  MBIM control backend for wwand (cdc_mbim driver): native MS Basic Connect (+
+ Extensions v2/v3) plus a QMI-over-MBIM passthrough that tunnels the whole QMI
+ stack over the open MBIM channel for full CDC-level telemetry/config. The
+ passthrough reuses qmi_backend, hence the dependency on wwand-qmi. Pair
+ with wwand-mhi for modems attached over PCIe/MHI.
+Provides: wwand-mbim-any
+
+Package: wwand-mhi
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand, kmod-mhi-pci-generic, kmod-mhi-wwan-ctrl, kmod-mhi-wwan-mbim, kmod-mhi-net
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: wwand-mhi_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 1861
+SHA256sum: 6862a18d1d4d49b025779085f9bc660056d6650539d91decbea691e509b7cf25
+Description:  Support for cellular modems attached over PCIe/MHI (Foxconn T99W175 and
+ similar), whose control ports appear on the kernel wwan subsystem. Pulls the
+ MHI bus/PCI/control/data drivers and installs the wwan-subsystem hotplug.
+ Install together with a control backend (wwand-qmi or wwand-mbim).
+ 
+ For a modem that uses QMI over QRTR, install wwand-qrtr and set
+ option device 'qrtr' in the modem configuration.
+ 
+ Adding wwand-mbim is worth weighing on a QMI-driven MHI modem: many of them
+ expose no DUN channel and therefore no AT port at all, and wwand can then
+ carry AT over the modem's MBIM channel instead (Quectel QDU). The cost is
+ that wwand-mbim currently pulls the USB MBIM transport with it, which this
+ path does not use — and on a target built without USB support it cannot be
+ selected at all. Without it the capability is simply absent: vendor AT
+ commands, the protocol switch and AT telemetry are unavailable, which is a
+ limitation rather than a failure.
+Provides: wwand-mhi-any
+
+Package: wwand-ncm
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand, kmod-usb-net-cdc-ncm, kmod-usb-net-cdc-ether, kmod-usb-net-rndis
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 71680
+Filename: wwand-ncm_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 22188
+SHA256sum: 67568dbcaf0140c0b6fac99c6e29b8cee8ebf62fd6a9de9a8cc671ddd7fc8bdf
+Description:  NCM/ECM control backend for wwand: an AT-controlled datapath over a plain
+ cdc_ncm / cdc_ether netdev, for modems that expose no cdc-wdm control device.
+Provides: wwand-ncm-any
+
+Package: wwand-qlog
+Version: 0.1.0-r1
+Depends: libc, wwand, qlog
+License: GPL-2.0-only
+Section: net
+Architecture: all
+Installed-Size: 40960
+Filename: wwand-qlog_0.1.0-r1_all.ipk
+Size: 10777
+SHA256sum: 08bdd100611427a54a9cfcd8f2fe54be97ea1c6b7643552d531fd47a85382edc
+Description:  `wwandctl qlog`: start, inspect and stop a Qualcomm diag capture with Quectel
+ QLog on the modem's DM/DIAG port, which wwand resolves. On demand only; the
+ storage sink (TCP, TFTP, FTP, a directory) is QLog's own and passed through
+ verbatim, and a capture without one is refused so a QMDL cannot fill the
+ router's flash.
+Provides: wwand-qlog-any
+
+Package: wwand-qmi
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand, kmod-usb-net-qmi-wwan, kmod-rmnet
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 143360
+Filename: wwand-qmi_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 44398
+SHA256sum: 142a183a55c6fb925dc01f97fa9cbaa0a02d236203c57b93e2b553fd825789b0
+Description:  QMI control backend for wwand: talks QMI natively over /dev/cdc-wdmX (qmi_wwan
+ driver) with QMAP multiplexing (rmnet), without spawning uqmi/qmicli. This is
+ the common case for most cellular routers. Pair with wwand-mhi for modems
+ attached over PCIe/MHI.
+Provides: wwand-qmi-any
+
+Package: wwand-qrtr
+Version: 1.10.0_pre68-r119
+Depends: libc, wwand-qmi, wwand-mhi, kmod-qrtr-mhi
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 10240
+Filename: wwand-qrtr_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 897
+SHA256sum: 56027f3211cfd1fc112b1bde950f8a6992be98a697404c18ae43b3ff94bb24eb
+Description:  Installs the QMI backend and QRTR driver for PCIe/MHI modems that use
+ QMI over QRTR. Set option device 'qrtr' in the modem configuration.
+Provides: wwand-qrtr-any
+
+Package: wwand-rsim-provider
+Version: 0.1.1_p28-r15
+Depends: libc, wwand-rsim
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 20480
+Filename: wwand-rsim-provider_0.1.1_p28-r15_mipsel_24kc.ipk
+Size: 5317
+SHA256sum: 591180747460f450770bf298ac3c32e6a8b4f8fe582bf5e6fb330a13eda2e000
+Description:  The provider side of wwand-rsim: `wwandctl rsim proxy`, which another
+ router's wwand-rsim runs here over SSH to borrow the card of one of this
+ router's modems (SIM Access or APDU by APDU, the modem's radio parked
+ meanwhile), and `wwandctl rsim proxy --list`, which a scan from there
+ shows. Without it this router lends its cards only to its own modems (SIM
+ sponsor), and another router reaches them only over an AT port.
+Provides: wwand-rsim-provider-any
+
+Package: wwand-rsim
+Version: 0.1.1_p28-r15
+Depends: libc, wwand-qmi, rsim-card
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 235520
+Filename: wwand-rsim_0.1.1_p28-r15_mipsel_24kc.ipk
+Size: 73121
+SHA256sum: a258b0c27fbfb09c94693d9dcc60e6c964917715bf5fdda65736cc4381c563c7
+Description:  Lets a Qualcomm modem use a SIM card that is not in its own slot, as if
+ it were (QMI UIM Remote): in a reader on the router or on another machine
+ reached over SSH (Phoenix/Smartmouse serial readers, the WB Electronics
+ Smartmouse USB over libusb), in a phone paired over Bluetooth (SIM Access
+ Profile), in a modem wwand does not manage (AT+CSIM), in another modem of
+ this router, in a modem of another wwand router (over SSH, restricted with
+ rsim-card --serve; that router needs wwand-rsim-provider), or in an
+ osmo-remsim SIM bank (RSPRO). A lending modem detaches
+ first and keeps its radio off; the lender's APN settings come along as a
+ wwand_sim for the card. Configure per modem with `option rsim` (a
+ wwand_simreader) or in LuCI. The modem firmware must have the service
+ enabled: `wwandctl rsim [modem] enable --reset` (Quectel).
+Provides: wwand-rsim-any
+
+Package: wwand-simauth
+Version: 0.1.0-r1
+Depends: libc, wwand, rpcd
+License: GPL-2.0-only
+Section: net
+Architecture: all
+Installed-Size: 30720
+Filename: wwand-simauth_0.1.0-r1_all.ipk
+Size: 8312
+SHA256sum: 713a21fdbc0d9ee1db12b9163cdeca03f83bcfefafc040862c7f83734f80169c
+Description:  The ubus object wwand.simauth: a modem's card identity (IMSI, ICCID, MNC
+ length, IMEI) and the USIM AKA run (RES/CK/IK or AUTS) for an IMS UE that
+ runs on another host, such as an Asterisk host doing VoWiFi, over HTTPS
+ through uhttpd and rpcd. No raw APDU access; a per-modem allowlist of rpcd
+ logins (list simauth_user), a `changed` event on card changes, and an rpcd
+ ACL group that grants this object and nothing else of wwand.
+Provides: wwand-simauth-any
+
+Package: wwand
+Version: 1.10.0_pre68-r119
+Depends: ucode (>=2026.07.09), libucode20230711 (>=2026.07.09), libc, ucode, ucode-mod-fs, ucode-mod-struct, ucode-mod-uloop, ucode-mod-ubus, ucode-mod-uci, ucode-mod-rtnl
+License: GPL-2.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 1167360
+Filename: wwand_1.10.0_pre68-r119_mipsel_24kc.ipk
+Size: 358992
+SHA256sum: 511c300f1c221111f6eb6dbe184b30de78aba5af882eaf4987e88d470d17af8e
+Description:  wwand is an event-driven connection manager daemon for cellular modems,
+ supporting multiple modems and multiple parallel PDP contexts. This base
+ package carries the daemon, the netifd proto shim, the QMI codec (qmux/tlv +
+ service schemas), the generic service client, the SIM/APDU layer and the
+ shared modem/context core. Install a backend package (wwand-qmi, wwand-mbim
+ or wwand-ncm) for the control protocols your modems use.
+Provides: wwand-any, ucode-mod-wwand-io
+
+Package: xkcptun
+Version: 2026.12.04~a1de0796-r19
+Depends: libc, libevent2-7
+License: GPL-3.0-or-later
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 204800
+Filename: xkcptun_2026.12.04~a1de0796-r19_mipsel_24kc.ipk
+Size: 102669
+SHA256sum: cf14e0a96ec00b39de070e74025b5bdafd0a3cc4a58752f866554b67d12deb17
+Description:  xkcptun is a lightweight and high-performance C language implementation of kcptun.
+ This package contains the client and server binaries as well as the
+ xkcp_spy monitoring tool.
+Provides: xkcptun-any
+URL: https://github.com/liudf0716/xkcptun
+
+Package: xl2tpd-ext
+Version: 1-r2
+Depends: libc
+Section: net
+Architecture: all
+Installed-Size: 20480
+Filename: xl2tpd-ext_1-r2_all.ipk
+Size: 3676
+SHA256sum: a29358c9bfe151a3fd13ef71cec852f69d33ac335febc57dc6d1a08d87bae75d
+Description:  This package contains additional scripts and configuration files for xl2tpd
+Provides: xl2tpd-ext-any
+
+Package: xmm-modem
+Version: 0.1.7-r2
+Depends: libc, comgt, kmod-usb-acm, kmod-usb-serial-option, kmod-usb-net-cdc-ncm, kmod-usb-net-rndis
+Section: opt
+Architecture: all
+Installed-Size: 30720
+Filename: xmm-modem_0.1.7-r2_all.ipk
+Size: 4306
+SHA256sum: ef95be2b5f3037a7de2161650f6fff2a1f51cf6674d2df2c08d6de187888e65f
+Description:  Simple connect to cellular for Fibocom L850/L860/FM350 module.
+ Intel XMM LTE-A 7360/7560 and MediaTek T700 chipsets
+Provides: xmm-modem-any
+
+Package: xray-core
+Version: 26.11.9-r34
+Depends: libc, ca-bundle
+License: MPL-2.0 GPL-3.0-or-later MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 41830400
+Filename: xray-core_26.11.9-r34_mipsel_24kc.ipk
+Size: 13153659
+SHA256sum: f2394cbb6a9fd9138cffc090b6c547d7356ff3b8acfa60f4a177b20487272bbc
+Description:  Xray, Penetrates Everything. It helps you to build your own computer network.
+ It secures your network connections and thus protects your privacy.
+Provides: xray-core-any
+URL: https://xtls.github.io
+
+Package: xray-plugin
+Version: 1.8.24-r1
+Depends: libc, ca-bundle
+License: MIT
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 21073920
+Filename: xray-plugin_1.8.24-r1_mipsel_24kc.ipk
+Size: 6747962
+SHA256sum: a896f97e56c9b8f6d4e124e40d3275e1c67e04bc5a4e1446ba072a65ba4dca18
+Description:  SIP003 plugin for Shadowsocks, based on Xray
+Provides: xray-plugin-any
+URL: https://github.com/teddysun/xray-plugin
+
+Package: ykdl-src
+Version: 1.8.2-r2
+Depends: libc
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 430080
+Filename: ykdl-src_1.8.2-r2_mipsel_24kc.ipk
+Size: 89641
+SHA256sum: 975d0b20839be0ddf0cbebd0ec2faa90f233a43b028f17b183f3b9bcadc41ec5
+Description:  a video downloader focus on China mainland video sites
+ 
+ This package contains the Python source files for ykdl.
+Provides: ykdl-src-any
+URL: https://github.com/SeaHOH/ykdl
+
+Package: ykdl
+Version: 1.8.2-r2
+Depends: libc, ca-certificates, ffmpeg, python3, python3-xml, python3-codecs, python3-ctypes, python3-setuptools, python3-urllib
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 1013760
+Filename: ykdl_1.8.2-r2_mipsel_24kc.ipk
+Size: 329987
+SHA256sum: ef67a06fe3dea781f863d339778745090a7dfaed5c42844b6c1f254d25256c4e
+Description:  a video downloader focus on China mainland video sites
+Provides: ykdl-any
+URL: https://github.com/SeaHOH/ykdl
+
+Package: ympd
+Version: 1.2.3-r1
+Depends: libc, libmpdclient, libpthread, libopenssl3
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 1064960
+Filename: ympd_1.2.3-r1_mipsel_24kc.ipk
+Size: 329121
+SHA256sum: 7cdbdd4eb24c992be7dda6e8eac17cfb9b72a4e1660436dc811f402edf0ba675
+Description:  MPD Web GUI - written in C, utilizing Websockets and Bootstrap/JS
+Provides: ympd-any
+URL: http://ympd.org
+
+Package: you-get-src
+Version: 0.4.1718-r2
+Depends: libc
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 655360
+Filename: you-get-src_0.4.1718-r2_mipsel_24kc.ipk
+Size: 133426
+SHA256sum: b090fe12759be819434d86606f8a9dd0fdc3d621aec82961eb8ad17954e51456
+Description:  You-Get is a tiny command-line utility to download
+ media contents (videos, audios, images) from the Web,
+ in case there is no other handy way to do it.
+ 
+ This package contains the Python source files for you-get.
+Provides: you-get-src-any
+URL: https://you-get.org
+
+Package: you-get
+Version: 0.4.1718-r2
+Depends: libc, ca-certificates, ffmpeg, python3, python3-xml, python3-codecs, python3-ctypes, python3-setuptools, python3-urllib
+License: MIT
+Section: multimedia
+Architecture: mipsel_24kc
+Installed-Size: 829440
+Filename: you-get_0.4.1718-r2_mipsel_24kc.ipk
+Size: 314733
+SHA256sum: 90c39c2a04d894b11a102e6e4c76553379a77c98e2bf6ee3fdfa61bbab4f180a
+Description:  You-Get is a tiny command-line utility to download
+ media contents (videos, audios, images) from the Web,
+ in case there is no other handy way to do it.
+Provides: you-get-any
+URL: https://you-get.org
+
+Package: ysf-clients
+Version: 1.3.0-r3
+Depends: libc, libpthread, libstdcpp6
+License: GPL-2.0
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 409600
+Filename: ysf-clients_1.3.0-r3_mipsel_24kc.ipk
+Size: 135507
+SHA256sum: cf5427e6f75400041878cecc67a3f2c16fc01ac5e2422833c6bfee66888085e3
+Description:  System Fusion network servers, including gateway and parrot.
+URL: https://github.com/lazywalker/YSFClients.git
+
+Package: z8102
+Version: 0.2-r1
+Depends: libc, gpiod-tools
+Section: OMR
+Architecture: all
+Installed-Size: 20480
+Filename: z8102_0.2-r1_all.ipk
+Size: 1832
+SHA256sum: 7b7bc82464a78ac70ccfbd8bb73daf6cf5dc135b7b1bf437600d8879fa9cbb67
+Description:  Helper scripts to install scripts for z8102
+
+Package: zip
+Version: 3.0-r1
+Depends: libc, libbz2-1.0
+License: LicenseRef-Info-ZIP
+Section: utils
+Architecture: mipsel_24kc
+Installed-Size: 409600
+Filename: zip_3.0-r1_mipsel_24kc.ipk
+Size: 169266
+SHA256sum: 03919b09b36653109a4a1c068fd2a9ffd7578e803878ad80afe0406eb43fccaf
+Description:  InfoZIP's zip program. Compressor/archiver for creating and modifying zipfiles.
+Provides: zip-any
+URL: https://infozip.sourceforge.net/Zip.html
+CPE-ID: cpe:/a:info-zip:zip

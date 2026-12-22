@@ -771,15 +771,15 @@ Provides: aw-bpf-any
 URL: https://github.com/liudf0716/aw-bpf
 
 Package: bandix
-Version: 0.12.12-r11
+Version: 0.12.12-r12
 Depends: libc, zoneinfo-all, conntrack, iw
 License: Apache-2.0
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 7772160
-Filename: bandix_0.12.12-r11_mipsel_24kc.ipk
-Size: 3122395
-SHA256sum: 4c229def775d07170c6ea0cfbdb2d1ae1f405c395c1f051b750c24220589d4e3
+Filename: bandix_0.12.12-r12_mipsel_24kc.ipk
+Size: 3122285
+SHA256sum: 2f7932e2811af5f70e59ef0c98388012c911641962399d8edf93a659aaf5f71e
 Description:  Bandix core service for network traffic monitoring
 Provides: bandix-any
 
@@ -947,15 +947,15 @@ Provides: chinadns-ng-any
 URL: https://github.com/zfl9/chinadns-ng
 
 Package: clashoo
-Version: 2026.12.20.1.19.35-r49
+Version: 2026.12.21-r51
 Depends: libc, ca-bundle, curl, yq, firewall4, ucode, ucode-mod-fs, ucode-mod-uci, ip-full, coreutils-nohup, coreutils-timeout, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, unzip
 License: GPL3.0+
 Section: net
 Architecture: mipsel_24kc
-Installed-Size: 63979520
-Filename: clashoo_2026.12.20.1.19.35-r49_mipsel_24kc.ipk
-Size: 21073615
-SHA256sum: f7f979163f5dbfb955eaaa2ed3443d9f4ec15ec5743b8844c4ad018276ac7549
+Installed-Size: 63969280
+Filename: clashoo_2026.12.21-r51_mipsel_24kc.ipk
+Size: 21070042
+SHA256sum: 4c11c12d840693d9aae4c95ebc65432491fb8d8ed40c441d2eb737e0a7c92257
 Description:  Mihomo proxy core with runtime environment for Clashoo.
 Provides: clashoo-any, mihomo, clash-meta
 
@@ -2816,8 +2816,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 747520
 Filename: libbrotli1_1.2.1-r1_mipsel_24kc.ipk
-Size: 325654
-SHA256sum: 4ddad7c34e9c7c66c8c600085f0e53c9905c715ebb1b225b330995122e8d3b0f
+Size: 325653
+SHA256sum: c2443156abb075602417b51c932d1e04ce4a54d7b432004957d1b376b1f5441f
 Description:  Brotli lossless compression library (common, decoder, encoder).
 Provides: libbrotli-any, libbrotli, libbrotli-any1
 URL: https://github.com/google/brotli
@@ -3293,15 +3293,15 @@ Provides: luci-app-adbyby-plus-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-adguardhome
-Version: 27.354.61487~094932e
+Version: 27.355.77034~3257076
 Depends: libc, luci-base, adguardhome
 License: GPL-2.0-only
 Section: luci
 Architecture: all
 Installed-Size: 153600
-Filename: luci-app-adguardhome_27.354.61487~094932e_all.ipk
-Size: 42745
-SHA256sum: 48823b7ab80725ed4b285bbebc46db5b6ba19869f095db8e9d909049f98adea1
+Filename: luci-app-adguardhome_27.355.77034~3257076_all.ipk
+Size: 42746
+SHA256sum: a068d6476a483c3291135a79a923aefdea94ec4aad234eb195b19fdb08b2dc0e
 Description:  LuCI support for AdGuard Home
 Provides: luci-app-adguardhome-any
 URL: https://github.com/openwrt/luci
@@ -3340,8 +3340,8 @@ Section: luci
 Architecture: all
 Installed-Size: 30720
 Filename: luci-app-airconnect_1.0.4-r3_all.ipk
-Size: 3722
-SHA256sum: 82029766d182bab24b300f21f1e66ba70e5306885b05b16ba8079a30e721cfa0
+Size: 3723
+SHA256sum: b67f95fe83b107c59f021eb63c45150bc266926eb376c4bd63d8c8b8b3de3baa
 Description:  LuCI support for AirConnect
 Provides: luci-app-airconnect-any
 URL: https://github.com/openwrt/luci
@@ -4027,15 +4027,15 @@ Description:  Luci Interface for clash.
 Provides: luci-app-clash-any
 
 Package: luci-app-clashoo
-Version: 27.354.61487~094932e
+Version: 27.355.77034~3257076
 Depends: libc, luci-base, clashoo
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
 Installed-Size: 993280
-Filename: luci-app-clashoo_27.354.61487~094932e_all.ipk
-Size: 411848
-SHA256sum: 8add7d968a6d04dc5125c851a90d0e3fc37b5069aa44af8c5539a6a148b556ed
+Filename: luci-app-clashoo_27.355.77034~3257076_all.ipk
+Size: 411854
+SHA256sum: c1c90094856643aa74f63cbc65278ccf5dd8a3866d708b665f7386067ffb2f2a
 Description:  LuCI app for Clashoo
 Provides: luci-app-clashoo-any
 URL: https://github.com/openwrt/luci
@@ -4698,14 +4698,14 @@ Provides: luci-app-easymesh-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-easytier-next
-Version: 1.0.0-r7
+Version: 1.0.0-r8
 Depends: libc, easytier-next, luci-base, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-ubus
 Section: luci
 Architecture: all
 Installed-Size: 163840
-Filename: luci-app-easytier-next_1.0.0-r7_all.ipk
-Size: 37168
-SHA256sum: c205f0ec418aecb2c2b2fc317d0bb41854b505d8f086305bc7cdfa550157bff3
+Filename: luci-app-easytier-next_1.0.0-r8_all.ipk
+Size: 37427
+SHA256sum: 224e6337d2b5cfcb0d4e30349fdd699b71b80ce9cc576f7929169fa9e976b66e
 Description:  LuCI support for EasyTier Next
 Provides: luci-app-easytier-next-any
 URL: https://github.com/EasyTier/EasyTier
@@ -4815,14 +4815,14 @@ Provides: luci-app-fancontrol-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-fchomo
-Version: 27.354.61487~094932e
+Version: 27.355.77034~3257076
 Depends: libc, mihomo, ca-bundle, firewall4, kmod-inet-diag, kmod-nft-tproxy, ip-full, yq, wget-ssl, coreutils-timeout
 Section: luci
 Architecture: all
 Installed-Size: 839680
-Filename: luci-app-fchomo_27.354.61487~094932e_all.ipk
-Size: 333857
-SHA256sum: 5ace73e6a3230655899fc2384b46c2a00f7899cbedd2fbdc09813d86adfa0c4f
+Filename: luci-app-fchomo_27.355.77034~3257076_all.ipk
+Size: 333855
+SHA256sum: e139192a84b52d07c21ca12b01379fecaecb875f3b1b840ee6bb2a111afb7232
 Description:  FullCombo Shark! supplies flexible customization of mihomo on OpenWrt.
 Provides: luci-app-fchomo-any
 URL: https://github.com/openwrt/luci
@@ -4907,14 +4907,14 @@ Provides: luci-app-floatip-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-flowproxy
-Version: 1.0.3-r8
-Depends: libc, luci-base, nftables, ip-full, iputils-arping
+Version: 1.0.3-r10
+Depends: libc, luci-base, nftables, ip-full, iputils-arping, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-ubus
 Section: luci
 Architecture: all
-Installed-Size: 256000
-Filename: luci-app-flowproxy_1.0.3-r8_all.ipk
-Size: 53954
-SHA256sum: 3f630cdc55e6ec4a1494773f211e63d4be69afd999c2d4fdc9ca2d55c701ebf1
+Installed-Size: 204800
+Filename: luci-app-flowproxy_1.0.3-r10_all.ipk
+Size: 49628
+SHA256sum: 1f4c94a7ebaa81b1ffd81e1ebdab45c519608fa1ddf780bb8017343edfad558c
 Description:  LuCI Support for FlowProxy Traffic Diversion
 Provides: luci-app-flowproxy-any
 URL: https://github.com/openwrt/luci
@@ -4947,15 +4947,15 @@ Provides: luci-app-forcedata-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-frpc-next
-Version: 1.0.0-r4
+Version: 1.0.0-r5
 Depends: libc, frpc-next, curl, luci-base, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
 License: MIT
 Section: luci
 Architecture: all
 Installed-Size: 71680
-Filename: luci-app-frpc-next_1.0.0-r4_all.ipk
-Size: 14215
-SHA256sum: 157e5cbdfdc8973613d485bda14cb64ca8e444a4dd3bbacafe06fb1844e9ec5f
+Filename: luci-app-frpc-next_1.0.0-r5_all.ipk
+Size: 14288
+SHA256sum: 724aa7e51fad434076ed5af577344759d75cf19f90448dff44619925429248ab
 Description:  LuCI support for frp client (frpc-next)
 Provides: luci-app-frpc-next-any
 URL: https://github.com/openwrt/luci
@@ -5015,15 +5015,15 @@ Description:  Luci Simple Tunnel Client for Mihomo (Clash Meta Core). Provides t
 Provides: luci-app-fusiontunx-any
 
 Package: luci-app-fwlive
-Version: 0.1.68-r102
+Version: 0.1.69-r104
 Depends: libc, luci-base, logd, jsonfilter, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 532480
-Filename: luci-app-fwlive_0.1.68-r102_all.ipk
-Size: 130448
-SHA256sum: 4f3accd1b8adb4651a24faa7fa6afe4e47a0910e9262faaa4b935095c2e5ecbe
+Filename: luci-app-fwlive_0.1.69-r104_all.ipk
+Size: 130379
+SHA256sum: d96e11fc04c3954f4c659020ec38580fc4e5e496f7831b3c128c75858eb22a9b
 Description:  Live firewall log table (firewall4/nft; iptables-tagged lines still classify) with filters
 Provides: luci-app-fwlive-any
 URL: https://github.com/openwrt/luci
@@ -5036,8 +5036,8 @@ Section: luci
 Architecture: mipsel_24kc
 Installed-Size: 47042560
 Filename: luci-app-gately_0.7.9-r25_mipsel_24kc.ipk
-Size: 16043972
-SHA256sum: fed8b4d3f0640f55b719ecbdb1a5c3a65ddcee58087ec465b17b8e56afa8a35a
+Size: 16044136
+SHA256sum: d0d57b6b00d52a07357db5d777f2bdec7c21206aa73467d68b6f77b36b39d163
 Description:  All-in-one Gately network gateway toolkit and LuCI management app.
  Integrates reverse proxy, protocol routing (SNI/ALPN/Host), ACME SSL
  certificates, DDNS, STUN NAT traversal, port forwarding, WAF (Coraza +
@@ -5445,6 +5445,19 @@ Size: 4533
 SHA256sum: f4b5c014c7b84a12b3ceb6d86993020181efa76642ef035dbf9cc5498c3e04ed
 Description:  Hyper Modem Server
 Provides: luci-app-hypermodem-any
+URL: https://github.com/openwrt/luci
+
+Package: luci-app-iconhub
+Version: 0.0.2-r1
+Depends: libc, luci-base, rpcd, curl
+Section: luci
+Architecture: all
+Installed-Size: 583680
+Filename: luci-app-iconhub_0.0.2-r1_all.ipk
+Size: 423601
+SHA256sum: f0761fb10b8234f653ff4b49e8d1bf9f38e5d4c77a3a778febeed74a0f9456ee
+Description:  LuCI support for IconHub device icon and alias manager
+Provides: luci-app-iconhub-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-ifb-shaper
@@ -5978,15 +5991,15 @@ Provides: luci-app-mail-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-maofan
-Version: 1.3.1-r4
+Version: 1.3.2-r5
 Depends: libc, luci-base, maofan-data
 License: Apache-2.0
 Section: luci
 Architecture: mipsel_24kc
-Installed-Size: 337920
-Filename: luci-app-maofan_1.3.1-r4_mipsel_24kc.ipk
-Size: 83312
-SHA256sum: da06452e0925d1ec711f121d21f300974b1d71001fe0b6567b6747d090b6b372
+Installed-Size: 348160
+Filename: luci-app-maofan_1.3.2-r5_mipsel_24kc.ipk
+Size: 84797
+SHA256sum: 03fdb2ee8875e717850af0defbe491025e8d4508f807848d6f9060d76854f35d
 Description:  Maofan app
 Provides: luci-app-maofan-any
 
@@ -6448,15 +6461,15 @@ Provides: luci-app-nat6-helper-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-natmapt
-Version: 27.354.61487~094932e
+Version: 27.355.77034~3257076
 Depends: libc, natmapt, coreutils-timeout
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 71680
-Filename: luci-app-natmapt_27.354.61487~094932e_all.ipk
-Size: 12938
-SHA256sum: 0ce47a21ab1a48fa9631ac8a39fac6feadb8c4b3fd18a745b2be351e3432a80e
+Filename: luci-app-natmapt_27.355.77034~3257076_all.ipk
+Size: 12922
+SHA256sum: f2960c610ebe7366f5501154580df48e24d19f355a865d5340cd8fde06fc3c39
 Description:  TCP/UDP port mapping for full cone NAT
 Provides: luci-app-natmapt-any
 URL: https://github.com/openwrt/luci
@@ -7125,27 +7138,27 @@ Provides: luci-app-partexp-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-passwall2
-Version: 26.12.1-r212
+Version: 26.12.1-r213
 Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, lyaml, resolveip, tcping, geoview, v2ray-geoip, v2ray-geosite, unzip, simple-obfs-client, luci-lua-runtime
 Section: luci
 Architecture: all
 Installed-Size: 1587200
-Filename: luci-app-passwall2_26.12.1-r212_all.ipk
-Size: 417067
-SHA256sum: 6c23b7d9e4eee4f4b030520a5361cf900dc075ce2dd8462abf27e1583a2fe0ac
+Filename: luci-app-passwall2_26.12.1-r213_all.ipk
+Size: 417031
+SHA256sum: 189910881888c286c91dbe5a0fbcfb1640b0eb22474d02cc17c6f3b764d825de
 Description:  LuCI support for PassWall 2
 Provides: luci-app-passwall2-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-passwall
-Version: 26.12.13-r448
+Version: 26.12.13-r449
 Depends: libc, coreutils, coreutils-base64, coreutils-nohup, coreutils-timeout, curl, chinadns-ng, dnsmasq-full, ip-full, libuci-lua, lua, luci-compat, luci-lib-jsonc, resolveip, tcping, lyaml, openssl-util, sing-box, luci-lua-runtime
 Section: luci
 Architecture: all
-Installed-Size: 4096000
-Filename: luci-app-passwall_26.12.13-r448_all.ipk
-Size: 1097394
-SHA256sum: a483dedaa834da3641e5e54ff95a62a20ae99bcd984eda936b6a25d67482a704
+Installed-Size: 4116480
+Filename: luci-app-passwall_26.12.13-r449_all.ipk
+Size: 1101514
+SHA256sum: 53204791209dcd5df7ea1b2edb99c93b33af523b43495a48f540429a54d473a4
 Description:  LuCI support for PassWall
 Provides: luci-app-passwall-any
 URL: https://github.com/openwrt/luci
@@ -7281,6 +7294,19 @@ Size: 4127
 SHA256sum: 4ceba64ee21fb9487bf9210798fdddf1da0f4a24c6ce51efc2a138de08831271
 Description:  LuCI TCP to RS232 and RS485 Configuration Frontend
 Provides: luci-app-pollmydevice-any
+URL: https://github.com/openwrt/luci
+
+Package: luci-app-portalbitrate
+Version: 0.0.2-r1-r1
+Depends: libc, portalbitrate
+Section: luci
+Architecture: all
+Installed-Size: 266240
+Filename: luci-app-portalbitrate_0.0.2-r1-r1_all.ipk
+Size: 226494
+SHA256sum: 39a831329a4b00b8264fdcc3819ccef22f28694a90a522808579cb5f3cbb739e
+Description:  LuCI support for PS Portal High Bitrate
+Provides: luci-app-portalbitrate-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-ports-status-mod
@@ -8135,15 +8161,15 @@ Provides: luci-app-smartinfo-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-app-smartsafehub
-Version: 0.2.38-r18
-Depends: safeshield (>=0.3.28), libc, luci-base, rpcd-mod-ucode, ucode, ucode-mod-ubus, ucode-mod-fs, ucode-mod-uci, procd, curl, uclient-fetch, jsonfilter, igmpproxy, safeshield, conntrack
+Version: 1.0.0-r19
+Depends: safeshield (>=0.3.29), libc, luci-base, rpcd-mod-ucode, ucode, ucode-mod-ubus, ucode-mod-fs, ucode-mod-uci, procd, curl, uclient-fetch, jsonfilter, igmpproxy, safeshield, conntrack
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
-Installed-Size: 1597440
-Filename: luci-app-smartsafehub_0.2.38-r18_all.ipk
-Size: 401069
-SHA256sum: 4202ecb31fcd10d8cf676f93e0087180f782aab281578687cb8d5aab787ccea3
+Installed-Size: 1638400
+Filename: luci-app-smartsafehub_1.0.0-r19_all.ipk
+Size: 411047
+SHA256sum: 16d465db60c6dff8cdc462939bf8a4ad3db5ec3cd41ba0e99a2902a2c392ae16
 Description:  A modern, user-friendly OpenWrt management platform with Wi-Fi control, device management, system monitoring, and SafeShield DNS protection.
 Provides: luci-app-smartsafehub-any
 URL: https://github.com/Junatum/luci-app-smartsafehub
@@ -8621,14 +8647,14 @@ Provides: luci-app-tailscale-community-any
 URL: https://github.com/tokisaki-galaxy/luci-app-tailscale-community
 
 Package: luci-app-tailscale-next
-Version: 1.0.0-r3
+Version: 1.0.0-r4
 Depends: libc, tailscale-next, ip-full, luci-base, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-ubus
 Section: luci
 Architecture: all
 Installed-Size: 92160
-Filename: luci-app-tailscale-next_1.0.0-r3_all.ipk
-Size: 21876
-SHA256sum: cfebeaadf286bee3bcf575bffd613b2f3ec936049844187ac80ceb7e668fd1b1
+Filename: luci-app-tailscale-next_1.0.0-r4_all.ipk
+Size: 22163
+SHA256sum: 06118a33bfdb50dcc3ecf10a60f8a0af3f97c5eda7ce1c22c0e2a261ce80c0ed
 Description:  LuCI support for Tailscale Next
 Provides: luci-app-tailscale-next-any
 URL: https://github.com/tokisaki-galaxy/luci-app-tailscale-community
@@ -9177,8 +9203,8 @@ Section: luci
 Architecture: all
 Installed-Size: 163840
 Filename: luci-app-vantage-aps_1.4.1-r17_all.ipk
-Size: 47163
-SHA256sum: fcec3406c490f55b25ee6b594d3e00cc0fccbd21cbbfd77a13af821ce8e68aaf
+Size: 47147
+SHA256sum: 8933fb847028f3d6d3ca44f91bb3dea113d21ba3991fff21b87ba0b7bbb04348
 Description:  Shows the network's other access points on the Vantage dashboard: each one is paired once, then the router reads its SSIDs, stations and wired hosts over SSH, with a key that can only run the access point's read-only report. Needs Dropbear (server on the access points, dbclient on the router).
 Provides: luci-app-vantage-aps-any
 URL: https://github.com/anothaDev/luci-theme-vantage
@@ -9191,8 +9217,8 @@ Section: luci
 Architecture: all
 Installed-Size: 40960
 Filename: luci-app-vantage-tailscale_1.4.1-r13_all.ipk
-Size: 8874
-SHA256sum: f7848b8e3b84f2fb3ad9205bef630c2a8be38d2e624d3687a1fc5da64aca57b7
+Size: 8866
+SHA256sum: 1518bd33be0c50b32fe92b70be9c1b8c8b853486ddb62ae8ba387ff95dc3133a
 Description:  Shows on the Vantage dashboard this router's Tailscale state, as tailscaled reports it: its addresses, subnet routes, exit node, DERP region, warnings and the devices online with their addresses, never the login link or keys. A service running as root, as OpenWrt's services do, asks tailscaled for its status and sends it nothing else. Changes nothing of Tailscale's. Does not install Tailscale.
 Provides: luci-app-vantage-tailscale-any
 URL: https://github.com/anothaDev/luci-theme-vantage
@@ -9205,8 +9231,8 @@ Section: luci
 Architecture: all
 Installed-Size: 40960
 Filename: luci-app-vantage-traffic_1.4.1-r14_all.ipk
-Size: 11777
-SHA256sum: e8e02830503011b256d2ae058ef82a8f8dbf70674b82cbc7accd460b2e1f28ee
+Size: 11767
+SHA256sum: cd48da66d72813b15e1308abb15807783c26dccbc38171bdddd6944f1255408d
 Description:  Shows on the Vantage dashboard the traffic of devices that share a port of the router, counted from the router's connection tracking: traffic through the router, not between devices of one network. Changes nothing on the router. Experimental.
 Provides: luci-app-vantage-traffic-any
 URL: https://github.com/anothaDev/luci-theme-vantage
@@ -9219,22 +9245,22 @@ Section: luci
 Architecture: all
 Installed-Size: 81920
 Filename: luci-app-vantage-updater_1.4.1-r3_all.ipk
-Size: 16697
-SHA256sum: 34eea7456d3cedf15ed04f6f2299a8ab1beb90e2175d0e31efd2f91b5b1563c7
+Size: 16682
+SHA256sum: 2efe35966444bcb470a72c88678fb33925b2ab27635da91249cc97687837aa34
 Description:  Opt-in System -> Vantage Updates page for checking and upgrading installed Vantage packages from the configured signed repository (apk on OpenWrt 25.12, opkg on 24.10). Admin-only ACL.
 Provides: luci-app-vantage-updater-any
 URL: https://github.com/anothaDev/luci-theme-vantage
 
 Package: luci-app-vantage
-Version: 1.4.1-r69
+Version: 1.4.1-r70
 Depends: libc, luci-base, rpcd, rpcd-mod-iwinfo, rpcd-mod-ucode, ucode-mod-uci, ucode-mod-ubus, ucode-mod-fs, ucode-mod-rtnl, ucode-mod-nl80211
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
 Installed-Size: 1085440
-Filename: luci-app-vantage_1.4.1-r69_all.ipk
-Size: 319212
-SHA256sum: 041f478a1cd4997f2f7793f8585f9494cf36aea7c8bba0f234e8107af4d8b3f4
+Filename: luci-app-vantage_1.4.1-r70_all.ipk
+Size: 321556
+SHA256sum: 0fdd818c47da960ea427a79105dd015a606f4b963b02d696e51b5d5b6fbfb0a4
 Description:  Live network dashboard (landing page under admin/dashboard): device, uplink, radios, SSIDs and stations with health and experience scores. Read-only except for station names and stations set not to warn about their signal, which are kept in /etc/config/vantage.
 Provides: luci-app-vantage-any
 URL: https://github.com/anothaDev/luci-theme-vantage
@@ -9682,15 +9708,15 @@ Description:  RRD graph definitions for the data `wwandctl collectd` feeds into 
 Provides: luci-app-wwand-statistics-any
 
 Package: luci-app-wwand
-Version: 27.354.61487~094932e
+Version: 27.355.77034~3257076
 Depends: libc, luci-base, wwand
 License: GPL-2.0-or-later
 Section: luci
 Architecture: all
-Installed-Size: 604160
-Filename: luci-app-wwand_27.354.61487~094932e_all.ipk
-Size: 202605
-SHA256sum: 5108205964809fa456f92d8427a44752b80216d41ca2506866f3d05edd15a4be
+Installed-Size: 614400
+Filename: luci-app-wwand_27.355.77034~3257076_all.ipk
+Size: 202795
+SHA256sum: 35e43223146742f3ef6bb90b762b0e523027736193def7fb64f2e29e7159add3
 Description:  LuCI support for the wwand cellular modem daemon
 Provides: luci-app-wwand-any
 URL: https://github.com/openwrt/luci
@@ -10309,15 +10335,15 @@ Provides: luci-theme-alpha-any
 URL: http://facebook.com/derisamedia/
 
 Package: luci-theme-argon
-Version: 3.2.2-r55
+Version: 3.2.2-r56
 Depends: libc, luci-base, wget-ssl, ca-bundle, jsonfilter, ucode-mod-math, flock, coreutils, coreutils-timeout
 License: Apache-2.0 MIT
 Section: luci
 Architecture: all
 Installed-Size: 808960
-Filename: luci-theme-argon_3.2.2-r55_all.ipk
-Size: 311310
-SHA256sum: e4c4d559a689a5e0ee9adadc5eeea31f279acb56be5ac627dee41ee2eb840589
+Filename: luci-theme-argon_3.2.2-r56_all.ipk
+Size: 312709
+SHA256sum: bd20db1af6580c5b5d33ecb61e423ed97924e9064cd579cbbe487c0721df1399
 Description:  Argon Theme
 Provides: luci-theme-argon-any
 URL: https://github.com/openwrt/luci
@@ -10350,15 +10376,15 @@ Description:  Bootstrap Theme (MMDVM)
 URL: https://github.com/openwrt/luci
 
 Package: luci-theme-carbon
-Version: 1.2.4-r33
+Version: 1.2.5-r34
 Depends: libc, luci-base, curl, ca-bundle, flock
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 931840
-Filename: luci-theme-carbon_1.2.4-r33_all.ipk
-Size: 256868
-SHA256sum: 4f7e089acd74a7a4166e5b38e7aa92b461d6e99f3df54f4a4ec7ac56f2acf0e5
+Filename: luci-theme-carbon_1.2.5-r34_all.ipk
+Size: 256856
+SHA256sum: ca4ce49da4d4fa8087da378a8b31c679650000d0014c2e3eac4071faa0fdfa6d
 Description:  Carbon Theme (Apple-style, beginner friendly)
 Provides: luci-theme-carbon-any
 URL: https://github.com/openwrt/luci
@@ -10385,8 +10411,8 @@ Section: luci
 Architecture: all
 Installed-Size: 675840
 Filename: luci-theme-design_7.2-r21_all.ipk
-Size: 323081
-SHA256sum: 771b3ea6df1cbc00428f67eb662f89f9359e91d460c63f03d80c38e9f6d28143
+Size: 323072
+SHA256sum: 9a69160e9d5613edfc7a68ce7523aa73dcebffdcc300ae3fdf7106a4b5a5a095
 Description:  Design Theme
 Provides: luci-theme-design-any, luci-app-design-config
 URL: https://github.com/openwrt/luci
@@ -10527,15 +10553,15 @@ Provides: luci-theme-luxe-any
 URL: https://github.com/de-quenx/luci-theme-luxe
 
 Package: luci-theme-maofan
-Version: 1.3.1-r3
+Version: 1.3.2-r4
 Depends: libc, luci-base, luci-app-maofan
 License: Apache-2.0
 Section: luci
 Architecture: mipsel_24kc
-Installed-Size: 174080
-Filename: luci-theme-maofan_1.3.1-r3_mipsel_24kc.ipk
-Size: 37742
-SHA256sum: 12a8856e519f6d5d526890fc996549915ab308d63e66ba22dc783757873e21b6
+Installed-Size: 184320
+Filename: luci-theme-maofan_1.3.2-r4_mipsel_24kc.ipk
+Size: 38050
+SHA256sum: 6b19e99702db07432a8159ae45e4846754f46e1954fa402914dffdb11638e110
 Description:  Maofan theme
 Provides: luci-theme-maofan-any
 
@@ -10690,15 +10716,15 @@ Provides: luci-theme-uniwrt-any
 URL: https://github.com/openwrt/luci
 
 Package: luci-theme-vantage
-Version: 1.4.1-r84
+Version: 1.4.1-r85
 Depends: libc, luci-base, luci-app-vantage, luci-app-vantage-traffic
 License: GPL-3.0-or-later OFL-1.1
 Section: luci
 Architecture: all
 Installed-Size: 778240
-Filename: luci-theme-vantage_1.4.1-r84_all.ipk
-Size: 229721
-SHA256sum: b3b49ae6ea54c2b0e547acf14af81561cb0ef1a0ba2a35f5c80a7f0019f3cc8d
+Filename: luci-theme-vantage_1.4.1-r85_all.ipk
+Size: 229916
+SHA256sum: 4c5c233fb91a83cad82a771a36c6959739bf8d602dcd563909682b62c98f6ce7
 Description:  A console-style LuCI theme: icon rail with flyouts, breadcrumb, page tabs, Ctrl+K command palette, light and dark modes.
 Provides: luci-theme-vantage-any
 URL: https://github.com/anothaDev/luci-theme-vantage
@@ -10746,15 +10772,15 @@ Provides: lux-any
 URL: https://github.com/iawia002/lux
 
 Package: maofan-data
-Version: 1.3.1-r4
+Version: 1.3.2-r5
 Depends: libc, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, rpcd
 License: Apache-2.0
 Section: luci
 Architecture: mipsel_24kc
-Installed-Size: 245760
-Filename: maofan-data_1.3.1-r4_mipsel_24kc.ipk
-Size: 66635
-SHA256sum: 3c0f7a0601d48f5b8312c818a4c265bcb530b9f86ab1d3e4edcf54035b94aac0
+Installed-Size: 276480
+Filename: maofan-data_1.3.2-r5_mipsel_24kc.ipk
+Size: 74366
+SHA256sum: 68780b46989ea1aafeff811066ae643fff8cc514822dc31074ccff30bd5b3e40
 Description:  MaoFan OpenWrt telemetry collector & backend
 Provides: maofan-data-any
 
@@ -11329,14 +11355,14 @@ Description:  mproxy is a Tiny Proxy in C.
 Provides: mproxy-any
 
 Package: mptcp
-Version: 6.1-r34
+Version: 6.1-r35
 Depends: libc, ip, iptables, ethtool, ipcalc
 Section: net
 Architecture: all
 Installed-Size: 92160
-Filename: mptcp_6.1-r34_all.ipk
-Size: 22504
-SHA256sum: bab9d78b5aa2f38cf55450d1c1a371e411d22d713f085e432a025a8f42509f0d
+Filename: mptcp_6.1-r35_all.ipk
+Size: 22592
+SHA256sum: af91c5940bab09bc853bfec73fd418335e39071edff7ef893769741118bcc1bb
 Description:  MultiPath TCP (MPTCP) is an effort towards enabling the simultaneous use of
  several IP-addresses/interfaces by a modification of TCP that presents a regular
  TCP interface to applications, while in fact spreading data across several
@@ -11893,15 +11919,15 @@ Provides: noto-fonts-emoji-any
 URL: https://github.com/googlefonts/noto-emoji
 
 Package: npc
-Version: 0.26.41-r16
+Version: 0.26.42-r17
 Depends: libc, ca-bundle
 License: GPL-3.0-or-later
 Section: net
 Architecture: mipsel_24kc
-Installed-Size: 17264640
-Filename: npc_0.26.41-r16_mipsel_24kc.ipk
-Size: 5972213
-SHA256sum: 404c7975149ead57484406a41c95259b4bcee70b48dcb59c252f3af00c21e046
+Installed-Size: 15595520
+Filename: npc_0.26.42-r17_mipsel_24kc.ipk
+Size: 5341088
+SHA256sum: d8d30aeec1888000d0a3e3e55bea46e75607c9096139b9ebf27fe1d73c3756d4
 Description:  NPS is a lightweight, high-performance, powerful intranet penetration proxy server,
  with a powerful web management terminal.
  
@@ -11910,15 +11936,15 @@ Provides: npc-any
 URL: https://ehang-io.github.io/nps
 
 Package: nps
-Version: 0.26.41-r16
+Version: 0.26.42-r17
 Depends: libc, ca-bundle
 License: GPL-3.0-or-later
 Section: net
 Architecture: mipsel_24kc
-Installed-Size: 18821120
-Filename: nps_0.26.41-r16_mipsel_24kc.ipk
-Size: 6412333
-SHA256sum: db129086233ea376d52fac2c7308c968bb43fff1989d4005ce17f526c35e2907
+Installed-Size: 16967680
+Filename: nps_0.26.42-r17_mipsel_24kc.ipk
+Size: 5760844
+SHA256sum: 2d683c502ce5c0455d2f4f4458a3750c308c54493c289789e8185b4638962aca
 Description:  NPS is a lightweight, high-performance, powerful intranet penetration proxy server,
  with a powerful web management terminal.
  
@@ -12202,6 +12228,21 @@ Description:  Polipo is a small and fast caching web proxy (a web cache, an HTTP
 Provides: polipo-any
 URL: http://www.pps.univ-paris-diderot.fr/~jch/software/polipo/
 CPE-ID: cpe:/a:pps.jussieu:polipo
+
+Package: portalbitrate
+Version: 0.0.2-r1
+Depends: libc
+License: GPL-3.0-only
+Section: net
+Architecture: mipsel_24kc
+Installed-Size: 143360
+Filename: portalbitrate_0.0.2-r1_mipsel_24kc.ipk
+Size: 62266
+SHA256sum: 6ec3d52ba5d2897b31bec4f2542ac7ae87a2e79107460668b31defbf76770aca
+Description:  Unlock PlayStation Portal local streaming bitrate limit (65/100/200 Mbps)
+ at the router bridge/routing handshake layer without modifying devices.
+Provides: portalbitrate-any
+URL: https://github.com/Rabbit-Spec/Portal-High-Bitrate-iStoreOS
 
 Package: powersupply
 Version: 1-r2
@@ -12737,8 +12778,8 @@ Section: net
 Architecture: all
 Installed-Size: 389120
 Filename: safeshield_0.3.29-r8_all.ipk
-Size: 82968
-SHA256sum: f7ac7230f4d799b17ae3d1753c55dbb74c05032e354f0f53dc9182cad6eb6102
+Size: 82978
+SHA256sum: a2197cc3859010137e60797ad9da12fcf5440dca4e165bdac946b656dfba43c6
 Description:  SafeShield is a Lightweight, DNS-based protection for OpenWrt — block ads and phishing sites.
 Provides: safeshield-any
 URL: https://github.com/Junatum/safeshield
@@ -12845,71 +12886,71 @@ URL: https://github.com/shadowsocks/shadowsocks-libev
 CPE-ID: cpe:/a:shadowsocks:shadowsocks-libev
 
 Package: shadowsocks-rust-sslocal
-Version: 1.25.0-r2
+Version: 1.25.0-r3
 Depends: libc
 License: MIT
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10045440
-Filename: shadowsocks-rust-sslocal_1.25.0-r2_mipsel_24kc.ipk
-Size: 4159416
-SHA256sum: 4c216b7ca118cdd68678d489253c2ff358f97309fb8340c5a2e190cd8940f32c
+Filename: shadowsocks-rust-sslocal_1.25.0-r3_mipsel_24kc.ipk
+Size: 4159187
+SHA256sum: ab91a837c303fa0e014feb479e7b902dfed0cec15262e8410dae7b3a0838a5ea
 Description:  shadowsocks-rust sslocal
 Provides: shadowsocks-rust-sslocal-any
 URL: https://github.com/shadowsocks/shadowsocks-rust
 
 Package: shadowsocks-rust-ssmanager
-Version: 1.25.0-r2
+Version: 1.25.0-r3
 Depends: libc
 License: MIT
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 8017920
-Filename: shadowsocks-rust-ssmanager_1.25.0-r2_mipsel_24kc.ipk
-Size: 3334484
-SHA256sum: 80a0bc3077d2aa1d511b0bd18dc36072cb67d48d5a1e00e6c50cdd02924bd65f
+Filename: shadowsocks-rust-ssmanager_1.25.0-r3_mipsel_24kc.ipk
+Size: 3334329
+SHA256sum: ea6a1d4919608eb8351bb16417e9cd241026e6f94da8203e458f154157921a67
 Description:  shadowsocks-rust ssmanager
 Provides: shadowsocks-rust-ssmanager-any
 URL: https://github.com/shadowsocks/shadowsocks-rust
 
 Package: shadowsocks-rust-ssserver
-Version: 1.25.0-r2
+Version: 1.25.0-r3
 Depends: libc
 License: MIT
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 7884800
-Filename: shadowsocks-rust-ssserver_1.25.0-r2_mipsel_24kc.ipk
-Size: 3269389
-SHA256sum: f738f7e2d625115aeb950c96ea963df4a045e54d97713520cb593003a46a7344
+Filename: shadowsocks-rust-ssserver_1.25.0-r3_mipsel_24kc.ipk
+Size: 3269394
+SHA256sum: 807331656ad850fc5b1ef344ad68686f0ce2fdd00c9841a99900338cac75b3c6
 Description:  shadowsocks-rust ssserver
 Provides: shadowsocks-rust-ssserver-any
 URL: https://github.com/shadowsocks/shadowsocks-rust
 
 Package: shadowsocks-rust-ssservice
-Version: 1.25.0-r2
+Version: 1.25.0-r3
 Depends: libc
 License: MIT
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10639360
-Filename: shadowsocks-rust-ssservice_1.25.0-r2_mipsel_24kc.ipk
-Size: 4359326
-SHA256sum: 894ed51d763ea809bdffde09b8e679bbb6771bcc2a19642031d9fd4facb31d6d
+Filename: shadowsocks-rust-ssservice_1.25.0-r3_mipsel_24kc.ipk
+Size: 4359650
+SHA256sum: 303ee462aaedb359f4dff5d91fe1bcdabce2fa6e45ede34eebc643d840f0b1ee
 Description:  shadowsocks-rust ssservice
 Provides: shadowsocks-rust-ssservice-any
 URL: https://github.com/shadowsocks/shadowsocks-rust
 
 Package: shadowsocks-rust-ssurl
-Version: 1.25.0-r2
+Version: 1.25.0-r3
 Depends: libc
 License: MIT
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 2498560
-Filename: shadowsocks-rust-ssurl_1.25.0-r2_mipsel_24kc.ipk
-Size: 1047796
-SHA256sum: 0556881839d75cbc73503d4485d476ff977d7f0e25a03080d328905de23c4f02
+Filename: shadowsocks-rust-ssurl_1.25.0-r3_mipsel_24kc.ipk
+Size: 1047794
+SHA256sum: 19c20537f234ad92b095f7c3c864474ba7a210267c1dbf842e22471749eaa831
 Description:  shadowsocks-rust ssurl
 Provides: shadowsocks-rust-ssurl-any
 URL: https://github.com/shadowsocks/shadowsocks-rust
@@ -12998,15 +13039,15 @@ Description:  A tool to sync different shell scripts.
 Provides: shellsync-any
 
 Package: shunt
-Version: 0.5.0-r18
+Version: 0.6.0-r19
 Depends: libc, ucode, ucode-mod-fs, ucode-mod-socket, ucode-mod-uci, ucode-mod-uloop, ucode-mod-resolv, ucode-mod-ubus, ucode-mod-rtnl, ucode-mod-log, rpcd-mod-ucode, nftables-json
 License: GPL-3.0-or-later
 Section: net
 Architecture: all
-Installed-Size: 174080
-Filename: shunt_0.5.0-r18_all.ipk
-Size: 51544
-SHA256sum: b80c8a6c3b7957386a652bd90a6a476ac2b6e28507992adb1f2a2add0c7ae4ba
+Installed-Size: 184320
+Filename: shunt_0.6.0-r19_all.ipk
+Size: 53655
+SHA256sum: d38092238770f649ad49c9c9abc7e57682701b2c6d170b8a726089421bd22914
 Description:  Routes traffic by source, destination and domain into policy interfaces.
  Domain addresses are learned resolver-independently: a poll loop resolves the
  configured names and a passive AF_PACKET observer picks every DNS answer off
@@ -13113,29 +13154,29 @@ Conflicts: luci-app-smart-srun-bundle
 Provides: smart-srun-any
 
 Package: smartdns-ui
-Version: 48.5-r14
+Version: 48.5-r15
 Depends: libc, smartdns
 License: GPL-3.0-or-later
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 13742080
-Filename: smartdns-ui_48.5-r14_mipsel_24kc.ipk
-Size: 6601905
-SHA256sum: 2a799fa5a879a6c44d7df6b4513e62ec332efdbd8d2ca8722ef3fd1af6810b74
+Filename: smartdns-ui_48.5-r15_mipsel_24kc.ipk
+Size: 6595755
+SHA256sum: 12634aa4afdc43ba0ade26d807cb011968e415559aab1f7d3b698935e3320711
 Description:  A dashboard ui for smartdns server.
 Provides: smartdns-ui-any
 URL: https://www.github.com/pymumu/smartdns/
 
 Package: smartdns
-Version: 48.5-r14
+Version: 48.5-r15
 Depends: libc, libpthread, libopenssl3, libatomic1, zlib
 License: GPL-3.0-or-later
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 409600
-Filename: smartdns_48.5-r14_mipsel_24kc.ipk
-Size: 202668
-SHA256sum: ab772451ef97278a2dfcbd1b45838154548ef95cbded5689343c5b07ce565511
+Filename: smartdns_48.5-r15_mipsel_24kc.ipk
+Size: 202676
+SHA256sum: c617e93f65519dadc807e5125c58584bd2a10f11a5d23d32ee52c18f28506ffc
 Description:  SmartDNS is a local DNS server which accepts DNS query requests from local network clients,
  gets DNS query results from multiple upstream DNS servers concurrently, and returns the fastest IP to clients.
  Unlike dnsmasq's all-servers, smartdns returns the fastest IP, and encrypt DNS queries with DoT or DoH. 
@@ -13564,8 +13605,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 55664640
 Filename: tailscale-next_1.106.6-r9_mipsel_24kc.ipk
-Size: 18051259
-SHA256sum: 4d8c935eea6edd8cb979d4ce64ce9820efc9a0722a73b521a8c1531029e3c327
+Size: 18051007
+SHA256sum: 52f571583ee7a79e07de3a8b3216533242049703e96d7e0c96ff30f04504430f
 Description:  It creates a secure network between your servers, computers,
  and cloud instances. Even when separated by firewalls or subnets.
  This package contains official pre-built static binaries.
@@ -14011,15 +14052,15 @@ URL: https://github.com/tsl0922/ttyd
 CPE-ID: cpe:/a:ttyd_project:ttyd
 
 Package: tun2socks
-Version: 2.7.0-r23
+Version: 2.7.0-r24
 Depends: libc, ca-bundle, kmod-tun, ip-full, coreutils-base64
 License: GPL-3.0
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 13271040
-Filename: tun2socks_2.7.0-r23_mipsel_24kc.ipk
-Size: 4517194
-SHA256sum: 97f57b82ed89ed4980d89d152e0404a9bd68ec2fe7c67b65a34292c70113f07f
+Filename: tun2socks_2.7.0-r24_mipsel_24kc.ipk
+Size: 4517127
+SHA256sum: 395f0f395b0ab81b0e0c6534c5cec35cd95d96439f01df0589a5efe41fb07cfd
 Description:  tun to socks proxy redirector written on golang
 Provides: tun2socks-any
 URL: https://github.com/xjasonlyu/tun2socks
@@ -14189,15 +14230,15 @@ Provides: v2raya-geoip-any
 URL: https://github.com/v2fly/geoip
 
 Package: v2raya-geosite
-Version: 20261220040742-r30
+Version: 20261221094014-r31
 Depends: libc
 License: MIT
 Section: net
 Architecture: all
 Installed-Size: 2467840
-Filename: v2raya-geosite_20261220040742-r30_all.ipk
-Size: 706963
-SHA256sum: 8e448a8b80afdabcec9e37364d1900e9dbf811d67e39fd91d71eade5b463cbb6
+Filename: v2raya-geosite_20261221094014-r31_all.ipk
+Size: 707367
+SHA256sum: 604ac13a759d659437d493de63db255275b9ca91aaef6d1e03c321cd274d4c6e
 Description:  GeoSite database (geosite.dat) used by v2rayA and v2raya_core for routing.
 Provides: v2raya-geosite-any
 URL: https://github.com/v2fly/domain-list-community
@@ -14236,14 +14277,14 @@ Provides: verysync-any
 URL: http://www.verysync.com
 
 Package: vless-core-cli
-Version: 2.0.2-r11
+Version: 2.0.2-r12
 Depends: libc, libopenssl3, zlib, libbrotli1, libzstd, libatomic1
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 409600
-Filename: vless-core-cli_2.0.2-r11_mipsel_24kc.ipk
-Size: 166540
-SHA256sum: ecf9b85c1853b3e92d65831b610d0000296a8accd0304394d183abc07119cf8e
+Filename: vless-core-cli_2.0.2-r12_mipsel_24kc.ipk
+Size: 166552
+SHA256sum: 11b8166d9555302f0b5c1681f39c48194dba5c84ef2ad144515d23f9b2e865bf
 Description:  Standalone C client for VLESS, Trojan, VMess, Shadowsocks and SOCKS5
  upstreams (TCP/WS/gRPC/XHTTP/HTTPUpgrade, TLS/Reality).
  Listens on a local SOCKS5 port on 127.0.0.1.
@@ -14468,15 +14509,15 @@ Description:  An CERNET client daemon,
 Provides: wrtbwmon-any
 
 Package: wwand-apntest
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 61440
-Filename: wwand-apntest_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 16800
-SHA256sum: a144955d48ad702e81948cb13c3bf675a5ba1c91db583500d88fc52f880e8ca1
+Filename: wwand-apntest_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 16798
+SHA256sum: d907fabade5ccb754aa143034829dad4accef65f2dc4703905746a28e45aa9be
 Description:  Runs the configured APN tests in sequence on a dedicated test box: selects the
  SIM (physical slot), dials each APN through wwand and netifd, checks the address
  pool and resolvers, pings, and reports one verdict per check to an NSCA monitor
@@ -14485,15 +14526,15 @@ Description:  Runs the configured APN tests in sequence on a dedicated test box:
 Provides: wwand-apntest-any
 
 Package: wwand-datapath-rmnet_nss
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand-qmi
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: wwand-datapath-rmnet_nss_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 10598
-SHA256sum: 61978489fbbf284b3632dbe0455a0577634371d16b579cd4a06993a98fc94039
+Filename: wwand-datapath-rmnet_nss_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 10589
+SHA256sum: 5fc4a3081bd97e31d481b5016e70661ddad3ba98e1e67208591d970acfa21e27
 Description:  Datapath add-on for Qualcomm NSS builds (ipq807x and friends), where the modem
  datapath is offloaded to the NSS cores. The attach point is a global callback
  contract: rmnet_nss publishes rmnet_nss_callbacks and the vendor qmi_wwan_q
@@ -14528,15 +14569,15 @@ Description:  Datapath add-on for Qualcomm NSS builds (ipq807x and friends), whe
 Provides: wwand-datapath-rmnet_nss-any
 
 Package: wwand-datapath-rmnet_nss_mhi
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: wwand-datapath-rmnet_nss_mhi_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 5996
-SHA256sum: b023dd1686c5e4f63d67931735171ab76af59b7d3a1b9c1d2d9826d97051acf2
+Filename: wwand-datapath-rmnet_nss_mhi_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 5992
+SHA256sum: 91fd0e20390e1790e7c201ae47b72670d6b9a7b3cc932f53df1f316245d7619f
 Description:  The PCIe/MHI sibling of wwand-datapath-rmnet_nss, for Quectel's vendor
  pcie_mhi driver (mhi_netdev_quectel). That driver registers the QMAP children
  itself and calls the rmnet_nss callbacks on each, so wwand adopts them rather
@@ -14574,15 +14615,15 @@ Description:  Moves an eSIM subscription off or onto the router. Release: disabl
 Provides: wwand-esim-transfer-any
 
 Package: wwand-esim
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand, lpac
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 81920
-Filename: wwand-esim_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 25207
-SHA256sum: a64495f848f71bdb571f869357e96435283886b5f5ce0ecd90dd7c6358cef77b
+Filename: wwand-esim_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 25202
+SHA256sum: 143436ca34ac2c9ee25acb14f26cf14c568bcac9af42802599f6bbe2f45a9405
 Description:  Optional ES10c (SGP.22) profile management for wwand: EID, profile list,
  enable/disable/delete over the modem UIM APDU channel. SM-DP+ profile
  downloads and notification acknowledgements are driven by lpac: its ES10
@@ -14601,15 +14642,15 @@ Description:  Optional ES10c (SGP.22) profile management for wwand: EID, profile
 Provides: wwand-esim-any
 
 Package: wwand-gps
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 40960
-Filename: wwand-gps_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 11978
-SHA256sum: 9cb5a353d2b6bcd9f53ced79b0dee76f28b7b16b132acdec4dfa70f901ee9abb
+Filename: wwand-gps_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 11980
+SHA256sum: 4d01fef82eaee5e2d382ebaf9cd8471139b380bbd059debc1d904cef15350b55
 Description:  wwand finds the modem's NMEA port during enumeration (reported as `gps_port`)
  and `option gnss` starts the receiver with the vendor AT command — QMI's LOC
  service is broken on Quectel and AT is what works, and only wwand has the
@@ -14716,8 +14757,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1034240
 Filename: wwand-lpac-curl_2.3.0-r3_mipsel_24kc.ipk
-Size: 517986
-SHA256sum: 1de46b87178f7cae0be14d1ac3b43327686401bf534dd907f6d4318bb4c855e3
+Size: 517935
+SHA256sum: 93b215b6ef77d9d7745dc500536c014e46f781a1612aeccd98f5f8680202daaf
 Description:  The curl command-line tool from the same static build as wwand-lpac: a
  minimal libcurl (HTTPS only) and wolfSSL linked in, no shared libraries.
  Installed as /usr/libexec/wwand/curl for wwand's own HTTPS clients (the TS.43
@@ -14733,8 +14774,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 942080
 Filename: wwand-lpac_2.3.0-r3_mipsel_24kc.ipk
-Size: 470545
-SHA256sum: 21bd85dde0a9fa3c1fe7a4d44675219ee81de6b8df0e81e97637ccffa761b774
+Size: 470527
+SHA256sum: bfe03052efcf5a4e583bd5b95a7345ef8ac4687f8bb18ab03934058c20d88ce0
 Description:  A single self-contained lpac binary for wwand-esim: minimal static wolfSSL
  (TLS 1.2/1.3, ECDHE, ECDSA+RSA, NIST + Brainpool curves, x25519, AES-GCM,
  SHA-2; built with WOLFSSL_NO_ASN_STRICT so the GSMA id-rspRole critical
@@ -14749,15 +14790,15 @@ Provides: wwand-lpac-any, lpac
 URL: https://github.com/estkme-group/lpac
 
 Package: wwand-mbim
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand-qmi, ucode-mod-digest, kmod-usb-net-cdc-mbim
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 204800
-Filename: wwand-mbim_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 60976
-SHA256sum: bde4e7066237dbd07e4db2ff808eab66463b83691906d7592a0c83d2731ad022
+Filename: wwand-mbim_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 60979
+SHA256sum: 25bba491691d3cf3143e972545d56e70800e4366f191f2c9eee10b284350c4ba
 Description:  MBIM control backend for wwand (cdc_mbim driver): native MS Basic Connect (+
  Extensions v2/v3) plus a QMI-over-MBIM passthrough that tunnels the whole QMI
  stack over the open MBIM channel for full CDC-level telemetry/config. The
@@ -14766,15 +14807,15 @@ Description:  MBIM control backend for wwand (cdc_mbim driver): native MS Basic 
 Provides: wwand-mbim-any
 
 Package: wwand-mhi
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand, kmod-mhi-pci-generic, kmod-mhi-wwan-ctrl, kmod-mhi-wwan-mbim, kmod-mhi-net
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: wwand-mhi_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 1861
-SHA256sum: 6862a18d1d4d49b025779085f9bc660056d6650539d91decbea691e509b7cf25
+Filename: wwand-mhi_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 1859
+SHA256sum: 3a21f9b91d73c973225d45d1f38df48d970d60b615c1c8582f02294e734bc10b
 Description:  Support for cellular modems attached over PCIe/MHI (Foxconn T99W175 and
  similar), whose control ports appear on the kernel wwan subsystem. Pulls the
  MHI bus/PCI/control/data drivers and installs the wwan-subsystem hotplug.
@@ -14794,15 +14835,15 @@ Description:  Support for cellular modems attached over PCIe/MHI (Foxconn T99W17
 Provides: wwand-mhi-any
 
 Package: wwand-ncm
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand, kmod-usb-net-cdc-ncm, kmod-usb-net-cdc-ether, kmod-usb-net-rndis
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 71680
-Filename: wwand-ncm_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 22188
-SHA256sum: 67568dbcaf0140c0b6fac99c6e29b8cee8ebf62fd6a9de9a8cc671ddd7fc8bdf
+Filename: wwand-ncm_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 22185
+SHA256sum: 3d1dc26d484ad9f7351ffb4d9ed385f6f36e9200eaf55e511211f91ffe622da0
 Description:  NCM/ECM control backend for wwand: an AT-controlled datapath over a plain
  cdc_ncm / cdc_ether netdev, for modems that expose no cdc-wdm control device.
 Provides: wwand-ncm-any
@@ -14825,15 +14866,15 @@ Description:  `wwandctl qlog`: start, inspect and stop a Qualcomm diag capture w
 Provides: wwand-qlog-any
 
 Package: wwand-qmi
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand, kmod-usb-net-qmi-wwan, kmod-rmnet
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 143360
-Filename: wwand-qmi_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 44398
-SHA256sum: 142a183a55c6fb925dc01f97fa9cbaa0a02d236203c57b93e2b553fd825789b0
+Filename: wwand-qmi_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 44399
+SHA256sum: bc473e6319ebc244bc25ad3efb1e43d5c50ad23ee0656f41cc00a2a7b4b4e64a
 Description:  QMI control backend for wwand: talks QMI natively over /dev/cdc-wdmX (qmi_wwan
  driver) with QMAP multiplexing (rmnet), without spawning uqmi/qmicli. This is
  the common case for most cellular routers. Pair with wwand-mhi for modems
@@ -14841,15 +14882,15 @@ Description:  QMI control backend for wwand: talks QMI natively over /dev/cdc-wd
 Provides: wwand-qmi-any
 
 Package: wwand-qrtr
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: libc, wwand-qmi, wwand-mhi, kmod-qrtr-mhi
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: wwand-qrtr_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 897
-SHA256sum: 56027f3211cfd1fc112b1bde950f8a6992be98a697404c18ae43b3ff94bb24eb
+Filename: wwand-qrtr_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 889
+SHA256sum: 230822b3f7e7f463cbef48f90982a9d2337ccb274bbaeb6d8095c5710c4cef3a
 Description:  Installs the QMI backend and QRTR driver for PCIe/MHI modems that use
  QMI over QRTR. Set option device 'qrtr' in the modem configuration.
 Provides: wwand-qrtr-any
@@ -14915,15 +14956,15 @@ Description:  The ubus object wwand.simauth: a modem's card identity (IMSI, ICCI
 Provides: wwand-simauth-any
 
 Package: wwand
-Version: 1.10.0_pre68-r119
+Version: 1.10.0_pre69-r120
 Depends: ucode (>=2026.07.09), libucode20230711 (>=2026.07.09), libc, ucode, ucode-mod-fs, ucode-mod-struct, ucode-mod-uloop, ucode-mod-ubus, ucode-mod-uci, ucode-mod-rtnl
 License: GPL-2.0-only
 Section: net
 Architecture: mipsel_24kc
-Installed-Size: 1167360
-Filename: wwand_1.10.0_pre68-r119_mipsel_24kc.ipk
-Size: 358992
-SHA256sum: 511c300f1c221111f6eb6dbe184b30de78aba5af882eaf4987e88d470d17af8e
+Installed-Size: 1177600
+Filename: wwand_1.10.0_pre69-r120_mipsel_24kc.ipk
+Size: 360148
+SHA256sum: e53bdcb0dc34d0cee265d1e907de1af3d807ad94fabfb1f6d1d46f5be691ef05
 Description:  wwand is an event-driven connection manager daemon for cellular modems,
  supporting multiple modems and multiple parallel PDP contexts. This base
  package carries the daemon, the netifd proto shim, the QMI codec (qmux/tlv +

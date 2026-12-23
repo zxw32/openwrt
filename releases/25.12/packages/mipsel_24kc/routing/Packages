@@ -302,8 +302,8 @@ Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 686080
 Filename: cjdns-tests_21.1-r7_mipsel_24kc.ipk
-Size: 332251
-SHA256sum: 3df2b11bba1e6dabc2aea8493a0c01cef29c8c514d2df413c6ca2d206ba44c2f
+Size: 332278
+SHA256sum: 164bf3354016629860edf4930f1d3b9c943ea37e9079a9c43203df130390929e
 Description:  cjdns test cases
 Provides: cjdns-tests-any
 URL: https://github.com/cjdelisle/cjdns
@@ -316,8 +316,8 @@ Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 839680
 Filename: cjdns_21.1-r7_mipsel_24kc.ipk
-Size: 397003
-SHA256sum: 9988d4fca6f1f4aeedd495e2470ef52956ae4d4d2d45cf223ef262510b549649
+Size: 397007
+SHA256sum: ee4caaeaa4ee6d64f289f152e3815fcc510083cfc51166df97f8b7b7d5cc3502
 Description:  Cjdns implements an encrypted IPv6 network using public-key cryptography for address allocation and a distributed hash table for routing. This provides near-zero-configuration networking, and prevents many of the security and scalability issues that plague existing networks.
 Provides: cjdns-any
 URL: https://github.com/cjdelisle/cjdns
@@ -330,8 +330,8 @@ Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: luci-app-cjdns_1.3-r9_mipsel_24kc.ipk
-Size: 6606
-SHA256sum: 3ef11cc05df2e9066d66abe4b10129be87942d423ab175f3afc33a9470f673b2
+Size: 6607
+SHA256sum: 90b41e60d20d9f6f2148c53bdae3733703c59b26c3a80672bc45c9a607117c94
 Description:  Cjdns implements an encrypted IPv6 network using public-key cryptography for address allocation and a distributed hash table for routing. This provides near-zero-configuration networking, and prevents many of the security and scalability issues that plague existing networks.
 Provides: luci-app-cjdns-any
 URL: https://github.com/cjdelisle/cjdns
@@ -358,8 +358,8 @@ Section: routing
 Architecture: all
 Installed-Size: 20480
 Filename: naywatch_1-r8_all.ipk
-Size: 2878
-SHA256sum: b55ed55431a2bc7a287ba12b7f1912e36bea59008dc273c685af03c3ff0bfe80
+Size: 2873
+SHA256sum: b178d3cc2e32f90f47aa3ffbe10f17c95b8441625c23a29ff03534d1e958c3e1
 Description:  Reboots or triggers watchdog if no link-local neighbor is available. Important: Be careful when you do a sysupgrade. Stop naywatch first, and make sure procd took control again of the watchdog. You can do this using 'ubus call system watchdog'. Status should be "running".
 Provides: naywatch-any
 
@@ -679,8 +679,8 @@ Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 296960
 Filename: olsrd_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 126811
-SHA256sum: 89e3a411cdddf5b912cd6709c893637657844656b3e9c1903d321b45ebe556ad
+Size: 126806
+SHA256sum: 6d8e4951d42a494f028de2e4e275be4be4cea2e10ef620505a3b3110ac78d820
 Description:  OLSR (Optimized Link State Routing) daemon
 Provides: olsrd-any
 URL: http://www.olsr.org/

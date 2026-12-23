@@ -6,8 +6,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: 464xlat_13_mipsel_24kc.ipk
-Size: 4856
-SHA256sum: f1c1959e6189f4defcbae810517b96a8ca307a2a24a8bea430420fd14a64a129
+Size: 4858
+SHA256sum: 88d4c46352f56bc9ac5f049d113872f2b5d911d5b9c12a743bb48a56dfb2b177
 Description:  464xlat provides support to deploy limited IPv4 access services to mobile and wireline IPv6-only edge networks without encapsulation (RFC6877)
 Provides: 464xlat-any
 
@@ -19,8 +19,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: 6in4_29_all.ipk
-Size: 2724
-SHA256sum: eb66f2dc93db0891ae67084cf3ba87d8ff3896f7d428ffafd9a793cb41da860d
+Size: 2729
+SHA256sum: a550bccd6f22564ecf53a02e1bb0548b23c5e5d2a6f2e3474cb3e11da17adfd7
 Description:  Provides support for 6in4 tunnels in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
 Provides: 6in4-any
 
@@ -32,8 +32,8 @@ Section: net
 Architecture: all
 Installed-Size: 20480
 Filename: 6rd_13_all.ipk
-Size: 3635
-SHA256sum: 15c26106b5fd45a58b3ffc37b82543aa6989bb208dfc4acb9946b505253c9bba
+Size: 3639
+SHA256sum: d149188fe19dd724f851847c4b0fefa6081a882b7e11914b248634096b1b76e8
 Description:  Provides support for 6rd tunnels in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
 Provides: 6rd-any
 
@@ -45,8 +45,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: 6to4_13_all.ipk
-Size: 1870
-SHA256sum: fcd3145e2dd36f72578d587a445d961d04f29f100c2ce2209d2c6a769101c79e
+Size: 1874
+SHA256sum: 19de2edf9b607967f164b4de6c5983dcbbb25275cccdf2806a24058a14c3b029
 Description:  Provides support for 6to4 tunnels in /etc/config/network. Refer to https://openwrt.org/docs/guide-user/base-system/basic-networking configuration details.
 Provides: 6to4-any
 
@@ -57,8 +57,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: adb-enablemodem_2017.03.05-r1_mipsel_24kc.ipk
-Size: 1593
-SHA256sum: 56f9e127b6f263cf9fce997e896dc893e5b4fb859c3ddbf92156191a8539385e
+Size: 1589
+SHA256sum: 35b5deb6af59d38d87ec2b395c4287c1aadb67e233db73371c40ac1b12ebbd24
 Description:  Enable modem via adb
 Provides: adb-enablemodem-any
 
@@ -360,8 +360,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 542720
 Filename: ath10k-firmware-qca4019-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 430107
-SHA256sum: 55590375057a719e70fa1591f1f6d282d3dbdce5a1d56016d7a51e49fcb6744e
+Size: 430099
+SHA256sum: 39afff55c6b2fb93af28f17d4dd2dd18e6605fccbfb36c9960561f9f859c3b5a
 Description:  Alternative ath10k firmware for IPQ4019 radio from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca4019, ath10k-firmware-qca4019-ct, ath10k-firmware-qca4019-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -374,7 +374,7 @@ Architecture: mipsel_24kc
 Installed-Size: 491520
 Filename: ath10k-firmware-qca4019-ct-htt_2023.04.04-r1_mipsel_24kc.ipk
 Size: 384609
-SHA256sum: 7f2d86bc0eb62398c8bb17d9fd91f3479b9710056225061a22ebf59eef48a752
+SHA256sum: 55e82c5771ee23ff0c8dd9910d28efdd5270fc1e08a2e0f43d8475f3a735f77f
 Description:  Alternative ath10k firmware for IPQ4019 radio from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. This firmware lacks a lot of features that ath10k does not use, saving a lot of resources. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca4019, ath10k-firmware-qca4019-ct, ath10k-firmware-qca4019-ct-htt-any
 
@@ -385,8 +385,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 542720
 Filename: ath10k-firmware-qca4019-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 430275
-SHA256sum: ad1121d64f8b32fad032ddf76c675eacc52db8b78ec445a833e4c50cffbdf66b
+Size: 430283
+SHA256sum: 4c44f725190f25c4c15110846a88047a89641ac142311545b751abae89c4334c
 Description:  Alternative ath10k firmware for IPQ4019 radio from Candela Technologies. Enables IBSS and other features. Works with standard or ath10k-ct driver. See: http://www.candelatech.com/ath10k-10.4.php
 Provides: ath10k-firmware-qca4019, ath10k-firmware-qca4019-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -437,8 +437,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 225280
 Filename: ath10k-firmware-qca9887-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 188703
-SHA256sum: 2a8a1758677180d28204d25cf86429642e7210d0363486b9a1a5ae01a61324b1
+Size: 188711
+SHA256sum: 9d7864552b607eaa7cdb36b2e252d4591310d6d4f9dcc0bf1b085f26afe77383
 Description:  Alternative ath10k firmware for QCA9887 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and fixes .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.1.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9887, ath10k-firmware-qca9887-ct, ath10k-firmware-qca9887-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -450,8 +450,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 225280
 Filename: ath10k-firmware-qca9887-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 188849
-SHA256sum: 5a1b93592963d7901d92d8b207c784040693d58c26b629861922e0b2502012c2
+Size: 188847
+SHA256sum: 9dea33340d0ccda804499824245eb49f3d72571cf419c342c029dfe36e8a14c7
 Description:  Alternative ath10k firmware for QCA9887 from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.1.php This firmware conflicts with the standard 9887 firmware, so select only one.
 Provides: ath10k-firmware-qca9887, ath10k-firmware-qca9887-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -476,8 +476,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 624640
 Filename: ath10k-firmware-qca9888-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 467014
-SHA256sum: efa1f1db42baca932a82ee65739199e60afbc81c717c13bf5510abead0121e5d
+Size: 467015
+SHA256sum: 10aacc94f6e062c78f26e5c15636b3b161f26e838e94382e5296f03b01fbef3d
 Description:  Alternative ath10k firmware for QCA9886 and QCA9888 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9888, ath10k-firmware-qca9888-ct, ath10k-firmware-qca9888-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -489,8 +489,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 563200
 Filename: ath10k-firmware-qca9888-ct-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 417360
-SHA256sum: 21e630e5be319c58605f047aa7092bdd879aa2b265799e158a09213080032b07
+Size: 417367
+SHA256sum: 0b24f472eed7895dd02332f9359eeaaabaf32e297a2a1804e3222f59e591c3d4
 Description:  Alternative ath10k firmware for QCA9886 and QCA9888 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. This firmware lacks a lot of features that ath10k does not use, saving a lot of resources. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9888, ath10k-firmware-qca9888-ct, ath10k-firmware-qca9888-ct-htt-any
 
@@ -501,8 +501,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 624640
 Filename: ath10k-firmware-qca9888-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 467063
-SHA256sum: 8f9e96d1f8d81257dd9f7b57d87d5a345cae50ede49caa4573cbc0616841d664
+Size: 467070
+SHA256sum: 490a9aae9fb51119144aae49b8f71e90e586a61118ddc4b9cb76872f37d2be6a
 Description:  Alternative ath10k firmware for QCA9886 and QCA9888 from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware conflicts with the standard 9886 and 9888 firmware, so select only one.
 Provides: ath10k-firmware-qca9888, ath10k-firmware-qca9888-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -527,8 +527,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 215040
 Filename: ath10k-firmware-qca988x-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 183097
-SHA256sum: 7c4e5040aa8b323c4dffff88f17724e616cefbb44ddfb8ebe395ced51aa4984f
+Size: 183099
+SHA256sum: 964bbdd967ced2ddffa996b279e0e42970fa98e326d9274b603d880a0d720637
 Description:  Alternative ath10k firmware for QCA988X from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and fixes .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.1.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca988x, ath10k-firmware-qca988x-ct, ath10k-firmware-qca988x-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -540,8 +540,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 215040
 Filename: ath10k-firmware-qca988x-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 183253
-SHA256sum: d3644c41eded32751c8aa6cdabec4af65e214a39e2f4efad44e8dfa81638e2e4
+Size: 183256
+SHA256sum: 92f72a12f60fbacf6121a1e50c4e0108a4dfc5f7469c7591486c1d3ef5fad47a
 Description:  Alternative ath10k firmware for QCA988X from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.1.php This firmware will NOT be used unless the standard ath10k-firmware-qca988x is un-selected since the driver will try to load firmware-5.bin before firmware-2.bin
 Provides: ath10k-firmware-qca988x, ath10k-firmware-qca988x-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -566,8 +566,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 624640
 Filename: ath10k-firmware-qca9984-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 461995
-SHA256sum: 94bdf01952f20fa626a910267ca5aa4c4e84febf49b09a779eef531d9508520c
+Size: 461997
+SHA256sum: e65acbbcf64a05ab3ce897cb17c85251dc733c037e9f0bffd5ef175cbfa21d9c
 Description:  Alternative ath10k firmware for QCA9984 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9984, ath10k-firmware-qca9984-ct, ath10k-firmware-qca9984-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -579,8 +579,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 542720
 Filename: ath10k-firmware-qca9984-ct-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 398180
-SHA256sum: e94015679d4ffd78cfc9b195b139c5b0fee6a9c1ed1d83869d8a60ca48a9c982
+Size: 398205
+SHA256sum: 7244cefef4a0c6eca9f694b7535d9addb42b8baa52b5e4d62f2ff4cdc8c566ba
 Description:  Alternative ath10k firmware for QCA9984 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. This firmware lacks a lot of features that ath10k does not use, saving a lot of resources. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9984, ath10k-firmware-qca9984-ct, ath10k-firmware-qca9984-ct-htt-any
 
@@ -591,8 +591,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 624640
 Filename: ath10k-firmware-qca9984-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 462105
-SHA256sum: b5dec22b497114b414d11bc0bdebad4c114829b4e656bd20aaf38120baa18073
+Size: 462100
+SHA256sum: 38fe6cf24255eadbad2cb3530ef2c138ccab56e867e7e7909f70f826840ea288
 Description:  Alternative ath10k firmware for QCA9984 from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware conflicts with the standard 9984 firmware, so select only one.
 Provides: ath10k-firmware-qca9984, ath10k-firmware-qca9984-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -617,8 +617,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 563200
 Filename: ath10k-firmware-qca99x0-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 430887
-SHA256sum: 07626a3302766b3a6e7a93f28b02580d7816e05469a5b625bdeed86307e27e4a
+Size: 430890
+SHA256sum: ade7c6826214f60cb080ae5c60de05d7e3c186eb0c04417f590d19ab2b10acd7
 Description:  Alternative ath10k firmware for QCA99x0 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca99x0, ath10k-firmware-qca99x0-ct, ath10k-firmware-qca99x0-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -630,8 +630,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 512000
 Filename: ath10k-firmware-qca99x0-ct-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 390115
-SHA256sum: b8d2714f105c59b562c923ef66f1dfbc3b48bdf99db3819b69d07d005b50fbcb
+Size: 390120
+SHA256sum: fee7d0311afea5e81de38923cfc00576d152b582a2c395b219b96fa3d7b2b5f6
 Description:  Alternative ath10k firmware for QCA99x0 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. This firmware lacks a lot of features that ath10k does not use, saving a lot of resources. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca99x0, ath10k-firmware-qca99x0-ct, ath10k-firmware-qca99x0-ct-htt-any
 
@@ -643,7 +643,7 @@ Architecture: mipsel_24kc
 Installed-Size: 563200
 Filename: ath10k-firmware-qca99x0-ct_2023.04.04-r1_mipsel_24kc.ipk
 Size: 431008
-SHA256sum: e9b928e79e8cd5d41401aed67c7657824f3e7c797c62deec9a5a324741f65125
+SHA256sum: 09c021c4e86ff44ada6167b798d32cf146bbd4afcced8b56d23f9a26a4248b5d
 Description:  Alternative ath10k firmware for QCA99x0 from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware conflicts with the standard 99x0 firmware, so select only one.
 Provides: ath10k-firmware-qca99x0, ath10k-firmware-qca99x0-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -1407,7 +1407,7 @@ Architecture: mipsel_24kc
 Installed-Size: 419840
 Filename: busybox_1.37.0-r8_mipsel_24kc.ipk
 Size: 216091
-SHA256sum: 53eac573b0e00176d6dd062521f9898d3ce08c50a52b49f062cdb95e6bcbf8e9
+SHA256sum: 5e8069b166bd638399fcc937cdf05d526a448ccbf343e270c6857c3c24f17506
 Description:  The Swiss Army Knife of embedded Linux. It slices, it dices, it makes Julian Fries.
 Provides: busybox-any
 URL: http://busybox.net/
@@ -1427,28 +1427,28 @@ Provides: bzip2-any
 URL: https://sourceware.org/bzip2/
 
 Package: ca-bundle
-Version: 20260816-r2
+Version: 20261130-r1
 Depends: libc
 License: GPL-2.0-or-later MPL-2.0
 Section: system
 Architecture: all
-Installed-Size: 194560
-Filename: ca-bundle_20260816-r2_all.ipk
-Size: 107238
-SHA256sum: 8cd4402bca59cfaa55f8b686227b026293f93bba5abb30753c108a049205d850
+Installed-Size: 184320
+Filename: ca-bundle_20261130-r1_all.ipk
+Size: 106195
+SHA256sum: 907cf302132af3e716510adc910378b2e73341e8adb29fe5cfd20abf5c063e2b
 Description:  System CA certificates as a bundle
 Provides: ca-bundle-any, ca-certificates-any, ca-certs
 
 Package: ca-certificates
-Version: 20260816-r2
+Version: 20261130-r1
 Depends: libc
 License: GPL-2.0-or-later MPL-2.0
 Section: system
 Architecture: all
-Installed-Size: 337920
-Filename: ca-certificates_20260816-r2_all.ipk
-Size: 115963
-SHA256sum: 4d940ce0d21ba13896e50ec3eb4f68b1e34b94aeb0034ee57ebf7ec4f7441de4
+Installed-Size: 327680
+Filename: ca-certificates_20261130-r1_all.ipk
+Size: 114785
+SHA256sum: 3d4c532003744aa0997fabbd177c4e654efaf5f4213e6cd1fc64548b8a104723
 Description:  System CA certificates
 Provides: ca-certificates-any, ca-certs
 
@@ -1556,8 +1556,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: cli_14_mipsel_24kc.ipk
-Size: 16110
-SHA256sum: 9b36f4c7ae5749bdd129ce3937c3d2293adbe9bf629e15ae7d3e9f7684b70892
+Size: 16107
+SHA256sum: 22e02dcb623950a646074e89e3400e29746a2cec024fd3d7e509cc84e5f7e0f6
 Description:  OpenWrt CLI
 Provides: cli-any
 
@@ -1582,8 +1582,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: ct-bugcheck_2016.07.21_mipsel_24kc.ipk
-Size: 2550
-SHA256sum: 57c0266dd5ae8a53c95fdec0c8aa51c14213b1c0e5998cb81d6a435f72543cd2
+Size: 2544
+SHA256sum: cf6bd5e8e2fb7547f8d6aa265701a304ada1367092f830076a4712032464e953
 Description:  Scripts to check for bugs (like firmware crashes) and package them for reporting. Currently this script only checks for ath10k firmware crashes. Once installed, you can enable this tool by creating a file called /etc/config/bugcheck with the following contents: DO_BUGCHECK=1 export DO_BUGCHECK
 Provides: ct-bugcheck-any
 
@@ -1841,8 +1841,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: cypress-nvram-4339-sdio_7_mipsel_24kc.ipk
-Size: 1847
-SHA256sum: 136dd05cc59a7739dd1370e8a7effa213aef6312e631752bb50e092091fcfba2
+Size: 1848
+SHA256sum: f82e72f50e7fe41475d9426983232444c2827d70867c873049ab694dafac78d4
 Description:  BCM4339 SDIO NVRAM
 Provides: cypress-nvram-4339-sdio-any
 
@@ -1938,8 +1938,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: ds-lite_9_all.ipk
-Size: 2155
-SHA256sum: 2569da9ca8f6a85610fd94cccb79008d112f6714451a9a793f3fbedcde239d41
+Size: 2156
+SHA256sum: 3fc54b5d1b9ddd66e2b3c602b4559d18152987a18da4056ad01aa2b4a9912e99
 Description:  Provides support for IPv4 over IPv6 (RFC2473 and DS-Lite) in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
 Provides: ds-lite-any
 
@@ -2048,61 +2048,61 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 256000
 Filename: ead_3_mipsel_24kc.ipk
-Size: 127925
-SHA256sum: 114fbaeb6a694ad38cbf1075ca964855963bb652187c90b459f52a53c692a703
+Size: 127933
+SHA256sum: ff66ed1be32d3d7c118f3f78a2be3abbf6afc553ff91693f396e9fca5c13abd7
 Description:  Provides remote access to your device even if IP and firewall configuration settings are defunct
 Provides: ead-any
 URL: http://bridge.sourceforge.net/
 
 Package: eapol-test-mbedtls
-Version: 2025.08.26~ca266cc2-r9
+Version: 2025.08.26~ca266cc2-r11
 Depends: libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1116160
-Filename: eapol-test-mbedtls_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 628513
-SHA256sum: 58f9b8b8fe3961531aa52ed3186bf35358de77c96992322d502618eca1c1c3c9
+Filename: eapol-test-mbedtls_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 628719
+SHA256sum: 4d7e2423d5c5e050ad6985a04b50109093e7161b4f70d54d67ac8de22c5e41b6
 Description:  802.1x auth test utility (mbedTLS full)
 Provides: eapol-test, eapol-test-mbedtls-any
 
 Package: eapol-test-openssl
-Version: 2025.08.26~ca266cc2-r9
+Version: 2025.08.26~ca266cc2-r11
 Depends: libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1126400
-Filename: eapol-test-openssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 629893
-SHA256sum: 6f2f9050ca26b9be07ad01e048c96bc2398ee8aa90dc10338c10d5505ae2c08f
+Filename: eapol-test-openssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 629950
+SHA256sum: f1a6268744790d3634d6a51b9f5ddbecca604b35b8a33e32e5b96dc11a5991f4
 Description:  802.1x auth test utility (OpenSSL full)
 Provides: eapol-test, eapol-test-openssl-any
 
 Package: eapol-test-wolfssl
-Version: 2025.08.26~ca266cc2-r9
+Version: 2025.08.26~ca266cc2-r11
 Depends: libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 972800
-Filename: eapol-test-wolfssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 543543
-SHA256sum: 4c672df1bcf7b6b61624febed11194a625453dca852d775bf590a686d9508871
+Filename: eapol-test-wolfssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 543723
+SHA256sum: e6dcef01eef9a7c319290e54f6f1481bf13ffedd7fcc44db9650723bb6b400fe
 Description:  802.1x auth test utility (wolfSSL full)
 Provides: eapol-test, eapol-test-wolfssl-any
 
 Package: eapol-test
-Version: 2025.08.26~ca266cc2-r9
+Version: 2025.08.26~ca266cc2-r11
 Depends: libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 686080
-Filename: eapol-test_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 387086
-SHA256sum: 4081f8c2e4a09737f84da91133f107f22f316ad494f93b5a68524608c135e6a0
+Filename: eapol-test_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 387087
+SHA256sum: e360408071c859f42d20366cfe99bef1279a5da160cafbfec56f914b1841223b
 Description:  802.1x auth test utility (built-in full)
 Provides: eapol-test-any
 
@@ -2352,8 +2352,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: fritz-caldata_4_mipsel_24kc.ipk
-Size: 3705
-SHA256sum: 60fba81e21502764cc0d4d08c4755c8867c3c876100a44c8f0ce1edca91fc578
+Size: 3702
+SHA256sum: 47e3c205f23dcbd1424969d3624846525ba65884496ff8dda02a6bb631e5b0c6
 Description:  Utility to extract the zlib compress calibration data from flash.
 Provides: fritz-caldata-any
 
@@ -2364,8 +2364,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: fritz-tffs-nand_4_mipsel_24kc.ipk
-Size: 4537
-SHA256sum: 62d50caae82c7923342b6a4e61e96e74a723c10e8d9a0e0331c4032d3d2c6b43
+Size: 4540
+SHA256sum: 07e883c298e8467270191760dc480da142a820dcf694a9637927faaf47532d51
 Description:  Utility to partially read the TFFS filesystems on NAND flash.
 Provides: fritz-tffs-nand-any
 
@@ -2376,8 +2376,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: fritz-tffs_4_mipsel_24kc.ipk
-Size: 3519
-SHA256sum: e9041d30b7be248695c3891c86a800a4d929ae0990ae6187c518dbbd60c8ae44
+Size: 3520
+SHA256sum: c8cc030f42c87bee4843b79f2516821be004c18d0ed20efb8ad7b0e830e0da0d
 Description:  Utility to partially read the TFFS filesystems.
 Provides: fritz-tffs-any
 
@@ -2403,8 +2403,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: fxload_1.0.29-r1_mipsel_24kc.ipk
-Size: 8267
-SHA256sum: 2813ad319067206be69fb0a454f2f5f3798ecd7f9a77b2f37663ed8b3f554947
+Size: 8273
+SHA256sum: bd28e93e71e6392af848634450c811d19e18a5487cf923d1d656a606600d9fbf
 Description:  This program is conveniently able to download firmware into FX, FX2, and FX2LP EZ-USB devices, as well as the original AnchorChips EZ-USB. It is intended to be invoked by hotplug scripts when the unprogrammed device appears on the bus.
 Provides: fxload-any
 URL: https://linux-hotplug.sourceforge.net
@@ -2499,160 +2499,160 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: gre_13_all.ipk
-Size: 2401
-SHA256sum: c679ca4e7fa5b74da41c6220506b53f7576b64349943c0950cc568b4dcc022aa
+Size: 2394
+SHA256sum: 3d9b6f912cb04f7050460d8a4b83ba96ee791e652b4e658b3afc400feeed720c
 Description:  Generic Routing Encapsulation config support (IPv4 and IPv6) in /etc/config/network.
 Provides: gre-any, grev4, grev6
 
 Package: hostapd-basic-mbedtls
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 624640
-Filename: hostapd-basic-mbedtls_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 341648
-SHA256sum: d0100cdc7fe596bad4a06b8d6361a0cd8d6003e60b19f697873b3fca8b59d6f1
+Filename: hostapd-basic-mbedtls_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 341617
+SHA256sum: b1bf78ad6a69828edf47153c1409ea128f5449eb68abc60255bec38f102d3b33
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator with WPA-PSK, 802.11r and 802.11w support.
 Provides: hostapd, hostapd-basic-mbedtls-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd-basic-openssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 634880
-Filename: hostapd-basic-openssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 342159
-SHA256sum: 87a1a53394536d64da506c50490188b326c45e856ce3f6637c1c55c8b95d1159
+Filename: hostapd-basic-openssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 342244
+SHA256sum: 030e2eab28e0589841c317607de5eff2944adf48136411b919cc403cc9693e01
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator with WPA-PSK, 802.11r and 802.11w support.
 Provides: hostapd, hostapd-basic-openssl-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd-basic-wolfssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 634880
-Filename: hostapd-basic-wolfssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 343318
-SHA256sum: 72e4f9519c186b492f06060fab2a219532af7eacfd109825177b9f3c7e71834b
+Filename: hostapd-basic-wolfssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 343346
+SHA256sum: 807988a19e619abcd4ac0dfe0ea4d088abee28e591ad11787fabf68e25cdfd57
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator with WPA-PSK, 802.11r and 802.11w support.
 Provides: hostapd, hostapd-basic-wolfssl-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd-basic
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 604160
-Filename: hostapd-basic_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 329093
-SHA256sum: 35f7f7a0275a7faf27a37f0370c174b5769b15b921c6399106c868b9546e6fab
+Filename: hostapd-basic_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 329136
+SHA256sum: df61b75ef968ad2b87bad4b547e0b7ec2b9e17ad2deb7792998544b45d3fab55
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator with WPA-PSK, 802.11r and 802.11w support.
 Provides: hostapd, hostapd-basic-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd-common
-Version: 2025.08.26~ca266cc2-r9
+Version: 2025.08.26~ca266cc2-r11
 Depends: libc
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: hostapd-common_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 1875
-SHA256sum: f8489ac1f1d230e839cb0a200598c2540dfd6f38f80633c24a4ebd16db584340
+Filename: hostapd-common_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 1878
+SHA256sum: 4926a0342d6287a76b34bece757059ceed8f214539c05fbc96513f4cd0405365
 Description:  hostapd/wpa_supplicant common support files
 Provides: hostapd-common-any
 
 Package: hostapd-mbedtls
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
-Installed-Size: 1003520
-Filename: hostapd-mbedtls_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 546571
-SHA256sum: 95ca9dd9f725315d324fd05b3dfa1c844533515d6c98a76582eb618621c59e75
+Installed-Size: 1013760
+Filename: hostapd-mbedtls_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 546775
+SHA256sum: 5c0d667dd8e0abbee25b243595381e58e6a5ef23838ee746dfc184dec23d5da8
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator.
 Provides: hostapd, hostapd-mbedtls-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd-mini
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 501760
-Filename: hostapd-mini_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 269110
-SHA256sum: 286cb54c42377f61163f122e3b760c109c97aa91552979236057ec03ceb2d14a
+Filename: hostapd-mini_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 269140
+SHA256sum: 9f5b558753d2dd5350227dce62258e0e5bbc8a6529e590d283a77d402ce33c62
 Description:  This package contains a minimal IEEE 802.1x/WPA Authenticator (WPA-PSK only).
 Provides: hostapd, hostapd-mini-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd-openssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1013760
-Filename: hostapd-openssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 545429
-SHA256sum: 5d843e8ff7d724d1f19fec79caee709e91b939194bd0af2d67d3691f8f0deaf5
+Filename: hostapd-openssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 545444
+SHA256sum: 5bddfad896f83bab4d90a7d0e49300699103d0454de166ccc2d1e316898b99a9
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator.
 Provides: hostapd, hostapd-openssl-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd-utils
-Version: 2025.08.26~ca266cc2-r9
+Version: 2025.08.26~ca266cc2-r11
 Depends: libc
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 51200
-Filename: hostapd-utils_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 20731
-SHA256sum: c01e21333f9c33360c9aac6c43064f08001f63b37807f2b987f2f96cb1326a38
+Filename: hostapd-utils_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 20729
+SHA256sum: 6fa1ad315e135d34cd7788648c159c3a042cd6936afd1aff3ca4584b9048c063
 Description:  This package contains a command line utility to control the IEEE 802.1x/WPA/EAP/RADIUS Authenticator.
 Provides: hostapd-utils-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd-wolfssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 901120
-Filename: hostapd-wolfssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 479671
-SHA256sum: 71295169f529fc7dbc560a74b8b6b5c1be06f9270c11bf639aee6938c9b89cc3
+Filename: hostapd-wolfssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 479617
+SHA256sum: a5dd7692d7ee2b7ce14d3edb5c6a85f5c426eaf23b88ac50d32e97e66315486b
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator.
 Provides: hostapd, hostapd-wolfssl-any
 URL: https://w1.fi/hostapd/
 
 Package: hostapd
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 880640
-Filename: hostapd_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 482863
-SHA256sum: 926458dce3ca7534390a91b481fb224fcc6cfcd59e973f5230448151605cb10d
+Filename: hostapd_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 482960
+SHA256sum: df6c28d58b66bfb482788845adcd92bb622360d3d1e57338ea4abdf743ffe0d7
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator.
 Provides: hostapd-any
 URL: https://w1.fi/hostapd/
@@ -2842,8 +2842,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: ipip_4_all.ipk
-Size: 1704
-SHA256sum: acbf79b5c43733683fdeba3b57495305020b70667d2c4fde230e6bb5965fab96
+Size: 1703
+SHA256sum: e64757302fec1e68c9ddaed4a50ead91f3720d7bda0f4bbd6fd48ec46776333a
 Description:  IP in IP Tunnel config support in /etc/config/network.
 Provides: ipip-any
 
@@ -2924,8 +2924,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: iwcap_1_mipsel_24kc.ipk
-Size: 5167
-SHA256sum: d35142d39ce08836f74fb8418baf7f8ce273d93824e339369d365c71c187428e
+Size: 5169
+SHA256sum: 483df94866c3fe6005136af3840e16afadef842d42b3b769992eb97809530b1d
 Description:  The iwcap utility receives radiotap packet data from wifi monitor interfaces and outputs it to pcap format. It gathers recived packets in a fixed ring buffer to dump them on demand which is useful for background monitoring. Alternatively the utility can stream the data to stdout to act as remote capture drone for Wireshark or similar programs.
 Provides: iwcap-any
 
@@ -3369,8 +3369,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: ledhwbmon_6.12.122-r1_mipsel_24kc.ipk
-Size: 2529
-SHA256sum: 942aeed2d39b9bca8630b8862155112e485eade2f7fc6f93b63ddc6c54182710
+Size: 2532
+SHA256sum: 0986cba5582f1778f8e23cf7eab81ccb18ab9b8c25cd5f2aabf7694d840ec8d0
 Description:  This program monitors LED brightness level changes having its origin in hardware/firmware, i.e. outside of kernel control. A timestamp and brightness value is printed each time the brightness changes.
 Provides: ledhwbmon-any
 URL: http://www.kernel.org
@@ -3383,8 +3383,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: ledumon_6.12.122-r1_mipsel_24kc.ipk
-Size: 2364
-SHA256sum: f8770a7847ab4d2d7631d2a1921838fb0e4f5c7eaada98a603e1704d5d0fa43c
+Size: 2359
+SHA256sum: dcbfa648a83f6b2d829ba8192f350c0ca0d903821fa8ecfaa802b07ca7ffdea3
 Description:  This program creates a new userspace LED class device and monitors it. A timestamp and brightness value is printed each time the brightness changes.
 Provides: ledumon-any
 URL: http://www.kernel.org
@@ -3398,7 +3398,7 @@ Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: libasm1_0.192-r1_mipsel_24kc.ipk
 Size: 11254
-SHA256sum: 0bbc497435bcfccd82cae70f851682a8fdccf959b49b82b2d25d33dca32337ab
+SHA256sum: be5e09137e41444d52dc7ea6243b4f8d8ef43159e5fd112627d3f2e546f5bef5
 Description:  ELF manipulation libraries (libasm)
 Provides: libasm, libasm-any
 ABIVersion: 1
@@ -3597,8 +3597,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 460800
 Filename: libdw1_0.192-r1_mipsel_24kc.ipk
-Size: 210644
-SHA256sum: d7f4a6a893be823dd27e1a00643d9752d9ca3ccdbb3daff4b7f838c1b252d138
+Size: 210602
+SHA256sum: 606e8def5fca71a2efcadc2a90f67e349b8519e3f2e037c04eb82b6817e1fc3e
 Description:  ELF manipulation libraries (libdw)
 Provides: libdw, libdw-any
 ABIVersion: 1
@@ -3627,8 +3627,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: libelf1_0.192-r1_mipsel_24kc.ipk
-Size: 38492
-SHA256sum: a65559730635e5c8469816a65643fa38bf041f81d5545f9c926ba96999d3f936
+Size: 38496
+SHA256sum: 3b63ca334420fccd96cc581ae1f5b8746ff843ce11384f69b6a9dbc237da7aed
 Description:  ELF manipulation libraries (libelf)
 Provides: libelf, libelf-any
 ABIVersion: 1
@@ -4077,8 +4077,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 983040
 Filename: libncurses-dev_6.4-r3_mipsel_24kc.ipk
-Size: 264289
-SHA256sum: 69eef5b752563ab6877ead05b3cfce614058032e728982f834349aabe6304524
+Size: 264281
+SHA256sum: d3f972c95fba933a3bc6a4866ab135dfa98523e5cf8704bc82a8831f0a8cb1cd
 Description:  Development files for the ncurses library
 Provides: libncurses-dev-any
 
@@ -4365,8 +4365,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 4597760
 Filename: libopenssl3_3.5.10-r1_mipsel_24kc.ipk
-Size: 1737182
-SHA256sum: d05b89d4856db1b9b28abfc96563787934bae84aa3105d9fc772e58a1ecf39ab
+Size: 1737183
+SHA256sum: 6a3c6f4e9e87cc3a89f729ad218cd3b90931e833cb08e83190d91a8ad92e06b8
 Description:  The OpenSSL Project is a collaborative effort to develop a robust, commercial-grade, full-featured, and Open Source toolkit implementing the Transport Layer Security (TLS) protocol as well as a full-strength general-purpose cryptography library. This package contains the OpenSSL shared libraries, needed by other programs.
 Provides: libopenssl, libopenssl-any
 ABIVersion: 3
@@ -5213,8 +5213,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 71680
 Filename: libwolfssl-benchmark_5.9.4-r1_mipsel_24kc.ipk
-Size: 27538
-SHA256sum: 99c3cefdc76e8cccb9d13ce6ee697f95b3a5f2206481f787f9274d706335754d
+Size: 27536
+SHA256sum: 4f74434cd9a5039472eb0ec6c7f0dd6b7c6ba8f9fb8e1208674e20ca44308aea
 Description:  This is the wolfssl benchmark utility.
 Provides: libwolfssl-benchmark-any
 URL: http://www.wolfssl.com/
@@ -5227,8 +5227,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 1433600
 Filename: libwolfssl5.9.4.e624513f_5.9.4-r1_mipsel_24kc.ipk
-Size: 639578
-SHA256sum: 4540f9f1122538d7d16775623edca9f71207fa037827947b319799830a957be9
+Size: 639597
+SHA256sum: 5de854d33c5148016aa9e8638376982ff2acf44127feb50132721c795179c40d
 Description:  wolfSSL (formerly CyaSSL) is an SSL library optimized for small footprint, both on disk and for memory use.
 Provides: libcyassl, libcyassl5.9.4.e624513f, libwolfssl, libwolfssl-any
 ABIVersion: 5.9.4.e624513f
@@ -5300,8 +5300,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 276480
 Filename: lldpd_1.0.22-r1_mipsel_24kc.ipk
-Size: 125915
-SHA256sum: 116e8dcaf120588bb41715068882cbc79b757f6c390c91e94bbe01bf60382b94
+Size: 125936
+SHA256sum: a5795a1ab7217209ac92fdd3b357de59b01a193ca03ec9a7ac0ca2a264ebd693
 Description:  LLDP (Link Layer Discovery Protocol) is an industry standard protocol designed to supplant proprietary Link-Layer protocols such as Extreme's EDP (Extreme Discovery Protocol) and CDP (Cisco Discovery Protocol). The goal of LLDP is to provide an inter-vendor compatible mechanism to deliver Link-Layer notifications to adjacent network devices.
 Provides: lldpd-any
 URL: https://lldpd.github.io/
@@ -5511,8 +5511,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: map_7_mipsel_24kc.ipk
-Size: 7705
-SHA256sum: ca3badceb237248bbf8de42287b27449262afa11ce02a55524312e3a114779fe
+Size: 7709
+SHA256sum: 37ce22a48fc999fa9afe413295f6693f9d8745ad851aa7987c07f32507930427
 Description:  Provides support for MAP-E (RFC7597), MAP-T (RFC7599) and Lightweight 4over6 (RFC7596) in /etc/config/network. MAP combines address and port translation with the tunneling of IPv4 packets over an IPv6 network
 Provides: map-any, map-t
 
@@ -5666,15 +5666,15 @@ Provides: mount-utils-any
 URL: https://www.kernel.org/pub/linux/utils/util-linux/
 
 Package: mt76-test
-Version: 2026.03.19~39c960c3-r3
+Version: 2026.03.19~39c960c3-r4
 Depends: kmod-mt76-core, libc, libnl-tiny1
 License: BSD-3-Clause-Clear
 Section: kernel
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: mt76-test_2026.03.19~39c960c3-r3_mipsel_24kc.ipk
-Size: 7017
-SHA256sum: 83597ab0088162f1dfd5bb872bd0a7bdc1544394e1cb81fe26b32d8eb1cdff14
+Filename: mt76-test_2026.03.19~39c960c3-r4_mipsel_24kc.ipk
+Size: 7018
+SHA256sum: 00563a36d53f42ca0bdfe06184f46d44eeb5b5456aba935f5c0b3dfecc088a0f
 Description:  mt76 testmode CLI
 Provides: mt76-test-any
 
@@ -5922,8 +5922,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 675840
 Filename: nftables-nojson_1.1.6-r2_mipsel_24kc.ipk
-Size: 267118
-SHA256sum: fa202e8bbb0c32b6b9ae5479c23b446b082a507b4ce55e31a75e997fa4d559b9
+Size: 267125
+SHA256sum: e2cc9dedf3b7d9a435bf10337b4ee508ee7c8acbad1f1b35ec0c93f3bd81b7d8
 Description:  nftables userspace utility no JSON support
 Provides: nftables, nftables-nojson-any
 URL: http://netfilter.org/projects/nftables/
@@ -6169,8 +6169,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 51200
 Filename: omnia-mcutool_2024.08.05~3833ade1-r1_mipsel_24kc.ipk
-Size: 21935
-SHA256sum: c1d8c86a9e669296efbeae95c45f5da41dddf67f93a5d3a715dac36125ccf4f5
+Size: 21928
+SHA256sum: 204176f3258fe27aa75398995ce8245a45a77efee6bb76738b1c0e34fb1257c9
 Description:  The omnia-mcutool utility is mainly used to upgrade the firmware on the microcontroller on the Turris Omnia router. It can also show state of MCU settings and configure MCU options (GPIOs, LEDs, power).
 Provides: omnia-mcutool-any
 URL: https://gitlab.nic.cz/turris/omnia-mcutool
@@ -6210,8 +6210,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: p54-pci-firmware_1_mipsel_24kc.ipk
-Size: 24367
-SHA256sum: 3a3dab52d254ad0f3536b2d65b95f4bb1b63bafba019f0c749f03e9996cd5e75
+Size: 24368
+SHA256sum: 254e49c014ee51ac45e4cee4c769ac04c6298a4f74452aef54c1ba7822fa887e
 Description:  p54-pci firmware
 Provides: p54-pci-firmware-any
 URL: https://daemonizer.de/prism54/prism54-fw
@@ -6223,8 +6223,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: p54-spi-firmware_1_mipsel_24kc.ipk
-Size: 27563
-SHA256sum: 8277db0ad41df191f245786844f0e9540777d6bfb9e13e5734008e305044ec9e
+Size: 27555
+SHA256sum: 27fa358542d0fc9865bd71caeb5b5b90e140e87cfb2a7c30a1e85982e420f7d5
 Description:  p54-spi firmware
 Provides: p54-spi-firmware-any
 URL: https://daemonizer.de/prism54/prism54-fw
@@ -6237,7 +6237,7 @@ Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: p54-usb-firmware_1_mipsel_24kc.ipk
 Size: 24664
-SHA256sum: 4d7bb027f5679799a1d7f22d42308e492c478f137a090212320fdcc9aead3e99
+SHA256sum: 4e41405cfb615d31eb0837b6ec72347417de29057413613ebf6e32eb260bb4fd
 Description:  p54-usb firmware
 Provides: p54-usb-firmware-any
 URL: https://daemonizer.de/prism54/prism54-fw
@@ -6264,8 +6264,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: pkgen_1_mipsel_24kc.ipk
-Size: 2800
-SHA256sum: e1cfe05f509d3e350a24f498c69526d41738e4dcb3807dd42044bf25e8f63c79
+Size: 2803
+SHA256sum: 130ef35f44e9f76456df5aac29444346dff627e02993f478ed607387130067fc
 Description:  ucode script for generating public keys/certificates
 Provides: pkgen-any
 
@@ -6620,7 +6620,7 @@ Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: provision_1_mipsel_24kc.ipk
 Size: 2942
-SHA256sum: 28e481bf71bab270fd71108c874606cd14af0af9cc0b027baa653c7e7bde8d18
+SHA256sum: f6502ebcb29ca8ea742f30c59efef5462f6b31693180603658ab59732254163e
 Description:  Utility for managing device provisioning data
 Provides: provision-any
 
@@ -6632,8 +6632,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: px5g-mbedtls_13_mipsel_24kc.ipk
-Size: 5944
-SHA256sum: b714516d355256bbdfa4ee242ebbe623204b1cad961b0eaa564c61416087f4bd
+Size: 5941
+SHA256sum: 201559243519f61cddf802d6193aa235c6a843c164e00616a3197ed2450f5987
 Description:  Px5g is a tiny standalone X.509 certificate generator. It suitable to create key files and certificates in DER and PEM format for use with stunnel, uhttpd and others.
 Provides: px5g, px5g-mbedtls-any
 
@@ -6645,8 +6645,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 174080
 Filename: px5g-standalone_13_mipsel_24kc.ipk
-Size: 87236
-SHA256sum: 32b3ff0de51e8ab03d20b483057248fb09d8662d26992095ae8537f97a20d5bc
+Size: 87239
+SHA256sum: 358ef256c0d68e0d51e390aacb324948de86e5397d425490f205277c11b22a96
 Description:  Px5g is a tiny standalone X.509 certificate generator. It suitable to create key files and certificates in DER and PEM format for use with stunnel, uhttpd and others.
 Provides: px5g-standalone-any
 
@@ -6658,8 +6658,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: px5g-wolfssl_9_mipsel_24kc.ipk
-Size: 5337
-SHA256sum: 7767654a13aed67c389cdf2cd00db3086c39fb96d31b12c83337d42049ba734c
+Size: 5335
+SHA256sum: 1ebb80b2ce1c9d7a02cdbe45f4975304ed957c75ed00644a948cc39cbc36427f
 Description:  Px5g is a tiny X.509 certificate generator. It suitable to create key files and certificates in DER and PEM format for use with stunnel, uhttpd and others.
 Provides: px5g, px5g-wolfssl-any
 
@@ -6671,8 +6671,8 @@ Section: net
 Architecture: all
 Installed-Size: 40960
 Filename: qos-scripts_1.3.1-r33_all.ipk
-Size: 7284
-SHA256sum: eac32c023b8f2dfb5fa57444afb058a967df6b6ff5f26a6e8c7c15e6f1cc69ee
+Size: 7283
+SHA256sum: a02239f3c6c45350de71292eaba62678d6d404a68cacb42e06d1f3c29749f1f6
 Description:  A set of scripts that abstract QoS configuration into a simple configuration file supporting stanzas that specify any number of QoS entries.
 Provides: qos-scripts-any
 
@@ -6806,8 +6806,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: resolveip_2_mipsel_24kc.ipk
-Size: 2508
-SHA256sum: 05454da7bf26d7eebfc521f82dd06a4bd685e818deddeca8a60dba40579ff21f
+Size: 2505
+SHA256sum: f051ec0fa11c2e1fe74bf9f2274f753cc5b3e0da4b86fe5afdabfb93cd8ef05d
 Description:  This package contains the small resolveip utility which can be used by scripts to turn host names into numeric IP addresses. It supports IPv4 and IPv6 resolving and has a configurable timeout to guarantee a certain maximum runtime in case of slow or defunct DNS servers.
 Provides: resolveip-any
 
@@ -6925,7 +6925,7 @@ Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: rssileds_4_mipsel_24kc.ipk
 Size: 4029
-SHA256sum: c240d0a8fb770580b3cec6b2f27ca837cf4a7cad5c69b1e55568c508a3da4474
+SHA256sum: 450e51ff6a46ef0437d9d54ed17f6e221ec87def12552cd3c47de40bd6126d21
 Description:  A small process written in C to update the signal-strength indicator LEDs
 Provides: rssileds-any
 
@@ -7424,8 +7424,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: spidev-test_6.12.122-r1_mipsel_24kc.ipk
-Size: 5607
-SHA256sum: 53aeda575fc908c0689830c21d4856e7379c2176425d93a359256e805adae004
+Size: 5608
+SHA256sum: d3dde7921461ae09604dd4267b74146531983ba488ece9881e0ee64a3d4cc547
 Description:  SPI testing utility.
 Provides: spidev-test-any
 URL: http://www.kernel.org
@@ -8392,8 +8392,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: tmon_6.12.122-r1_mipsel_24kc.ipk
-Size: 13773
-SHA256sum: 31573e2e6013c0d1fb60dc5fefd654f57c040671fc6d94f1fc7d30f7275f9f99
+Size: 13772
+SHA256sum: aaa15a233f9b7b4cdb224b9bf477ec74986b75000cbbb79efb342ed36dd15fef
 Description:  As hardware vendors cope with the thermal constraints on their products, more and more sensors are added, new cooling capabilities are introduced. To expose such relationship to the userspace, Linux generic thermal layer introduced sysfs entry at /sys/class/thermal with a matrix of symbolic links, trip point bindings, and device instances. To traverse such matrix by hand is not a trivial task. 'TMON' is conceived as a tool to help visualize, tune, and test the complex thermal subsystem.
 Provides: tmon-any
 URL: http://www.kernel.org
@@ -8526,8 +8526,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: ucode-mod-bpf_1_mipsel_24kc.ipk
-Size: 7850
-SHA256sum: 027bf50fe285b3885924efa5cc4c46f4bc10d75b4b62c7a2f19b78e75c842baa
+Size: 7862
+SHA256sum: 19da9943a7d95b8daca0ea2878dc51b615e0d9d166b3838832e01399c059ea29
 Description:  The bpf plugin provides functionality for loading and interacting with eBPF modules. It allows loading full modules and pinned maps/programs and supports interacting with maps and attaching programs as tc classifiers.
 Provides: ucode-mod-bpf-any
 
@@ -8630,8 +8630,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: ucode-mod-pkgen_1_mipsel_24kc.ipk
-Size: 9595
-SHA256sum: f6a6e5adf18692f53d85a4b02cf9c44bd679d4af85fcc0295fa20aa0118a03ae
+Size: 9599
+SHA256sum: 80bc7b30b1753b1d15ff0e8d0ecfff996fd57be9e267c4499dfacece5250d639
 Description:  The pkgen module provides functionality for generating cryptographic keys and (self-)signed certificates. It supports exporting PEM/DER format files, as well as PKCS#12 bundle for client cert/key pairs with CA.
 Provides: ucode-mod-pkgen-any
 
@@ -8747,8 +8747,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: ucode-mod-uline_8_mipsel_24kc.ipk
-Size: 11201
-SHA256sum: 79ad0ba1968808f5fd01732854c89d554a9a99ef240a133398c89cb960519629
+Size: 11214
+SHA256sum: 7bf130158a8622fd6409c6d8acb2a20afc156b68057d8504bb4f0f3542972295
 Description:  This module provides similar functionality as libreadline for ucode, without depending on other libraries like ncurses.
 Provides: ucode-mod-uline-any
 
@@ -8825,8 +8825,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: uencrypt-mbedtls_5_mipsel_24kc.ipk
-Size: 3916
-SHA256sum: 05f996332e6a8d7c834f99de63fffe667492131ddef5df6474b9843be2fcba50
+Size: 3922
+SHA256sum: 2f66507f29809810c0ff143582e3f2c1925b194bc7f1b806bccbe9fff3ecb172
 Description:  This is a small encrypton/decryption program. It defaults to AES-128-CBC, but supports any encryption provided by the crypto library. Even though it can be used for non-critical* regular encryption and decryption operations, it is included here to unencrypt the configuration from mtd on some devices. * Key and IV are exposed on cmdline This variant uses mbedTLS as crypto provider
 Provides: uencrypt-mbedtls-any
 
@@ -8838,8 +8838,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: uencrypt-openssl_5_mipsel_24kc.ipk
-Size: 3630
-SHA256sum: e24d7ed6ce499239718dc361df7934f14c95bf370d7bbf5057a0811b500546d0
+Size: 3626
+SHA256sum: fb9201081113ff79a8e2ad2a53c9b893e9e6f288cd46eae2bd59963362c46336
 Description:  This is a small encrypton/decryption program. It defaults to AES-128-CBC, but supports any encryption provided by the crypto library. Even though it can be used for non-critical* regular encryption and decryption operations, it is included here to unencrypt the configuration from mtd on some devices. * Key and IV are exposed on cmdline This variant uses OpenSSL as crypto provider
 Provides: uencrypt-openssl-any
 
@@ -8851,8 +8851,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: uencrypt-wolfssl_5_mipsel_24kc.ipk
-Size: 3535
-SHA256sum: 20edce0d65216b60a0009e9d745970a5c24de7af777cfc5e21e8843c39dfa453
+Size: 3538
+SHA256sum: 0ab074dac71d045c9ef8e4fc68611c5affebc11c3f00f64ff9dd0fed28450d95
 Description:  This is a small encrypton/decryption program. It defaults to AES-128-CBC, but supports any encryption provided by the crypto library. Even though it can be used for non-critical* regular encryption and decryption operations, it is included here to unencrypt the configuration from mtd on some devices. * Key and IV are exposed on cmdline This variant uses wolfSSL as crypto provider
 Provides: uencrypt-wolfssl-any
 
@@ -8981,8 +8981,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: unetmsg_14_mipsel_24kc.ipk
-Size: 7427
-SHA256sum: a92cae8b4e7cbe73913ef9dcab070af77704ee0baf59beb7a58bb351ce876ddf
+Size: 7429
+SHA256sum: e57ac0eeafc102019ee8105995188fff88ac2646324c38db1c1a8894ab4c88c7
 Description:  unet network pub/sub message broker
 Provides: unetmsg-any
 
@@ -9008,8 +9008,8 @@ Section: system
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: urandom-seed_3_mipsel_24kc.ipk
-Size: 1597
-SHA256sum: 4feeca47fff86e0a61157ac37cc2ead633f85a38066bef974e734b059e66f418
+Size: 1594
+SHA256sum: 5354a9164a2f09b20cf0a138b53ec682917812bba5847ec21d59ca494667bafb
 Description:  /etc/urandom.seed handling for OpenWrt
 Provides: urandom-seed-any
 URL: https://openwrt.org/
@@ -9115,8 +9115,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 9656320
 Filename: valgrind-cachegrind_3.26.0-r1_mipsel_24kc.ipk
-Size: 3678446
-SHA256sum: 65c3bed1c090f15beb4405c55b6063ad74cf815aa2531bc5df6d23599cc3d8b2
+Size: 3678425
+SHA256sum: 2bf51ab0c69e1d91535fc970a4f72409465d41d95360752dba488b69a8772bbf
 Description:  debugging and profiling tools for Linux (cache profiling)
 Provides: valgrind-cachegrind-any
 URL: http://www.valgrind.org
@@ -9129,8 +9129,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10096640
 Filename: valgrind-callgrind_3.26.0-r1_mipsel_24kc.ipk
-Size: 3858771
-SHA256sum: 5233cd079a0b6446e53be4dc49a6f4aca480095404d55ab78b6520be6af13b28
+Size: 3858786
+SHA256sum: b5e909a8316bcc920e580e6a9609cfd8551504fb0b9d72a3e9cd0ec1bda01283
 Description:  debugging and profiling tools for Linux (callgraph profiling)
 Provides: valgrind-callgrind-any
 URL: http://www.valgrind.org
@@ -9143,8 +9143,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10434560
 Filename: valgrind-drd_3.26.0-r1_mipsel_24kc.ipk
-Size: 3898847
-SHA256sum: 4164d4984e5f0dde64d37ff59cd888d325fbb12cea6180088bb6050eb16e6ff5
+Size: 3898860
+SHA256sum: 145ffeeb786acbac9009d13f27b444b476e44e52e21bc4304aa9b058ddb8c333
 Description:  debugging and profiling tools for Linux (thread error detection)
 Provides: valgrind-drd-any
 URL: http://www.valgrind.org
@@ -9157,8 +9157,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10516480
 Filename: valgrind-helgrind_3.26.0-r1_mipsel_24kc.ipk
-Size: 3971938
-SHA256sum: 8be033af0a393d30a2151e436d2e29a2fbca1eb5705d969eed894991efe6d9da
+Size: 3971925
+SHA256sum: 06324720d2d656c43e2b4230b22f23e59e61a71ad12704032878737e14374f1b
 Description:  debugging and profiling tools for Linux (thread debugging)
 Provides: valgrind-helgrind-any
 URL: http://www.valgrind.org
@@ -9171,8 +9171,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 9799680
 Filename: valgrind-massif_3.26.0-r1_mipsel_24kc.ipk
-Size: 3715141
-SHA256sum: 6aa29946f95242773b0893d87b20e8c96f78c86054dfc38c4b83095020b3fff4
+Size: 3715127
+SHA256sum: cccd220a3ec9ab5ab213e0d8e7e12fb8e5f3fd4b022884a7706c055bd26ef77b
 Description:  debugging and profiling tools for Linux (heap profiling)
 Provides: valgrind-massif-any
 URL: http://www.valgrind.org
@@ -9185,8 +9185,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 61440
 Filename: valgrind-vgdb_3.26.0-r1_mipsel_24kc.ipk
-Size: 23126
-SHA256sum: 784dfe502a6910e75d2dd69e53fcaedd70fea5ced39d19e7c58e8baea343318a
+Size: 23127
+SHA256sum: 67fb2faa214196b70b107b26b5f21a384eee198242d8946cf2e757d642057a96
 Description:  debugging and profiling tools for Linux (GDB interface)
 Provides: valgrind-vgdb-any
 URL: http://www.valgrind.org
@@ -9199,8 +9199,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 5150720
 Filename: valgrind_3.26.0-r1_mipsel_24kc.ipk
-Size: 1623198
-SHA256sum: 9a923eb704f8719eb8fda74fca0f20c171d7e93d213a77317f9cb87de2cc70cf
+Size: 1623186
+SHA256sum: ee2d75c607683b73fde934b7f78d15c91f74ef33fdc57dc661ceffb1f7ba835b
 Description:  Valgrind is an award-winning suite of tools for debugging and profiling Linux programs. With the tools that come with Valgrind, you can automatically detect many memory management and threading bugs, avoiding hours of frustrating bug-hunting, making your programs more stable. You can also perform detailed profiling, to speed up and reduce memory use of your programs.
 Provides: valgrind-any
 URL: http://www.valgrind.org
@@ -9213,8 +9213,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: vti_5_all.ipk
-Size: 1807
-SHA256sum: 6f6d09710dc183d972203950e6c87aa74208210fbbb95ec51119d69733b955bf
+Size: 1808
+SHA256sum: 8ff6cd84565cb1d80ceebc1dc68467e3a4c1fb242ad354c65500ecdab812167b
 Description:  Virtual IPsec Tunnel Interface config support (IPv4 and IPv6) in /etc/config/network.
 Provides: vti-any, vtiv4, vtiv6
 
@@ -9226,8 +9226,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: vxlan_7_all.ipk
-Size: 2263
-SHA256sum: 323350872a5c8b987cd03dfd15993614ae646c5b07c31c93e7f52091dbb7ab29
+Size: 2260
+SHA256sum: ebe68fda51b3441b0a61160f66092aa1521b6fb47a491628f2f5b176b0b78e38
 Description:  Virtual eXtensible LAN config support in /etc/config/network.
 Provides: vxlan-any
 
@@ -9355,322 +9355,322 @@ Provides: wl18xx-firmware-any
 URL: http://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git
 
 Package: wpa-cli
-Version: 2025.08.26~ca266cc2-r9
+Version: 2025.08.26~ca266cc2-r11
 Depends: libc
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 92160
-Filename: wpa-cli_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 34720
-SHA256sum: 23c82366aee73ea159b1c026818c6e69dac237de19105ef6c316d83aa7bca21d
+Filename: wpa-cli_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 34726
+SHA256sum: ecee9bcf5c46ca7c11f1f33fcbec10bb7bc80b7e7a7d5e26d7daa4d16e840490
 Description:  WPA Supplicant command line control utility
 Provides: wpa-cli-any
 
 Package: wpa-supplicant-basic
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 512000
-Filename: wpa-supplicant-basic_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 280528
-SHA256sum: a8bf457237487702baa2ff7bbcc14348efff5ed2f58dcc26029441c774193079
+Filename: wpa-supplicant-basic_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 280525
+SHA256sum: 84ea344758dcf031f97cbd760e05483a61363ec61c2f93aeb3c8d42ce0aa22c0
 Description:  WPA Supplicant (11r, 11w)
 Provides: wpa-supplicant, wpa-supplicant-basic-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant-mbedtls
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1239040
-Filename: wpa-supplicant-mbedtls_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 693048
-SHA256sum: dcb06de8fb89d06b6f248b0df5565aff6f9be10ecdac03f3d57a20a3559e32fa
+Filename: wpa-supplicant-mbedtls_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 693133
+SHA256sum: ec7a8f5740e3c2043d4668cd9bb8517091bb3d565b20f5cff80a6faac20e3357
 Description:  WPA Supplicant (mbedTLS full)
 Provides: wpa-supplicant, wpa-supplicant-mbedtls-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant-mesh-mbedtls
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1075200
-Filename: wpa-supplicant-mesh-mbedtls_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 597115
-SHA256sum: 83371e4bcf4e3a1fa88d9536f3d0a004b15692a23c455329d6d3ebda6fa5e5d3
+Filename: wpa-supplicant-mesh-mbedtls_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 597222
+SHA256sum: 2e7b4ad2fa623e2581176ebbaaa47a53c8154141b658b7d5016ecb455c3ed54d
 Description:  WPA Supplicant (mbedTLS, 11s, SAE)
 Provides: wpa-supplicant, wpa-supplicant-mesh, wpa-supplicant-mesh-mbedtls-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant-mesh-openssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1075200
-Filename: wpa-supplicant-mesh-openssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 597646
-SHA256sum: f88746dfb9bd900b1e0c4dac8009c10e0abbca9aa286166d7dfb8b7fae2f7664
+Filename: wpa-supplicant-mesh-openssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 597901
+SHA256sum: 3ed0e44179cf073343ecc0045dc7f7c6bcd69b7c28c7271f8a91998cd276bb46
 Description:  WPA Supplicant (OpenSSL, 11s, SAE)
 Provides: wpa-supplicant, wpa-supplicant-mesh, wpa-supplicant-mesh-openssl-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant-mesh-wolfssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1075200
-Filename: wpa-supplicant-mesh-wolfssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 596273
-SHA256sum: 774d5512aa48699f84b26371179ecc4787d3978bff12ec31c9c7b187222306eb
+Filename: wpa-supplicant-mesh-wolfssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 596346
+SHA256sum: 485e02051a0d84506a5326e034445a0ae4c16ec45bd7f6f9ce1da7cb13e0fe9d
 Description:  WPA Supplicant (wolfSSL, 11s, SAE)
 Provides: wpa-supplicant, wpa-supplicant-mesh, wpa-supplicant-mesh-wolfssl-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant-mini
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 491520
-Filename: wpa-supplicant-mini_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
+Filename: wpa-supplicant-mini_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
 Size: 268060
-SHA256sum: c75d392d235f6f9e8c700b212580bb6e3085c9e3364bb16eebb7727e6487e460
+SHA256sum: 0efec4c9acd92691d080f962c7ed547c9fe0eeed8245178bf3dbd9103725f5f5
 Description:  WPA Supplicant (minimal)
 Provides: wpa-supplicant, wpa-supplicant-mini-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant-openssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1249280
-Filename: wpa-supplicant-openssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 694528
-SHA256sum: dbf3fb5201047fbcfbaa8843f160f8ec7c3a43282848953e8ec522299d2025fe
+Filename: wpa-supplicant-openssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 694460
+SHA256sum: af6cf4135d4763722431a1273762639f18317b856df7973e076cb3862937aa14
 Description:  WPA Supplicant (OpenSSL full)
 Provides: wpa-supplicant, wpa-supplicant-openssl-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant-p2p
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1218560
-Filename: wpa-supplicant-p2p_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 681244
-SHA256sum: 943f42ccde090ce79e23bd1427e6808341e7b81892f40f6df0e54353e357852d
+Filename: wpa-supplicant-p2p_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 681388
+SHA256sum: 5e0433dc7bd69c308e7bf5e307868d10f63c4aca1722a160dfea51a91dbb8a35
 Description:  WPA Supplicant (Wi-Fi P2P support)
 Provides: wpa-supplicant, wpa-supplicant-p2p-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant-wolfssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1095680
-Filename: wpa-supplicant-wolfssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 608099
-SHA256sum: e15691204d8d5b2fec9e01f60c788913a7ca9b7b67dc225939c38160480523f3
+Filename: wpa-supplicant-wolfssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 608195
+SHA256sum: 3893f432cf47a16877ec6aaa2b0e7c2a89d0b9cc86dc7dbcd4b6cab7cda7d6ac
 Description:  WPA Supplicant (wolfSSL full)
 Provides: wpa-supplicant, wpa-supplicant-wolfssl-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpa-supplicant
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 808960
-Filename: wpa-supplicant_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 448280
-SHA256sum: 77c2182ff71f227183208cce6056d6d8b34db13311b50129045e8311eb4ebe0d
+Filename: wpa-supplicant_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 448318
+SHA256sum: 3ae50310be91e7274c516f8a7fee7b2ebe2424715dd8fe56d863ba33d8d595ef
 Description:  WPA Supplicant (built-in full)
 Provides: wpa-supplicant-any
 URL: https://w1.fi/wpa_supplicant/
 
 Package: wpad-basic-mbedtls
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 962560
-Filename: wpad-basic-mbedtls_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 518531
-SHA256sum: 8537c3d94384b7f0b02ec0964df8314ae472941c527a16d623e3ac4e35a36172
+Filename: wpad-basic-mbedtls_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 518482
+SHA256sum: 826a229956984ec8a6a094c970629feb36f726b9aaa97de6a3657f5980e51cb0
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator and Supplicant with WPA-PSK, SAE (WPA3-Personal), 802.11r and 802.11w support.
 Provides: hostapd, wpa-supplicant, wpad-basic-mbedtls-any
 URL: https://w1.fi/
 
 Package: wpad-basic-openssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 962560
-Filename: wpad-basic-openssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 519350
-SHA256sum: 1b26e9ff51db6c3505cd8c60b89bc14e0cd87fbe330e28be4c76fcdf4b94d801
+Filename: wpad-basic-openssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 519335
+SHA256sum: 5a847fb773c91b64a83290abc5a5a69b909cfe82f0f22f53e95fd2b2334bd440
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator and Supplicant with WPA-PSK, SAE (WPA3-Personal), 802.11r and 802.11w support.
 Provides: hostapd, wpa-supplicant, wpad-basic-openssl-any
 URL: https://w1.fi/
 
 Package: wpad-basic-wolfssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 972800
-Filename: wpad-basic-wolfssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 520214
-SHA256sum: f9b994a7b4871106f2a07adb6943d9beacb9bb4fa29653a51d877e32a1c619d7
+Filename: wpad-basic-wolfssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 520270
+SHA256sum: fed3b4349d496791da0cdc2e741b77d3cb19644ff438356e26ef4f5e2db67f5d
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator and Supplicant with WPA-PSK, SAE (WPA3-Personal), 802.11r and 802.11w support.
 Provides: hostapd, wpa-supplicant, wpad-basic-wolfssl-any
 URL: https://w1.fi/
 
 Package: wpad-basic
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 921600
-Filename: wpad-basic_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 499062
-SHA256sum: f0f8c2217d725209629ceaefbc0228d374067debbcffd2a1c0a6b389adee522a
+Filename: wpad-basic_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 499059
+SHA256sum: aaa83fa03790d5dc5dcfd9d693592dd792a330143cb99f0b8507320543154fdd
 Description:  This package contains a basic IEEE 802.1x/WPA Authenticator and Supplicant with WPA-PSK, 802.11r and 802.11w support.
 Provides: hostapd, wpa-supplicant, wpad-basic-any
 URL: https://w1.fi/
 
 Package: wpad-mbedtls
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1617920
-Filename: wpad-mbedtls_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 875753
-SHA256sum: 8616f9f9f0e4475028ae80b0823a80874b5f1192c38dffc0e19e8cef2a8d2c6a
+Filename: wpad-mbedtls_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 875785
+SHA256sum: 3591708ca483964e4b7b8aeaff44ac8e819876cd783a25d7c81d5948ff121477
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator and Supplicant
 Provides: hostapd, wpa-supplicant, wpad-mbedtls-any
 URL: https://w1.fi/
 
 Package: wpad-mesh-mbedtls
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libmbedtls21, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1433600
-Filename: wpad-mesh-mbedtls_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 773697
-SHA256sum: c52fe268af0c7f3e35b17c1a7c0700915914e8ae2e22057d7bd013a5d71ed2af
+Filename: wpad-mesh-mbedtls_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 773787
+SHA256sum: 374534e8dda5ca80713c5ea21bf6f5d25300c09b387c9516af4ef12fbeeee365
 Description:  This package contains a minimal IEEE 802.1x/WPA Authenticator and Supplicant (with 802.11s mesh and SAE support).
 Provides: hostapd, wpa-supplicant, wpa-supplicant-mesh, wpad-mesh, wpad-mesh-mbedtls-any
 URL: https://w1.fi/
 
 Package: wpad-mesh-openssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1443840
-Filename: wpad-mesh-openssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 774557
-SHA256sum: 6c097dc97ec95dd8410253ccdcdb1620ed5c458497e30cd5bf3299ffa81ab7ce
+Filename: wpad-mesh-openssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 774552
+SHA256sum: 5974e6a2c7622e62b24a70fc8d96c2cb51ef71399fbe801039d20bf1254c8016
 Description:  This package contains a minimal IEEE 802.1x/WPA Authenticator and Supplicant (with 802.11s mesh and SAE support).
 Provides: hostapd, wpa-supplicant, wpa-supplicant-mesh, wpad-mesh, wpad-mesh-openssl-any
 URL: https://w1.fi/
 
 Package: wpad-mesh-wolfssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1443840
-Filename: wpad-mesh-wolfssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 773300
-SHA256sum: eda8719382b56c638887fca0f8262eaa6ea42c2509f75853e79e7998080f6256
+Filename: wpad-mesh-wolfssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 773251
+SHA256sum: 4a4a5ed7366c521d7e3168e81f47a77829359016f201ac568b640c38d5483d54
 Description:  This package contains a minimal IEEE 802.1x/WPA Authenticator and Supplicant (with 802.11s mesh and SAE support).
 Provides: hostapd, wpa-supplicant, wpa-supplicant-mesh, wpad-mesh, wpad-mesh-wolfssl-any
 URL: https://w1.fi/
 
 Package: wpad-mini
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 808960
-Filename: wpad-mini_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 430408
-SHA256sum: 98f4ffb152dbc277c767302e29bc20f834809a83f8579350df87081680791a70
+Filename: wpad-mini_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 430598
+SHA256sum: 8cdc7879247406314e1f54ef27aa79268c9d1ee3612f51ccaa650af441d2bdd8
 Description:  This package contains a minimal IEEE 802.1x/WPA Authenticator and Supplicant (WPA-PSK only).
 Provides: hostapd, wpa-supplicant, wpad-mini-any
 URL: https://w1.fi/
 
 Package: wpad-openssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libopenssl-legacy, libopenssl3, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1638400
-Filename: wpad-openssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 878613
-SHA256sum: 7743551b4f8f81761fc103ad4919d7679f95e809fabbe7a03f25f5bab0c9080d
+Filename: wpad-openssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 878601
+SHA256sum: ee3a56f75853098d787e4799748c325974bbde3686c1fbffb5d1461f0b4913fb
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator and Supplicant
 Provides: hostapd, wpa-supplicant, wpad-openssl-any
 URL: https://w1.fi/
 
 Package: wpad-wolfssl
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, libwolfssl5.9.4.e624513f, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1474560
-Filename: wpad-wolfssl_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 788456
-SHA256sum: 07aa3b836fd5b547d3d20170580c70f427e26d982e5830f0abb4fb7a3dedfbc8
+Filename: wpad-wolfssl_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 788508
+SHA256sum: 81705def45ccd99b08479bd09759f4268e6c2d4c9f567878792e7546a04c7516
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator and Supplicant
 Provides: hostapd, wpa-supplicant, wpad-wolfssl-any
 URL: https://w1.fi/
 
 Package: wpad
-Version: 2025.08.26~ca266cc2-r9
-Depends: hostapd-common (= 2025.08.26~ca266cc2-r9), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
+Version: 2025.08.26~ca266cc2-r11
+Depends: hostapd-common (= 2025.08.26~ca266cc2-r11), libblobmsg-json20260213, libc, libnl-tiny1, libubus20251202, libucode20230711, libudebug, ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uloop
 License: BSD-3-Clause
 Section: net
 Architecture: mipsel_24kc
 Installed-Size: 1413120
-Filename: wpad_2025.08.26~ca266cc2-r9_mipsel_24kc.ipk
-Size: 769385
-SHA256sum: e04b48c4f9e825cd229f6c34e0b85d2d7d2c85d76365f4138a7c3a1338228a40
+Filename: wpad_2025.08.26~ca266cc2-r11_mipsel_24kc.ipk
+Size: 769423
+SHA256sum: 770f9f181835a7ab265837b1aee4281d1d30a986e2e09179fe67b0a2d25bbaaf
 Description:  This package contains a full featured IEEE 802.1x/WPA/EAP/RADIUS Authenticator and Supplicant
 Provides: hostapd, wpa-supplicant, wpad-any
 URL: https://w1.fi/
@@ -9696,8 +9696,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 378880
 Filename: wwan_2019.04.29-r6_mipsel_24kc.ipk
-Size: 10028
-SHA256sum: fff32325db142524ec0a70ecf925628c962f2456ba03257b84a6f232109f8ef5
+Size: 10007
+SHA256sum: 75b483aa032a9039589d69df45fee5601e43930d09cd63ec57e572fef633e99d
 Description:  Generic OpenWrt 3G/4G proto handler
 Provides: wwan-any
 
@@ -9751,8 +9751,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: xfrm_5_all.ipk
-Size: 1501
-SHA256sum: cd7e5a9c2da07472c87206ad6703765600d8900cb54f76e2566feb946c96036a
+Size: 1500
+SHA256sum: ae18145d0bfc3be881a339233fa8cb86136f3ac5f1618c73e88245702c6d424c
 Description:  XFRM IPsec Tunnel Interface config support (IPv4 and IPv6) in /etc/config/network.
 Provides: xfrm-any
 
@@ -9764,8 +9764,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 225280
 Filename: zlib-dev_1.3.2-r2_mipsel_24kc.ipk
-Size: 78394
-SHA256sum: 3cb198b63829d9f115f98980d6be03fc5c84625e6292aa7921b0f31d365f852f
+Size: 78395
+SHA256sum: e5e82f510f6fa6ce89d54d9f33ed8fec67740e72b767f7cc891bea798bc0a7f7
 Description:  zlib is a lossless data-compression library. This package includes the development support files.
 Provides: zlib-dev-any
 
@@ -9791,6 +9791,6 @@ Architecture: all
 Installed-Size: 10240
 Filename: zram-swap_32_all.ipk
 Size: 2738
-SHA256sum: a9d68aa4b134d98c0324b9d9c7e5548bcbc95a4e01b555082c64931878ce5174
+SHA256sum: a92de0c74f2a15889c56d492f01194985b077ca2e8176f723d9d2229b342b7fa
 Description:  A script to activate swaping on a compressed zram partition. This could be used to increase the available memory, by using compressed memory.
 Provides: zram-swap-any

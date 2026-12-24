@@ -302,8 +302,8 @@ Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 686080
 Filename: cjdns-tests_21.1-r7_mipsel_24kc.ipk
-Size: 332278
-SHA256sum: 164bf3354016629860edf4930f1d3b9c943ea37e9079a9c43203df130390929e
+Size: 332259
+SHA256sum: d7a8fc96c572bec286c40420c77bd506ad8fc717f347d0095ae991c600ffc584
 Description:  cjdns test cases
 Provides: cjdns-tests-any
 URL: https://github.com/cjdelisle/cjdns
@@ -316,8 +316,8 @@ Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 839680
 Filename: cjdns_21.1-r7_mipsel_24kc.ipk
-Size: 397007
-SHA256sum: ee4caaeaa4ee6d64f289f152e3815fcc510083cfc51166df97f8b7b7d5cc3502
+Size: 396995
+SHA256sum: 61fb7c4d14342e2af4488710a51b1df0038b98e105ad58e239823964e2639ae9
 Description:  Cjdns implements an encrypted IPv6 network using public-key cryptography for address allocation and a distributed hash table for routing. This provides near-zero-configuration networking, and prevents many of the security and scalability issues that plague existing networks.
 Provides: cjdns-any
 URL: https://github.com/cjdelisle/cjdns
@@ -330,8 +330,8 @@ Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: luci-app-cjdns_1.3-r9_mipsel_24kc.ipk
-Size: 6607
-SHA256sum: 90b41e60d20d9f6f2148c53bdae3733703c59b26c3a80672bc45c9a607117c94
+Size: 6615
+SHA256sum: 6790b2c8b643605a9cc013cdf1f731995b5d4cbdcbb0229c2ba41c1e878d4c41
 Description:  Cjdns implements an encrypted IPv6 network using public-key cryptography for address allocation and a distributed hash table for routing. This provides near-zero-configuration networking, and prevents many of the security and scalability issues that plague existing networks.
 Provides: luci-app-cjdns-any
 URL: https://github.com/cjdelisle/cjdns
@@ -358,8 +358,8 @@ Section: routing
 Architecture: all
 Installed-Size: 20480
 Filename: naywatch_1-r8_all.ipk
-Size: 2873
-SHA256sum: b178d3cc2e32f90f47aa3ffbe10f17c95b8441625c23a29ff03534d1e958c3e1
+Size: 2877
+SHA256sum: b47c788d4bbeae8b9845405d444f22e9717fa3d750a79549d37da7e4ac36a937
 Description:  Reboots or triggers watchdog if no link-local neighbor is available. Important: Be careful when you do a sysupgrade. Stop naywatch first, and make sure procd took control again of the watchdog. You can do this using 'ubus call system watchdog'. Status should be "running".
 Provides: naywatch-any
 
@@ -406,284 +406,284 @@ Provides: ohybridproxy-any
 URL: https://github.com/sbyx/ohybridproxy
 
 Package: olsrd-mod-arprefresh
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: olsrd-mod-arprefresh_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 2703
-SHA256sum: 84126ed299afaf8491ccc60a4fd4cbee0fd5dd840bb065782e96adc35c69b865
+Filename: olsrd-mod-arprefresh_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 2704
+SHA256sum: 58ed0d45dd9a50667dff14175e002fb6651aacf090837f67f1f4f14c3dffbeba
 Description:  Kernel ARP cache refresh plugin
 Provides: olsrd-mod-arprefresh-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-bmf
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: kmod-tun, libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: olsrd-mod-bmf_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 11640
-SHA256sum: 2822d7b6e41667a0e3872aede57673200f7277af05fc6e426366a960e7ef3979
+Filename: olsrd-mod-bmf_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 11630
+SHA256sum: 46e0daf4d0a60a8359cfe4b985c51e8c62f06bd0d324b528e0aa49ab42dc9250
 Description:  Basic multicast forwarding plugin
 Provides: olsrd-mod-bmf-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-dot-draw
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: olsrd-mod-dot-draw_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 4308
-SHA256sum: 920db21d4ee3c96b4229ba1512df160e780a7b52594c8c6e689ea7a0ef547b75
+Filename: olsrd-mod-dot-draw_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 4298
+SHA256sum: d126f5ac93500f007fea5e171d79e6c1246545f66d867cebaf4b852db0d94abe
 Description:  Dot topology information plugin
 Provides: olsrd-mod-dot-draw-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-dyn-gw-plain
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: olsrd-mod-dyn-gw-plain_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 2878
-SHA256sum: d3f73000eddf6de9ceb1a544d5cffc8d741b4d16f3740b668cc9b4dfa08560f3
+Filename: olsrd-mod-dyn-gw-plain_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 2881
+SHA256sum: 3853ea37cb7be9fd2b98d5dcf7592ace045dec8058a3b18a3337e02c04d61b55
 Description:  Dynamic internet gateway plain plugin
 Provides: olsrd-mod-dyn-gw-plain-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-dyn-gw
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: olsrd-mod-dyn-gw_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 4384
-SHA256sum: 7b90703936e2f3b49096bab706b1c878cbcaf2cb37dd587d613c080daadfc7fa
+Filename: olsrd-mod-dyn-gw_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 4386
+SHA256sum: 44f8b056104a7527e64926fd3713142c2b91bfd35718477728277f5e3924e804
 Description:  Dynamic internet gateway plugin
 Provides: olsrd-mod-dyn-gw-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-filtergw
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: olsrd-mod-filtergw_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 3127
-SHA256sum: bb9cc692fa3e74a00e3cdbd5d5ba9b4ff9c45c06eb1831088e30e646b5e5a932
+Filename: olsrd-mod-filtergw_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 3120
+SHA256sum: f4b60a12637fd3e5fcd1f21a4f21c298e76b71ccb269bfe1b67e4a30e671c8d3
 Description:  Filter Gateway plugin
 Provides: olsrd-mod-filtergw-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-httpinfo
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 81920
-Filename: olsrd-mod-httpinfo_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 31171
-SHA256sum: 839c2c2a32d313d7cb3a6dbd241a5e6f060fb2f0280e20e971fb194389d03f53
+Filename: olsrd-mod-httpinfo_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 31167
+SHA256sum: d867a84b74289b33352e7069daa141df9e833528f68da9bd4d9f532494001ac9
 Description:  Small informative web server plugin
 Provides: olsrd-mod-httpinfo-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-jsoninfo
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 51200
-Filename: olsrd-mod-jsoninfo_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 21562
-SHA256sum: 4083ed35195714801619e08a83fd132cb309fa6c999ec108b7a9ee447627fae4
+Filename: olsrd-mod-jsoninfo_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 21553
+SHA256sum: 32d6c1b6afa08087f5b762680e9f8fe9204869972002f3690479d424aad3aa3b
 Description:  Small informative plugin with JSON output
 Provides: olsrd-mod-jsoninfo-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-mdns
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: olsrd-mod-mdns_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 8924
-SHA256sum: f2f0bc45e6018823a09d4783638d8b571c242ceb402bf2c26399e8ccf2e4b493
+Filename: olsrd-mod-mdns_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 8922
+SHA256sum: 15c6d1006e19e5d9dd18bdb3a1dc6977f837e4098b4710193293bfced84e76fa
 Description:  MDNS/Zeroconf/Bonjour packet distribution
 Provides: olsrd-mod-mdns-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-nameservice
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: olsrd-mod-nameservice_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 10755
-SHA256sum: 5d9248b230cca432083011eaa8915ca13b5155509110005a9a61179f6ac9e448
+Filename: olsrd-mod-nameservice_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 10726
+SHA256sum: e6bcc6dd5d0adb7c103c548f37d2eabc4eaf5635ea650d22991b700981ebcaf4
 Description:  Lightweight hostname resolver plugin
 Provides: olsrd-mod-nameservice-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-netjson
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: olsrd-mod-netjson_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 12601
-SHA256sum: 29870ae1d77cd0533a6d4bb1a543262f396edfe6d985d79171147d4eeb2e30db
+Filename: olsrd-mod-netjson_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 12594
+SHA256sum: b5a4afa81308785246b0e8141ab6bc39486918efe5f3122aab62b3047e8a21cd
 Description:  netjson plugin with JSON output
 Provides: olsrd-mod-netjson-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-p2pd
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: olsrd-mod-p2pd_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 8462
-SHA256sum: 77d72a37c1e14dee792e72091c80fe9908367fa5b76f7c8dfc4a5c04d423cb1f
+Filename: olsrd-mod-p2pd_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 8455
+SHA256sum: 02a431abc20546efd3230e4bc5b45bf0e58bcf0a074e0a25c84ea2bc23a6cf5a
 Description:  Peer to Peer Discovery plugin
 Provides: olsrd-mod-p2pd-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-pgraph
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: olsrd-mod-pgraph_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 3478
-SHA256sum: dc126dda98c2770f0b9315459f03c3d47de4fb1293ab48606a7b04168a68991a
+Filename: olsrd-mod-pgraph_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 3485
+SHA256sum: 4c734a6227327a58245b5bb98600b96d223cc4e4e1dfc7e05ebc856a5c5db7c6
 Description:  output network topology for pgraph
 Provides: olsrd-mod-pgraph-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-pud
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, libgps31, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 153600
-Filename: olsrd-mod-pud_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 60278
-SHA256sum: f4e1a81bfea66f826f596413a60fbe2b70c720a347e63ffc2ebb523893545d34
+Filename: olsrd-mod-pud_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 60283
+SHA256sum: 862420230e1d34099e7653d5bcab141ffdedba5726dec0678eeb73df74a31ad0
 Description:  Position Update Distribution plugin
 Provides: olsrd-mod-pud-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-quagga
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: olsrd-mod-quagga_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 6584
-SHA256sum: 3dcedec858675329db0ce962b97f6d50a6fb6fe0bdcb947b96abed301c5bbb30
+Filename: olsrd-mod-quagga_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 6573
+SHA256sum: cbcd3b5d4699f5ee7def22e904179a373031c42faacaa2da42cea712230cc9dd
 Description:  Quagga plugin
 Provides: olsrd-mod-quagga-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-secure
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 30720
-Filename: olsrd-mod-secure_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 10604
-SHA256sum: 85dd8008a504431ae24ef56b41ac1be048bca9b9a75cc330eaf97a5f06cdeceb
+Filename: olsrd-mod-secure_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 10595
+SHA256sum: 2e3ee297db9b0dac2e981895cfa8c2cac72194925938b16ba915bf9fa905ecd1
 Description:  Message signing plugin to secure routing domain
 Provides: olsrd-mod-secure-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-sgwdynspeed
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: olsrd-mod-sgwdynspeed_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 4956
-SHA256sum: 7e41b05346675901c5c831c6ed35959402ee4e506913f12e726677db36dea2db
+Filename: olsrd-mod-sgwdynspeed_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 4957
+SHA256sum: 192ab1e4dcadd24ccffe2bf1214f15afeaab4b5a7d2f4827be0bd5f4f078668c
 Description:  Smart Gateway dynamic speed plugin
 Provides: olsrd-mod-sgwdynspeed-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-mod-watchdog
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 20480
-Filename: olsrd-mod-watchdog_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 2401
-SHA256sum: 5f188583a0b334838cebdb6af6b28202cf3722ee9eb9cb0273868bc8ca361c78
+Filename: olsrd-mod-watchdog_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 2400
+SHA256sum: ed3cbd6974fc5cb24f239401fa67a0b64fae2c9a0e6854b80bfb2b21d3fba0ca
 Description:  Watchdog plugin
 Provides: olsrd-mod-watchdog-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd-utils
-Version: 2024.06.09~d72be9ad-r3
-Depends: libc, olsrd
+Version: 2024.06.09~d72be9ad-r4
+Depends: jshn, libc, olsrd
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 10240
-Filename: olsrd-utils_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 1972
-SHA256sum: 64d81fd65eab9597f4ab25d0bebb4ca9ba707f7b717f30fc2074decce27da931
+Filename: olsrd-utils_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 2163
+SHA256sum: da8ff81664515e2b58d8643382251f1c2c4d4e6b1100091a46096249c820f206
 Description:  Utils for OLSRD
 Provides: olsrd-utils-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: olsrd
-Version: 2024.06.09~d72be9ad-r3
+Version: 2024.06.09~d72be9ad-r4
 Depends: ip6tables, iptables, libc, libpthread, libubus20251202
 License: BSD-3-Clause
 Section: routing
 Architecture: mipsel_24kc
 Installed-Size: 296960
-Filename: olsrd_2024.06.09~d72be9ad-r3_mipsel_24kc.ipk
-Size: 126806
-SHA256sum: 6d8e4951d42a494f028de2e4e275be4be4cea2e10ef620505a3b3110ac78d820
+Filename: olsrd_2024.06.09~d72be9ad-r4_mipsel_24kc.ipk
+Size: 126813
+SHA256sum: d16f4f7f2f0a946331eb6b9fbafd676d12669c9a6ee4b025a1b0d8055912118a
 Description:  OLSR (Optimized Link State Routing) daemon
 Provides: olsrd-any
-URL: http://www.olsr.org/
+URL: https://www.olsr.org/
 
 Package: opennds
 Version: 10.3.1-r3

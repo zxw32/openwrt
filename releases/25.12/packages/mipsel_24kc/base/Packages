@@ -6,8 +6,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: 464xlat_13_mipsel_24kc.ipk
-Size: 4858
-SHA256sum: 88d4c46352f56bc9ac5f049d113872f2b5d911d5b9c12a743bb48a56dfb2b177
+Size: 4855
+SHA256sum: 303df6364991e2893b2d3f7b3957d28fb5df61dfc46d880dfaf8956b36b5429d
 Description:  464xlat provides support to deploy limited IPv4 access services to mobile and wireline IPv6-only edge networks without encapsulation (RFC6877)
 Provides: 464xlat-any
 
@@ -19,8 +19,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: 6in4_29_all.ipk
-Size: 2729
-SHA256sum: a550bccd6f22564ecf53a02e1bb0548b23c5e5d2a6f2e3474cb3e11da17adfd7
+Size: 2727
+SHA256sum: 5a7b78f5b1ed1dbf8e6bb5bec765eb03c75387abfcd1c368af0e59dfa232ccfe
 Description:  Provides support for 6in4 tunnels in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
 Provides: 6in4-any
 
@@ -32,8 +32,8 @@ Section: net
 Architecture: all
 Installed-Size: 20480
 Filename: 6rd_13_all.ipk
-Size: 3639
-SHA256sum: d149188fe19dd724f851847c4b0fefa6081a882b7e11914b248634096b1b76e8
+Size: 3640
+SHA256sum: 94e23cb3522edc7c78a937ba545e39b73567d39a12e2841d7cd0d52b23dbdf13
 Description:  Provides support for 6rd tunnels in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
 Provides: 6rd-any
 
@@ -45,8 +45,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: 6to4_13_all.ipk
-Size: 1874
-SHA256sum: 19de2edf9b607967f164b4de6c5983dcbbb25275cccdf2806a24058a14c3b029
+Size: 1873
+SHA256sum: a28fe488fba937470e6fc75922e4ee4631a838a453030ba2f1a5b1d325874f3d
 Description:  Provides support for 6to4 tunnels in /etc/config/network. Refer to https://openwrt.org/docs/guide-user/base-system/basic-networking configuration details.
 Provides: 6to4-any
 
@@ -57,8 +57,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: adb-enablemodem_2017.03.05-r1_mipsel_24kc.ipk
-Size: 1589
-SHA256sum: 35b5deb6af59d38d87ec2b395c4287c1aadb67e233db73371c40ac1b12ebbd24
+Size: 1594
+SHA256sum: abd574987af3b90db1ee471d25492e69c0650815983521546ab3f021d3f29aca
 Description:  Enable modem via adb
 Provides: adb-enablemodem-any
 
@@ -360,8 +360,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 542720
 Filename: ath10k-firmware-qca4019-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 430099
-SHA256sum: 39afff55c6b2fb93af28f17d4dd2dd18e6605fccbfb36c9960561f9f859c3b5a
+Size: 430106
+SHA256sum: 53d8c554cfa297eac4d0d8279b29a2eaa94f53ca1a46ae53cfa9a813fcc2c6c3
 Description:  Alternative ath10k firmware for IPQ4019 radio from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca4019, ath10k-firmware-qca4019-ct, ath10k-firmware-qca4019-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -373,8 +373,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 491520
 Filename: ath10k-firmware-qca4019-ct-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 384609
-SHA256sum: 55e82c5771ee23ff0c8dd9910d28efdd5270fc1e08a2e0f43d8475f3a735f77f
+Size: 384612
+SHA256sum: bf8565e95df01bfa0d84a38cf55f62112b04b7a74a4730eb3c8aa408227e6cd2
 Description:  Alternative ath10k firmware for IPQ4019 radio from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. This firmware lacks a lot of features that ath10k does not use, saving a lot of resources. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca4019, ath10k-firmware-qca4019-ct, ath10k-firmware-qca4019-ct-htt-any
 
@@ -385,8 +385,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 542720
 Filename: ath10k-firmware-qca4019-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 430283
-SHA256sum: 4c44f725190f25c4c15110846a88047a89641ac142311545b751abae89c4334c
+Size: 430280
+SHA256sum: 676682f8bff62e5d05ffb9534345e00900d341c787e34afc7dcac804199353cd
 Description:  Alternative ath10k firmware for IPQ4019 radio from Candela Technologies. Enables IBSS and other features. Works with standard or ath10k-ct driver. See: http://www.candelatech.com/ath10k-10.4.php
 Provides: ath10k-firmware-qca4019, ath10k-firmware-qca4019-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -437,8 +437,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 225280
 Filename: ath10k-firmware-qca9887-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 188711
-SHA256sum: 9d7864552b607eaa7cdb36b2e252d4591310d6d4f9dcc0bf1b085f26afe77383
+Size: 188706
+SHA256sum: 7a0fc14ab50c61b8c299023001bf69656635a54ac08974dc51469d3828f2853f
 Description:  Alternative ath10k firmware for QCA9887 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and fixes .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.1.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9887, ath10k-firmware-qca9887-ct, ath10k-firmware-qca9887-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -451,7 +451,7 @@ Architecture: mipsel_24kc
 Installed-Size: 225280
 Filename: ath10k-firmware-qca9887-ct_2023.04.04-r1_mipsel_24kc.ipk
 Size: 188847
-SHA256sum: 9dea33340d0ccda804499824245eb49f3d72571cf419c342c029dfe36e8a14c7
+SHA256sum: 612e33602e7f43dbb615758470c6831d71eab95fb4534e61ebdc7e062f411c7e
 Description:  Alternative ath10k firmware for QCA9887 from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.1.php This firmware conflicts with the standard 9887 firmware, so select only one.
 Provides: ath10k-firmware-qca9887, ath10k-firmware-qca9887-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -476,8 +476,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 624640
 Filename: ath10k-firmware-qca9888-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 467015
-SHA256sum: 10aacc94f6e062c78f26e5c15636b3b161f26e838e94382e5296f03b01fbef3d
+Size: 467019
+SHA256sum: a9dfae1cdf738a82adbff950411d4a99f3f5a12230b2a2031bff88f8b34a13ec
 Description:  Alternative ath10k firmware for QCA9886 and QCA9888 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9888, ath10k-firmware-qca9888-ct, ath10k-firmware-qca9888-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -489,8 +489,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 563200
 Filename: ath10k-firmware-qca9888-ct-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 417367
-SHA256sum: 0b24f472eed7895dd02332f9359eeaaabaf32e297a2a1804e3222f59e591c3d4
+Size: 417363
+SHA256sum: d9a9799f19a73477f66be89e27b2fbd556120fa2418f63e00a2544394a93f722
 Description:  Alternative ath10k firmware for QCA9886 and QCA9888 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. This firmware lacks a lot of features that ath10k does not use, saving a lot of resources. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9888, ath10k-firmware-qca9888-ct, ath10k-firmware-qca9888-ct-htt-any
 
@@ -501,8 +501,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 624640
 Filename: ath10k-firmware-qca9888-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 467070
-SHA256sum: 490a9aae9fb51119144aae49b8f71e90e586a61118ddc4b9cb76872f37d2be6a
+Size: 467059
+SHA256sum: e5a05a1e94698427ca43458575c291dc5d7e4269283c2407620f7351edb8cfb2
 Description:  Alternative ath10k firmware for QCA9886 and QCA9888 from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware conflicts with the standard 9886 and 9888 firmware, so select only one.
 Provides: ath10k-firmware-qca9888, ath10k-firmware-qca9888-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -527,8 +527,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 215040
 Filename: ath10k-firmware-qca988x-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 183099
-SHA256sum: 964bbdd967ced2ddffa996b279e0e42970fa98e326d9274b603d880a0d720637
+Size: 183103
+SHA256sum: cf22b84069e1787186b592dae82cc2728a58d10333a46728975be26eb2d04fc6
 Description:  Alternative ath10k firmware for QCA988X from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and fixes .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.1.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca988x, ath10k-firmware-qca988x-ct, ath10k-firmware-qca988x-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -540,8 +540,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 215040
 Filename: ath10k-firmware-qca988x-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 183256
-SHA256sum: 92f72a12f60fbacf6121a1e50c4e0108a4dfc5f7469c7591486c1d3ef5fad47a
+Size: 183253
+SHA256sum: 547057a589f91b6fa0730879d881dc6be925a4c9c8a22802ef1ed86f7e08db78
 Description:  Alternative ath10k firmware for QCA988X from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.1.php This firmware will NOT be used unless the standard ath10k-firmware-qca988x is un-selected since the driver will try to load firmware-5.bin before firmware-2.bin
 Provides: ath10k-firmware-qca988x, ath10k-firmware-qca988x-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -566,8 +566,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 624640
 Filename: ath10k-firmware-qca9984-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 461997
-SHA256sum: e65acbbcf64a05ab3ce897cb17c85251dc733c037e9f0bffd5ef175cbfa21d9c
+Size: 461986
+SHA256sum: 6e7a249a1129c29ac2231a2cea66317cbbc5371dbdf64dfb491ff164db24d642
 Description:  Alternative ath10k firmware for QCA9984 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9984, ath10k-firmware-qca9984-ct, ath10k-firmware-qca9984-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -579,8 +579,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 542720
 Filename: ath10k-firmware-qca9984-ct-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 398205
-SHA256sum: 7244cefef4a0c6eca9f694b7535d9addb42b8baa52b5e4d62f2ff4cdc8c566ba
+Size: 398184
+SHA256sum: 216e3e4415649eea4318dfc6dd4ab1d0202004e06ac904c515fba85b28a0901e
 Description:  Alternative ath10k firmware for QCA9984 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. This firmware lacks a lot of features that ath10k does not use, saving a lot of resources. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca9984, ath10k-firmware-qca9984-ct, ath10k-firmware-qca9984-ct-htt-any
 
@@ -592,7 +592,7 @@ Architecture: mipsel_24kc
 Installed-Size: 624640
 Filename: ath10k-firmware-qca9984-ct_2023.04.04-r1_mipsel_24kc.ipk
 Size: 462100
-SHA256sum: 38fe6cf24255eadbad2cb3530ef2c138ccab56e867e7e7909f70f826840ea288
+SHA256sum: 612828b075ff243a439ff62faf34a29eaf4c41a547985a3dbc10f86f606c7dfb
 Description:  Alternative ath10k firmware for QCA9984 from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware conflicts with the standard 9984 firmware, so select only one.
 Provides: ath10k-firmware-qca9984, ath10k-firmware-qca9984-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -617,8 +617,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 563200
 Filename: ath10k-firmware-qca99x0-ct-full-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 430890
-SHA256sum: ade7c6826214f60cb080ae5c60de05d7e3c186eb0c04417f590d19ab2b10acd7
+Size: 430884
+SHA256sum: 21d4e38ddfb130fc67d9030d63d58c0fb74fb930993400fde5e6903c9b046bb4
 Description:  Alternative ath10k firmware for QCA99x0 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca99x0, ath10k-firmware-qca99x0-ct, ath10k-firmware-qca99x0-ct-full-htt-any
 URL: https://www.candelatech.com/ath10k.php
@@ -630,8 +630,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 512000
 Filename: ath10k-firmware-qca99x0-ct-htt_2023.04.04-r1_mipsel_24kc.ipk
-Size: 390120
-SHA256sum: fee7d0311afea5e81de38923cfc00576d152b582a2c395b219b96fa3d7b2b5f6
+Size: 390115
+SHA256sum: 370e0e32a570c4e7bff6fb1e1f7d2e36ea49b616244ac3ee13e6737022fe6f07
 Description:  Alternative ath10k firmware for QCA99x0 from Candela Technologies. Uses normal HTT TX data path for management frames, which improves stability in busy networks and may be required for .11r authentication. This firmware lacks a lot of features that ath10k does not use, saving a lot of resources. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware selects and requires the ath10k-ct driver.
 Provides: ath10k-firmware-qca99x0, ath10k-firmware-qca99x0-ct, ath10k-firmware-qca99x0-ct-htt-any
 
@@ -642,8 +642,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 563200
 Filename: ath10k-firmware-qca99x0-ct_2023.04.04-r1_mipsel_24kc.ipk
-Size: 431008
-SHA256sum: 09c021c4e86ff44ada6167b798d32cf146bbd4afcced8b56d23f9a26a4248b5d
+Size: 431011
+SHA256sum: ca1bfdd40d6ad176c8541235a95c7a1bacc729b6ca0c69c97361fa967bcc55eb
 Description:  Alternative ath10k firmware for QCA99x0 from Candela Technologies. Enables IBSS and other features. See: http://www.candelatech.com/ath10k-10.4.php This firmware conflicts with the standard 99x0 firmware, so select only one.
 Provides: ath10k-firmware-qca99x0, ath10k-firmware-qca99x0-ct-any
 URL: https://www.candelatech.com/ath10k.php
@@ -878,10 +878,10 @@ Depends: ar, libc, objdump
 License: GPL-3.0+
 Section: devel
 Architecture: mipsel_24kc
-Installed-Size: 7239680
+Installed-Size: 7229440
 Filename: binutils_2.45.1-r1_mipsel_24kc.ipk
-Size: 1234100
-SHA256sum: 8519ed323ac3c9feeeb623ed9b7607b213b02d11ceff345194e56860fd7fd9b8
+Size: 1226032
+SHA256sum: 12f284104cd501ae22442dc0bc00d035c38fd827b86ecd45cd96921363ab97cc
 Description:  The Binutils package contains a linker, an assembler, and other tools for handling object files
 Provides: binutils-any
 Alternatives: 200:/usr/bin/strings:/usr/bin/binutils-strings
@@ -1406,8 +1406,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 419840
 Filename: busybox_1.37.0-r8_mipsel_24kc.ipk
-Size: 216091
-SHA256sum: 5e8069b166bd638399fcc937cdf05d526a448ccbf343e270c6857c3c24f17506
+Size: 216087
+SHA256sum: 5f1bdf820d70e4fb66fa070a26f38ab978ab87ce9926442df845c57d7b277b95
 Description:  The Swiss Army Knife of embedded Linux. It slices, it dices, it makes Julian Fries.
 Provides: busybox-any
 URL: http://busybox.net/
@@ -1557,7 +1557,7 @@ Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: cli_14_mipsel_24kc.ipk
 Size: 16107
-SHA256sum: 22e02dcb623950a646074e89e3400e29746a2cec024fd3d7e509cc84e5f7e0f6
+SHA256sum: dfda8ed5aa4e36847f2a3dbe013161d5c0fbe55f11d53962a148fdb57a48e39c
 Description:  OpenWrt CLI
 Provides: cli-any
 
@@ -1582,8 +1582,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: ct-bugcheck_2016.07.21_mipsel_24kc.ipk
-Size: 2544
-SHA256sum: cf6bd5e8e2fb7547f8d6aa265701a304ada1367092f830076a4712032464e953
+Size: 2546
+SHA256sum: 0263536f48efe55d01a1dbc221755d9d765d96f9385ac3ef632f852d073a54fa
 Description:  Scripts to check for bugs (like firmware crashes) and package them for reporting. Currently this script only checks for ath10k firmware crashes. Once installed, you can enable this tool by creating a file called /etc/config/bugcheck with the following contents: DO_BUGCHECK=1 export DO_BUGCHECK
 Provides: ct-bugcheck-any
 
@@ -1842,7 +1842,7 @@ Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: cypress-nvram-4339-sdio_7_mipsel_24kc.ipk
 Size: 1848
-SHA256sum: f82e72f50e7fe41475d9426983232444c2827d70867c873049ab694dafac78d4
+SHA256sum: 704aad84cf2e0a2581d293bc3a999e139185d94f20589268cd4a062ac997c177
 Description:  BCM4339 SDIO NVRAM
 Provides: cypress-nvram-4339-sdio-any
 
@@ -1938,8 +1938,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: ds-lite_9_all.ipk
-Size: 2156
-SHA256sum: 3fc54b5d1b9ddd66e2b3c602b4559d18152987a18da4056ad01aa2b4a9912e99
+Size: 2154
+SHA256sum: 3da2d868725d678833acfaf36fdb8ffa49e25dbf0a06a09afcc2deba4d364f0d
 Description:  Provides support for IPv4 over IPv6 (RFC2473 and DS-Lite) in /etc/config/network. Refer to http://wiki.openwrt.org/doc/uci/network for configuration details.
 Provides: ds-lite-any
 
@@ -1972,15 +1972,15 @@ Provides: dumpe2fs-any
 URL: http://e2fsprogs.sourceforge.net/
 
 Package: dumpimage
-Version: 2025.10-r2
+Version: 2025.10-r3
 Depends: libc
 License: GPL-2.0 GPL-2.0+
 Section: boot
 Architecture: mipsel_24kc
 Installed-Size: 143360
-Filename: dumpimage_2025.10-r2_mipsel_24kc.ipk
-Size: 75317
-SHA256sum: 34f978872b35175b14f14c408b9f7b172906791535ae115905da7aff52d242e1
+Filename: dumpimage_2025.10-r3_mipsel_24kc.ipk
+Size: 75318
+SHA256sum: 78ca5021a400f25ca98c8340344d82b2715cc0043d89a5a2d7e772691798cbe1
 Description:  dumpimage lists and extracts data from U-Boot images. If -l is specified, dumpimage lists the components in image.Otherwise, dumpimage extracts the component at position to outfile.
 Provides: dumpimage-any
 URL: http://www.denx.de/wiki/U-Boot
@@ -2048,8 +2048,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 256000
 Filename: ead_3_mipsel_24kc.ipk
-Size: 127933
-SHA256sum: ff66ed1be32d3d7c118f3f78a2be3abbf6afc553ff91693f396e9fca5c13abd7
+Size: 127930
+SHA256sum: 1cc1dd07843990bb32f43976fb569446cfec3eb5f7906a7e2150ec171a9c8165
 Description:  Provides remote access to your device even if IP and firewall configuration settings are defunct
 Provides: ead-any
 URL: http://bridge.sourceforge.net/
@@ -2317,15 +2317,15 @@ Provides: findfs-any
 URL: https://www.kernel.org/pub/linux/utils/util-linux/
 
 Package: fit-check-sign
-Version: 2025.10-r2
+Version: 2025.10-r3
 Depends: libc
 License: GPL-2.0 GPL-2.0+
 Section: boot
 Architecture: mipsel_24kc
 Installed-Size: 143360
-Filename: fit-check-sign_2025.10-r2_mipsel_24kc.ipk
+Filename: fit-check-sign_2025.10-r3_mipsel_24kc.ipk
 Size: 74774
-SHA256sum: fc0d3f83f7973549387516819549195055eccc82b20371e45f5737278e236a1d
+SHA256sum: 8592f5ba8fa216797eee6defe308eb7f1590f394c45399b74fa00515d98c590a
 Description:  fit_check_sign validates uImage.FIT hashes and signatures
 Provides: fit-check-sign-any
 URL: http://www.denx.de/wiki/U-Boot
@@ -2353,7 +2353,7 @@ Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: fritz-caldata_4_mipsel_24kc.ipk
 Size: 3702
-SHA256sum: 47e3c205f23dcbd1424969d3624846525ba65884496ff8dda02a6bb631e5b0c6
+SHA256sum: 9c5868fdcc73114d57afff72e9ae3d60ced0b2140d186c81d87cad6640af444b
 Description:  Utility to extract the zlib compress calibration data from flash.
 Provides: fritz-caldata-any
 
@@ -2364,8 +2364,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: fritz-tffs-nand_4_mipsel_24kc.ipk
-Size: 4540
-SHA256sum: 07e883c298e8467270191760dc480da142a820dcf694a9637927faaf47532d51
+Size: 4538
+SHA256sum: 935f10b27f4119a2637016a35e7cf23e70b949c40c6904648570399bbddb8467
 Description:  Utility to partially read the TFFS filesystems on NAND flash.
 Provides: fritz-tffs-nand-any
 
@@ -2376,8 +2376,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: fritz-tffs_4_mipsel_24kc.ipk
-Size: 3520
-SHA256sum: c8cc030f42c87bee4843b79f2516821be004c18d0ed20efb8ad7b0e830e0da0d
+Size: 3525
+SHA256sum: c22391579d230cc5b0e02ced3543c2a4412114eaf08b66fec2e32d3aa4149c85
 Description:  Utility to partially read the TFFS filesystems.
 Provides: fritz-tffs-any
 
@@ -2403,8 +2403,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: fxload_1.0.29-r1_mipsel_24kc.ipk
-Size: 8273
-SHA256sum: bd28e93e71e6392af848634450c811d19e18a5487cf923d1d656a606600d9fbf
+Size: 8265
+SHA256sum: 3e4f0c21c9bc737570979368ec6140477079e54a9df8e7a56ed013f72a526b50
 Description:  This program is conveniently able to download firmware into FX, FX2, and FX2LP EZ-USB devices, as well as the original AnchorChips EZ-USB. It is intended to be invoked by hotplug scripts when the unprogrammed device appears on the bus.
 Provides: fxload-any
 URL: https://linux-hotplug.sourceforge.net
@@ -2499,8 +2499,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: gre_13_all.ipk
-Size: 2394
-SHA256sum: 3d9b6f912cb04f7050460d8a4b83ba96ee791e652b4e658b3afc400feeed720c
+Size: 2404
+SHA256sum: 9306e001b252d0c3799f8b769319bc22e84a48ae70a2b20d7440efc4e652300e
 Description:  Generic Routing Encapsulation config support (IPv4 and IPv6) in /etc/config/network.
 Provides: gre-any, grev4, grev6
 
@@ -2842,8 +2842,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: ipip_4_all.ipk
-Size: 1703
-SHA256sum: e64757302fec1e68c9ddaed4a50ead91f3720d7bda0f4bbd6fd48ec46776333a
+Size: 1707
+SHA256sum: 2c482a3fff0366dc575d00fc34de703e83c7908f544786b7de880d95b5b242fb
 Description:  IP in IP Tunnel config support in /etc/config/network.
 Provides: ipip-any
 
@@ -2924,8 +2924,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: iwcap_1_mipsel_24kc.ipk
-Size: 5169
-SHA256sum: 483df94866c3fe6005136af3840e16afadef842d42b3b769992eb97809530b1d
+Size: 5161
+SHA256sum: bae7f0bdd145a7fdd77cfc195b934a08bcd0afb13fb346e51d0d206f39e52bc5
 Description:  The iwcap utility receives radiotap packet data from wifi monitor interfaces and outputs it to pcap format. It gathers recived packets in a fixed ring buffer to dump them on demand which is useful for background monitoring. Alternatively the utility can stream the data to stdout to act as remote capture drone for Wireshark or similar programs.
 Provides: iwcap-any
 
@@ -3369,8 +3369,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: ledhwbmon_6.12.122-r1_mipsel_24kc.ipk
-Size: 2532
-SHA256sum: 0986cba5582f1778f8e23cf7eab81ccb18ab9b8c25cd5f2aabf7694d840ec8d0
+Size: 2533
+SHA256sum: 67be96988ffed0f3bce049ac4a5fb49a05b1fb39891ba9a3df7221a71ebce9f7
 Description:  This program monitors LED brightness level changes having its origin in hardware/firmware, i.e. outside of kernel control. A timestamp and brightness value is printed each time the brightness changes.
 Provides: ledhwbmon-any
 URL: http://www.kernel.org
@@ -3383,8 +3383,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: ledumon_6.12.122-r1_mipsel_24kc.ipk
-Size: 2359
-SHA256sum: dcbfa648a83f6b2d829ba8192f350c0ca0d903821fa8ecfaa802b07ca7ffdea3
+Size: 2363
+SHA256sum: cdb57ca05e8a39a7bd375bda0eabdc227860011518c792090c701557553e0967
 Description:  This program creates a new userspace LED class device and monitors it. A timestamp and brightness value is printed each time the brightness changes.
 Provides: ledumon-any
 URL: http://www.kernel.org
@@ -3397,8 +3397,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: libasm1_0.192-r1_mipsel_24kc.ipk
-Size: 11254
-SHA256sum: be5e09137e41444d52dc7ea6243b4f8d8ef43159e5fd112627d3f2e546f5bef5
+Size: 11250
+SHA256sum: e04e34564f9c5728c1ee22dc7fc4d10a84e4917c7080b9364df3843da6dddb7c
 Description:  ELF manipulation libraries (libasm)
 Provides: libasm, libasm-any
 ABIVersion: 1
@@ -3597,8 +3597,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 460800
 Filename: libdw1_0.192-r1_mipsel_24kc.ipk
-Size: 210602
-SHA256sum: 606e8def5fca71a2efcadc2a90f67e349b8519e3f2e037c04eb82b6817e1fc3e
+Size: 210612
+SHA256sum: 1c0d03d2c9097250458b3fdbdd0c48947cfcfab9d87828c057a16d77531a5241
 Description:  ELF manipulation libraries (libdw)
 Provides: libdw, libdw-any
 ABIVersion: 1
@@ -3627,8 +3627,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: libelf1_0.192-r1_mipsel_24kc.ipk
-Size: 38496
-SHA256sum: 3b63ca334420fccd96cc581ae1f5b8746ff843ce11384f69b6a9dbc237da7aed
+Size: 38501
+SHA256sum: 3b76a78ab74681b670fbb623c9bc4e4e276068f8b1aa8e17bc687dac74fcdf0f
 Description:  ELF manipulation libraries (libelf)
 Provides: libelf, libelf-any
 ABIVersion: 1
@@ -4077,8 +4077,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 983040
 Filename: libncurses-dev_6.4-r3_mipsel_24kc.ipk
-Size: 264281
-SHA256sum: d3f972c95fba933a3bc6a4866ab135dfa98523e5cf8704bc82a8831f0a8cb1cd
+Size: 264275
+SHA256sum: 5b5828d5a715e84405b835bef725eeef34c3ab30e83ce0ef07809f2d47d06abe
 Description:  Development files for the ncurses library
 Provides: libncurses-dev-any
 
@@ -4365,8 +4365,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 4597760
 Filename: libopenssl3_3.5.10-r1_mipsel_24kc.ipk
-Size: 1737183
-SHA256sum: 6a3c6f4e9e87cc3a89f729ad218cd3b90931e833cb08e83190d91a8ad92e06b8
+Size: 1737182
+SHA256sum: a554311b88e03f7f54497ee741c527d8755777b6cd26423b13a31c11d1f4bfa6
 Description:  The OpenSSL Project is a collaborative effort to develop a robust, commercial-grade, full-featured, and Open Source toolkit implementing the Transport Layer Security (TLS) protocol as well as a full-strength general-purpose cryptography library. This package contains the OpenSSL shared libraries, needed by other programs.
 Provides: libopenssl, libopenssl-any
 ABIVersion: 3
@@ -5213,8 +5213,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 71680
 Filename: libwolfssl-benchmark_5.9.4-r1_mipsel_24kc.ipk
-Size: 27536
-SHA256sum: 4f74434cd9a5039472eb0ec6c7f0dd6b7c6ba8f9fb8e1208674e20ca44308aea
+Size: 27532
+SHA256sum: f9f37a7cc57196f9b33b49a8edf95f77de4e95938591e9e0708b6cbc359e0a9d
 Description:  This is the wolfssl benchmark utility.
 Provides: libwolfssl-benchmark-any
 URL: http://www.wolfssl.com/
@@ -5227,8 +5227,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 1433600
 Filename: libwolfssl5.9.4.e624513f_5.9.4-r1_mipsel_24kc.ipk
-Size: 639597
-SHA256sum: 5de854d33c5148016aa9e8638376982ff2acf44127feb50132721c795179c40d
+Size: 639611
+SHA256sum: 483cabc0cbda0823a078862283f6d5058eb1ba7792e06dd7a300ccc505ca78a2
 Description:  wolfSSL (formerly CyaSSL) is an SSL library optimized for small footprint, both on disk and for memory use.
 Provides: libcyassl, libcyassl5.9.4.e624513f, libwolfssl, libwolfssl-any
 ABIVersion: 5.9.4.e624513f
@@ -5300,8 +5300,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 276480
 Filename: lldpd_1.0.22-r1_mipsel_24kc.ipk
-Size: 125936
-SHA256sum: a5795a1ab7217209ac92fdd3b357de59b01a193ca03ec9a7ac0ca2a264ebd693
+Size: 125901
+SHA256sum: 46b79283f0f80b1fce18cff91ed1d09ca1ef6e0bf292a60078d7f628dec730ca
 Description:  LLDP (Link Layer Discovery Protocol) is an industry standard protocol designed to supplant proprietary Link-Layer protocols such as Extreme's EDP (Extreme Discovery Protocol) and CDP (Cisco Discovery Protocol). The goal of LLDP is to provide an inter-vendor compatible mechanism to deliver Link-Layer notifications to adjacent network devices.
 Provides: lldpd-any
 URL: https://lldpd.github.io/
@@ -5511,8 +5511,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: map_7_mipsel_24kc.ipk
-Size: 7709
-SHA256sum: 37ce22a48fc999fa9afe413295f6693f9d8745ad851aa7987c07f32507930427
+Size: 7708
+SHA256sum: 0a303c7d24a6516e1a93f618a2ffe808c03156b3c73ba2370d5d53efbebae84c
 Description:  Provides support for MAP-E (RFC7597), MAP-T (RFC7599) and Lightweight 4over6 (RFC7596) in /etc/config/network. MAP combines address and port translation with the tunneling of IPv4 packets over an IPv6 network
 Provides: map-any, map-t
 
@@ -5923,7 +5923,7 @@ Architecture: mipsel_24kc
 Installed-Size: 675840
 Filename: nftables-nojson_1.1.6-r2_mipsel_24kc.ipk
 Size: 267125
-SHA256sum: e2cc9dedf3b7d9a435bf10337b4ee508ee7c8acbad1f1b35ec0c93f3bd81b7d8
+SHA256sum: 5a5777866d2334711cfd773f38f4efe96cec2e796e0ab161d1cbc597c83e86ed
 Description:  nftables userspace utility no JSON support
 Provides: nftables, nftables-nojson-any
 URL: http://netfilter.org/projects/nftables/
@@ -6169,8 +6169,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 51200
 Filename: omnia-mcutool_2024.08.05~3833ade1-r1_mipsel_24kc.ipk
-Size: 21928
-SHA256sum: 204176f3258fe27aa75398995ce8245a45a77efee6bb76738b1c0e34fb1257c9
+Size: 21925
+SHA256sum: 11894e896deabd09a45da30c57a2908308d7050cf5787463415c3e622b0554b5
 Description:  The omnia-mcutool utility is mainly used to upgrade the firmware on the microcontroller on the Turris Omnia router. It can also show state of MCU settings and configure MCU options (GPIOs, LEDs, power).
 Provides: omnia-mcutool-any
 URL: https://gitlab.nic.cz/turris/omnia-mcutool
@@ -6210,8 +6210,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: p54-pci-firmware_1_mipsel_24kc.ipk
-Size: 24368
-SHA256sum: 254e49c014ee51ac45e4cee4c769ac04c6298a4f74452aef54c1ba7822fa887e
+Size: 24365
+SHA256sum: e319fd5d9bd9c0c7975b9338623d18e0185d3facd5fe7bf996f272104de47d68
 Description:  p54-pci firmware
 Provides: p54-pci-firmware-any
 URL: https://daemonizer.de/prism54/prism54-fw
@@ -6223,8 +6223,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: p54-spi-firmware_1_mipsel_24kc.ipk
-Size: 27555
-SHA256sum: 27fa358542d0fc9865bd71caeb5b5b90e140e87cfb2a7c30a1e85982e420f7d5
+Size: 27558
+SHA256sum: 7348d9e2800997eaa8b92b90d4724cebbe699cae5ba02f129dd1ea3bb4572e37
 Description:  p54-spi firmware
 Provides: p54-spi-firmware-any
 URL: https://daemonizer.de/prism54/prism54-fw
@@ -6236,8 +6236,8 @@ Section: firmware
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: p54-usb-firmware_1_mipsel_24kc.ipk
-Size: 24664
-SHA256sum: 4e41405cfb615d31eb0837b6ec72347417de29057413613ebf6e32eb260bb4fd
+Size: 24665
+SHA256sum: 89338e149678eb4008481c5ce7640d423cafe828960ad429348942e71d0b8472
 Description:  p54-usb firmware
 Provides: p54-usb-firmware-any
 URL: https://daemonizer.de/prism54/prism54-fw
@@ -6264,8 +6264,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: pkgen_1_mipsel_24kc.ipk
-Size: 2803
-SHA256sum: 130ef35f44e9f76456df5aac29444346dff627e02993f478ed607387130067fc
+Size: 2801
+SHA256sum: d3766ecc52cb4c4594c7e6c7c6d0cd66785669d237aa398afd56d6c0b4a84ee9
 Description:  ucode script for generating public keys/certificates
 Provides: pkgen-any
 
@@ -6619,8 +6619,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: provision_1_mipsel_24kc.ipk
-Size: 2942
-SHA256sum: f6502ebcb29ca8ea742f30c59efef5462f6b31693180603658ab59732254163e
+Size: 2947
+SHA256sum: d830ce327ee00f0a2001de3890daaff391ce82f24d88b5f599fd3ec70cd36fe1
 Description:  Utility for managing device provisioning data
 Provides: provision-any
 
@@ -6632,8 +6632,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: px5g-mbedtls_13_mipsel_24kc.ipk
-Size: 5941
-SHA256sum: 201559243519f61cddf802d6193aa235c6a843c164e00616a3197ed2450f5987
+Size: 5950
+SHA256sum: f76156f7a567d7b66463e76bacb2035f31fbdefb3e4202b3a70d48612d79cf5c
 Description:  Px5g is a tiny standalone X.509 certificate generator. It suitable to create key files and certificates in DER and PEM format for use with stunnel, uhttpd and others.
 Provides: px5g, px5g-mbedtls-any
 
@@ -6645,8 +6645,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 174080
 Filename: px5g-standalone_13_mipsel_24kc.ipk
-Size: 87239
-SHA256sum: 358ef256c0d68e0d51e390aacb324948de86e5397d425490f205277c11b22a96
+Size: 87230
+SHA256sum: 28b2cea592697618b1377ca7fd7db754506a3326dd9ec7ee8de0d8a6a197dc2b
 Description:  Px5g is a tiny standalone X.509 certificate generator. It suitable to create key files and certificates in DER and PEM format for use with stunnel, uhttpd and others.
 Provides: px5g-standalone-any
 
@@ -6658,8 +6658,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: px5g-wolfssl_9_mipsel_24kc.ipk
-Size: 5335
-SHA256sum: 1ebb80b2ce1c9d7a02cdbe45f4975304ed957c75ed00644a948cc39cbc36427f
+Size: 5330
+SHA256sum: 2979094017574683a2eb2e96a98fbb121578faab9551a6ad6da10aac425ad030
 Description:  Px5g is a tiny X.509 certificate generator. It suitable to create key files and certificates in DER and PEM format for use with stunnel, uhttpd and others.
 Provides: px5g, px5g-wolfssl-any
 
@@ -6671,8 +6671,8 @@ Section: net
 Architecture: all
 Installed-Size: 40960
 Filename: qos-scripts_1.3.1-r33_all.ipk
-Size: 7283
-SHA256sum: a02239f3c6c45350de71292eaba62678d6d404a68cacb42e06d1f3c29749f1f6
+Size: 7284
+SHA256sum: aa0452b099ab25ed5265870b5c50f1118ff5511b21dddce09bc0d8c0d175639a
 Description:  A set of scripts that abstract QoS configuration into a simple configuration file supporting stanzas that specify any number of QoS entries.
 Provides: qos-scripts-any
 
@@ -6806,8 +6806,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: resolveip_2_mipsel_24kc.ipk
-Size: 2505
-SHA256sum: f051ec0fa11c2e1fe74bf9f2274f753cc5b3e0da4b86fe5afdabfb93cd8ef05d
+Size: 2509
+SHA256sum: 28c28f028ab7551ea5a030fa1ecb9fe550ae934128ef74e7364a5e6035ac7549
 Description:  This package contains the small resolveip utility which can be used by scripts to turn host names into numeric IP addresses. It supports IPv4 and IPv6 resolving and has a configurable timeout to guarantee a certain maximum runtime in case of slow or defunct DNS servers.
 Provides: resolveip-any
 
@@ -6924,8 +6924,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: rssileds_4_mipsel_24kc.ipk
-Size: 4029
-SHA256sum: 450e51ff6a46ef0437d9d54ed17f6e221ec87def12552cd3c47de40bd6126d21
+Size: 4027
+SHA256sum: 7671881b85f2dd54e7a9507199cfac12182a1da2862aafeb27289e0866c4a547
 Description:  A small process written in C to update the signal-strength indicator LEDs
 Provides: rssileds-any
 
@@ -7424,8 +7424,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: spidev-test_6.12.122-r1_mipsel_24kc.ipk
-Size: 5608
-SHA256sum: d3dde7921461ae09604dd4267b74146531983ba488ece9881e0ee64a3d4cc547
+Size: 5606
+SHA256sum: 075ed02634867040e33e15778a7cadf6f920e24450f5248e0f704ce6d8414a19
 Description:  SPI testing utility.
 Provides: spidev-test-any
 URL: http://www.kernel.org
@@ -8392,8 +8392,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: tmon_6.12.122-r1_mipsel_24kc.ipk
-Size: 13772
-SHA256sum: aaa15a233f9b7b4cdb224b9bf477ec74986b75000cbbb79efb342ed36dd15fef
+Size: 13768
+SHA256sum: efe461121bb80a202e04b64c3813022b3c811e6bc06b3921d86ea7b1277c2187
 Description:  As hardware vendors cope with the thermal constraints on their products, more and more sensors are added, new cooling capabilities are introduced. To expose such relationship to the userspace, Linux generic thermal layer introduced sysfs entry at /sys/class/thermal with a matrix of symbolic links, trip point bindings, and device instances. To traverse such matrix by hand is not a trivial task. 'TMON' is conceived as a tool to help visualize, tune, and test the complex thermal subsystem.
 Provides: tmon-any
 URL: http://www.kernel.org
@@ -8526,8 +8526,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: ucode-mod-bpf_1_mipsel_24kc.ipk
-Size: 7862
-SHA256sum: 19da9943a7d95b8daca0ea2878dc51b615e0d9d166b3838832e01399c059ea29
+Size: 7854
+SHA256sum: 38e94b74a5a276d0cc0be570135861e047f5d1a78308258dea4f581c0c0c95f2
 Description:  The bpf plugin provides functionality for loading and interacting with eBPF modules. It allows loading full modules and pinned maps/programs and supports interacting with maps and attaching programs as tc classifiers.
 Provides: ucode-mod-bpf-any
 
@@ -8630,8 +8630,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: ucode-mod-pkgen_1_mipsel_24kc.ipk
-Size: 9599
-SHA256sum: 80bc7b30b1753b1d15ff0e8d0ecfff996fd57be9e267c4499dfacece5250d639
+Size: 9595
+SHA256sum: eae48fe585c4131e09e425184162e99bc796dbd8dfdd0b5a879ba044dafbfd50
 Description:  The pkgen module provides functionality for generating cryptographic keys and (self-)signed certificates. It supports exporting PEM/DER format files, as well as PKCS#12 bundle for client cert/key pairs with CA.
 Provides: ucode-mod-pkgen-any
 
@@ -8747,8 +8747,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 30720
 Filename: ucode-mod-uline_8_mipsel_24kc.ipk
-Size: 11214
-SHA256sum: 7bf130158a8622fd6409c6d8acb2a20afc156b68057d8504bb4f0f3542972295
+Size: 11210
+SHA256sum: bc4b55b68fd1b3f93bccaeeafdbdf78324eb72db8cd8747631d960e4a164ed5f
 Description:  This module provides similar functionality as libreadline for ucode, without depending on other libraries like ncurses.
 Provides: ucode-mod-uline-any
 
@@ -8825,8 +8825,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: uencrypt-mbedtls_5_mipsel_24kc.ipk
-Size: 3922
-SHA256sum: 2f66507f29809810c0ff143582e3f2c1925b194bc7f1b806bccbe9fff3ecb172
+Size: 3918
+SHA256sum: ea296e55e05ea84eea35e369e01070ee32bb87149af82913acc98658db173d32
 Description:  This is a small encrypton/decryption program. It defaults to AES-128-CBC, but supports any encryption provided by the crypto library. Even though it can be used for non-critical* regular encryption and decryption operations, it is included here to unencrypt the configuration from mtd on some devices. * Key and IV are exposed on cmdline This variant uses mbedTLS as crypto provider
 Provides: uencrypt-mbedtls-any
 
@@ -8838,8 +8838,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: uencrypt-openssl_5_mipsel_24kc.ipk
-Size: 3626
-SHA256sum: fb9201081113ff79a8e2ad2a53c9b893e9e6f288cd46eae2bd59963362c46336
+Size: 3636
+SHA256sum: 0e4b3098854050008fa5914a367d583074b8579d37ae111d2073783be3cdd5fa
 Description:  This is a small encrypton/decryption program. It defaults to AES-128-CBC, but supports any encryption provided by the crypto library. Even though it can be used for non-critical* regular encryption and decryption operations, it is included here to unencrypt the configuration from mtd on some devices. * Key and IV are exposed on cmdline This variant uses OpenSSL as crypto provider
 Provides: uencrypt-openssl-any
 
@@ -8851,8 +8851,8 @@ Section: utils
 Architecture: mipsel_24kc
 Installed-Size: 20480
 Filename: uencrypt-wolfssl_5_mipsel_24kc.ipk
-Size: 3538
-SHA256sum: 0ab074dac71d045c9ef8e4fc68611c5affebc11c3f00f64ff9dd0fed28450d95
+Size: 3532
+SHA256sum: 426cf5ffb6c23bbd29f1d26b0ec78220c77b1df1e67867e2dd241a3f116032c6
 Description:  This is a small encrypton/decryption program. It defaults to AES-128-CBC, but supports any encryption provided by the crypto library. Even though it can be used for non-critical* regular encryption and decryption operations, it is included here to unencrypt the configuration from mtd on some devices. * Key and IV are exposed on cmdline This variant uses wolfSSL as crypto provider
 Provides: uencrypt-wolfssl-any
 
@@ -8981,8 +8981,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 40960
 Filename: unetmsg_14_mipsel_24kc.ipk
-Size: 7429
-SHA256sum: e57ac0eeafc102019ee8105995188fff88ac2646324c38db1c1a8894ab4c88c7
+Size: 7424
+SHA256sum: f3aae967d65a325820be86476286b0d1b9abf975989d512a04ef6eac3c76d6a2
 Description:  unet network pub/sub message broker
 Provides: unetmsg-any
 
@@ -9008,8 +9008,8 @@ Section: system
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: urandom-seed_3_mipsel_24kc.ipk
-Size: 1594
-SHA256sum: 5354a9164a2f09b20cf0a138b53ec682917812bba5847ec21d59ca494667bafb
+Size: 1595
+SHA256sum: b9afff3311de8fa4ac1f21cdd9cc3a78afef4881eb78ef826b20e91a2726d345
 Description:  /etc/urandom.seed handling for OpenWrt
 Provides: urandom-seed-any
 URL: https://openwrt.org/
@@ -9115,8 +9115,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 9656320
 Filename: valgrind-cachegrind_3.26.0-r1_mipsel_24kc.ipk
-Size: 3678425
-SHA256sum: 2bf51ab0c69e1d91535fc970a4f72409465d41d95360752dba488b69a8772bbf
+Size: 3678442
+SHA256sum: 36ecab39dec8ff9606e179941ab42f3253dcb9bf6d66c1558a4d218488ab2fbd
 Description:  debugging and profiling tools for Linux (cache profiling)
 Provides: valgrind-cachegrind-any
 URL: http://www.valgrind.org
@@ -9129,8 +9129,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10096640
 Filename: valgrind-callgrind_3.26.0-r1_mipsel_24kc.ipk
-Size: 3858786
-SHA256sum: b5e909a8316bcc920e580e6a9609cfd8551504fb0b9d72a3e9cd0ec1bda01283
+Size: 3858788
+SHA256sum: b12cf1f5e12553ad72198b4e92da405ac0c1563ddde9e3f432494791ba85aea6
 Description:  debugging and profiling tools for Linux (callgraph profiling)
 Provides: valgrind-callgrind-any
 URL: http://www.valgrind.org
@@ -9143,8 +9143,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10434560
 Filename: valgrind-drd_3.26.0-r1_mipsel_24kc.ipk
-Size: 3898860
-SHA256sum: 145ffeeb786acbac9009d13f27b444b476e44e52e21bc4304aa9b058ddb8c333
+Size: 3898853
+SHA256sum: 337c34902dc39b754177e79b12bcd4f6ef65176482ab40b2f3830ef5ae6113c5
 Description:  debugging and profiling tools for Linux (thread error detection)
 Provides: valgrind-drd-any
 URL: http://www.valgrind.org
@@ -9157,8 +9157,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 10516480
 Filename: valgrind-helgrind_3.26.0-r1_mipsel_24kc.ipk
-Size: 3971925
-SHA256sum: 06324720d2d656c43e2b4230b22f23e59e61a71ad12704032878737e14374f1b
+Size: 3971956
+SHA256sum: 8b4956df23ecbeec4d9739cc58356573d64994716443461e2420545499abfcad
 Description:  debugging and profiling tools for Linux (thread debugging)
 Provides: valgrind-helgrind-any
 URL: http://www.valgrind.org
@@ -9171,8 +9171,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 9799680
 Filename: valgrind-massif_3.26.0-r1_mipsel_24kc.ipk
-Size: 3715127
-SHA256sum: cccd220a3ec9ab5ab213e0d8e7e12fb8e5f3fd4b022884a7706c055bd26ef77b
+Size: 3715140
+SHA256sum: 602f08510ad27ac64a460aa4dace73044b30d7b9f1a1089400e881df547df988
 Description:  debugging and profiling tools for Linux (heap profiling)
 Provides: valgrind-massif-any
 URL: http://www.valgrind.org
@@ -9185,8 +9185,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 61440
 Filename: valgrind-vgdb_3.26.0-r1_mipsel_24kc.ipk
-Size: 23127
-SHA256sum: 67fb2faa214196b70b107b26b5f21a384eee198242d8946cf2e757d642057a96
+Size: 23131
+SHA256sum: a8c8d947d81c12849220db71473e9a2a5ebb009b71685eea92e7c984ce738cd7
 Description:  debugging and profiling tools for Linux (GDB interface)
 Provides: valgrind-vgdb-any
 URL: http://www.valgrind.org
@@ -9199,8 +9199,8 @@ Section: devel
 Architecture: mipsel_24kc
 Installed-Size: 5150720
 Filename: valgrind_3.26.0-r1_mipsel_24kc.ipk
-Size: 1623186
-SHA256sum: ee2d75c607683b73fde934b7f78d15c91f74ef33fdc57dc661ceffb1f7ba835b
+Size: 1623228
+SHA256sum: 9014b465fba179f62443430f111d1091e7c58f3f515214683a6b3425baf4ea5d
 Description:  Valgrind is an award-winning suite of tools for debugging and profiling Linux programs. With the tools that come with Valgrind, you can automatically detect many memory management and threading bugs, avoiding hours of frustrating bug-hunting, making your programs more stable. You can also perform detailed profiling, to speed up and reduce memory use of your programs.
 Provides: valgrind-any
 URL: http://www.valgrind.org
@@ -9214,7 +9214,7 @@ Architecture: all
 Installed-Size: 10240
 Filename: vti_5_all.ipk
 Size: 1808
-SHA256sum: 8ff6cd84565cb1d80ceebc1dc68467e3a4c1fb242ad354c65500ecdab812167b
+SHA256sum: 37f5963af352a7c381cf2fd5112961013e354b95cbb782663b98e26744b649a1
 Description:  Virtual IPsec Tunnel Interface config support (IPv4 and IPv6) in /etc/config/network.
 Provides: vti-any, vtiv4, vtiv6
 
@@ -9227,7 +9227,7 @@ Architecture: all
 Installed-Size: 10240
 Filename: vxlan_7_all.ipk
 Size: 2260
-SHA256sum: ebe68fda51b3441b0a61160f66092aa1521b6fb47a491628f2f5b176b0b78e38
+SHA256sum: c47a9ba32be82252948ef251594ae00c590a4e8a6ef3190ada5db0d4d57e1d72
 Description:  Virtual eXtensible LAN config support in /etc/config/network.
 Provides: vxlan-any
 
@@ -9696,8 +9696,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 378880
 Filename: wwan_2019.04.29-r6_mipsel_24kc.ipk
-Size: 10007
-SHA256sum: 75b483aa032a9039589d69df45fee5601e43930d09cd63ec57e572fef633e99d
+Size: 10030
+SHA256sum: 278629b03c70b7cc77938dc09b9de540bdc33279fcff3b73edc85a8c53b1d2aa
 Description:  Generic OpenWrt 3G/4G proto handler
 Provides: wwan-any
 
@@ -9751,8 +9751,8 @@ Section: net
 Architecture: all
 Installed-Size: 10240
 Filename: xfrm_5_all.ipk
-Size: 1500
-SHA256sum: ae18145d0bfc3be881a339233fa8cb86136f3ac5f1618c73e88245702c6d424c
+Size: 1502
+SHA256sum: 1db9123c18856d1806c4b022c18868f936e6756bc7052686685499e85d2d6bf1
 Description:  XFRM IPsec Tunnel Interface config support (IPv4 and IPv6) in /etc/config/network.
 Provides: xfrm-any
 
@@ -9764,8 +9764,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 225280
 Filename: zlib-dev_1.3.2-r2_mipsel_24kc.ipk
-Size: 78395
-SHA256sum: e5e82f510f6fa6ce89d54d9f33ed8fec67740e72b767f7cc891bea798bc0a7f7
+Size: 78402
+SHA256sum: 40a68810f6179ef69b1e44796743092916f2b1806d419dcf58e86ac640149d19
 Description:  zlib is a lossless data-compression library. This package includes the development support files.
 Provides: zlib-dev-any
 
@@ -9790,7 +9790,7 @@ Section: system
 Architecture: all
 Installed-Size: 10240
 Filename: zram-swap_32_all.ipk
-Size: 2738
-SHA256sum: a92de0c74f2a15889c56d492f01194985b077ca2e8176f723d9d2229b342b7fa
+Size: 2736
+SHA256sum: ac849702dbc42fa962545db16e3711b4edbdf397aa6f925a01fd001ec5e4d841
 Description:  A script to activate swaping on a compressed zram partition. This could be used to increase the available memory, by using compressed memory.
 Provides: zram-swap-any

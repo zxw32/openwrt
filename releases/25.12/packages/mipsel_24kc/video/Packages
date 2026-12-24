@@ -49,7 +49,7 @@ Architecture: mipsel_24kc
 Installed-Size: 1556480
 Filename: kmscube_2024.11.06~311eaaaa-r1_mipsel_24kc.ipk
 Size: 92952
-SHA256sum: 62516a00d5b7b12fe85b46c89235a531e6ff6ffd9e2770b62ca0b8b14f90976b
+SHA256sum: 0e13326088162b998b438b2c972cebdc105af1a02b47c6361418004148ce7cdf
 Description:  kmscube KMS/DRM/EGL example
 Provides: kmscube-any
 URL: https://www.mesa3d.org
@@ -186,8 +186,8 @@ Section: frameworks
 Architecture: mipsel_24kc
 Installed-Size: 14090240
 Filename: libgtk-demos_4.18.6-r1_mipsel_24kc.ipk
-Size: 8874740
-SHA256sum: 5f6f56590529b97fb4b0aeeb9f63941ac3bc765f29b3b39166037575860e4bec
+Size: 8874707
+SHA256sum: 8fd64116c4ef94de85dd79e82535ab605e268fc87cbe12b630910e7b1349c83d
 Description:  The GTK Project - A free and open-source cross-platform widget toolkit Demo programs which come with the GTK library.
 Provides: libgtk-demos-any
 URL: http://www.gtk.org/
@@ -200,8 +200,8 @@ Section: frameworks
 Architecture: mipsel_24kc
 Installed-Size: 9277440
 Filename: libgtk-utils_4.18.6-r1_mipsel_24kc.ipk
-Size: 3918444
-SHA256sum: da51fc7750f4e826909aeb1f0b7a3234cdcb836f4a6ca2ac939dff56bd49bb6d
+Size: 3918201
+SHA256sum: 31d817bdd6282f46518f93589986c1b7ee5a369f3a31bb80d9e10129df74344a
 Description:  The GTK Project - A free and open-source cross-platform widget toolkit Utility programs which come with the GTK library.
 Provides: libgtk-utils-any
 URL: http://www.gtk.org/
@@ -241,8 +241,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 66078720
 Filename: libmesa-amd_25.2.4-r2_mipsel_24kc.ipk
-Size: 20866730
-SHA256sum: e13276d42b42eafd675cd7e67c8f53f5dc8a72a9d9784af754858a9e578815ec
+Size: 20866590
+SHA256sum: cf6861d7047d63ced7a3db03552f7eb8d3985e094bae0ce47c86e110f6f58b76
 Description:  A collection of drivers for AMD Radeon dedicated GPUs. AMD R300 The R300 driver supports AMD's Radeon R300 GPU series. AMD R600 The R600 driver supports AMD's Radeon HD 2000 GPU series. It's officially supported by AMD. AMD RadeonSI The RadeonSI OpenGL driver supports AMD's Southern Island GPUs and later. It's officially supported by AMD.
 Provides: libmesa, libmesa-amd-any
 URL: https://www.mesa3d.org
@@ -255,8 +255,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 38072320
 Filename: libmesa-etnaviv_25.2.4-r2_mipsel_24kc.ipk
-Size: 14805981
-SHA256sum: 531a290f9a247da3410ef16e09be1664b457684430dfe76d4f48e4ec44836cd0
+Size: 14804734
+SHA256sum: 200bd96a7952c9a26c1069bfe3a8da79fab379da79eaa94e4616623938c920ad
 Description:  The Etnaviv driver supports the Vivante GCxxx series of embedded GPUs. It's a reverse-engineered, community-developed driver, and is not endorsed by Vivante.
 Provides: libmesa, libmesa-etnaviv-any
 URL: https://www.mesa3d.org
@@ -269,8 +269,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 38225920
 Filename: libmesa-llvmpipe_25.2.4-r2_mipsel_24kc.ipk
-Size: 14907893
-SHA256sum: 1703a41e6c05d2714a635ffe16f33d1839580ea68ed1b41a1381c48ae7a9b678
+Size: 14908085
+SHA256sum: 05550091332a5bebc9e4b8a88e20603356cd9e91c8eb56d122b3e878ffa5f442
 Description:  The Gallium LLVMpipe driver is a software rasterizer that uses LLVM to do runtime code generation. Shaders, point/line/triangle rasterization and vertex processing are implemented with LLVM IR which is translated to native CPU machine code. Also, the driver is multithreaded to take advantage of multiple CPU cores (up to 32 at this time). It's the fastest software rasterizer for Mesa.
 Provides: libmesa, libmesa-llvmpipe-any
 URL: https://www.mesa3d.org
@@ -283,8 +283,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 40970240
 Filename: libmesa-nouveau_25.2.4-r2_mipsel_24kc.ipk
-Size: 15685171
-SHA256sum: 5d0accb0de23d5950d847acd21ce6b252db5ea30851f5a2664f748be229fa917
+Size: 15685255
+SHA256sum: a7d342d5d5e2accd26e63a0af3957e794c5f1d14579c6b358da74388f23f0c8d
 Description:  The Nouveau drivers supports a large set of NVIDIA chips, ranging from NV04 found in the Riva TNT card to NVF0 found in the GeForce GTX 780. It's a reverse-engineered, community-developed driver, and is not endorsed by NVIDIA.
 Provides: libmesa, libmesa-nouveau-any
 URL: https://www.mesa3d.org
@@ -297,8 +297,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 37877760
 Filename: libmesa-softpipe_25.2.4-r2_mipsel_24kc.ipk
-Size: 14721263
-SHA256sum: 40d8ea0a0a07d581631fc6537640094f9429286127caec5a2c071e8252d8c7fb
+Size: 14721361
+SHA256sum: 411a9cbfbd7ce359a4b4aa1044d21e6974dd761017bb55287977eee0a465f1e4
 Description:  The Softpipe driver is a reference software rasterizer; it's slow but accurate. It's mostly useful for testing, and on systems that lack support for LLVM.
 Provides: libmesa, libmesa-softpipe-any
 URL: https://www.mesa3d.org
@@ -311,8 +311,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 37949440
 Filename: libmesa-virgl_25.2.4-r2_mipsel_24kc.ipk
-Size: 14769896
-SHA256sum: 988bbe0b6c724e1301d0d687d176cab33a9f28280c87e8644838415674317dc5
+Size: 14769957
+SHA256sum: 00b54a2ce551d1f39f6b16403d8235185df9f86af84427af140e9c4e14cef592
 Description:  VirGL is a virtual 3D GPU for use inside QEMU virtual machines, that allows the guest operating system to use the capabilities of the host GPU to accelerate 3D rendering. The plan is to have a guest GPU that is fully independent of the host GPU.
 Provides: libmesa, libmesa-virgl-any
 URL: https://www.mesa3d.org
@@ -325,8 +325,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 39127040
 Filename: libmesa-zink_25.2.4-r2_mipsel_24kc.ipk
-Size: 15256037
-SHA256sum: f4b2f45c7e0026bcd9ffc714007e1acbc98458813675a8ddb30bf553f0be31c0
+Size: 15255833
+SHA256sum: 8819208aab23060ca8fac176ecfee61089a00b31a978d73fadec57aba9e4f5b7
 Description:  The Zink driver is a Gallium driver that emits Vulkan API calls instead of targeting a specific GPU architecture. This can be used to get full desktop OpenGL support on devices that only support Vulkan.
 Provides: libmesa, libmesa-zink-any
 URL: https://www.mesa3d.org
@@ -436,8 +436,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 13854720
 Filename: libvulkan-imagination_25.2.4-r2_mipsel_24kc.ipk
-Size: 1628192
-SHA256sum: 07af9e6fdb7ead2b4279e609a8cd1d0232206a31130c364475e7125dcff1e715
+Size: 1628152
+SHA256sum: f752a926749e355b5e8d55164b96773d6e0b3d2332b50b8d6750063138e4d8fb
 Description:  PowerVR is a Vulkan driver for Imagination Technologies PowerVR GPUs, starting with those based on the Rogue architecture. The driver is not yet fully conformant so it requires exporting PVR_I_WANT_A_BROKEN_VULKAN_DRIVER=1 to the environment before running any Vulkan content. The following hardware is currently in active development: Product Series B.V.N.C Vulkan Conformant GX6250 Series 6XT 4.40.2.51 1.0 No AXE-1-16M A-Series 33.15.11.3 1.0 No BXS-4-64 B-Series 36.53.104.796 1.0 No
 Provides: libvulkan-imagination-any
 URL: https://www.mesa3d.org
@@ -464,8 +464,8 @@ Section: libs
 Architecture: mipsel_24kc
 Installed-Size: 49776640
 Filename: libvulkan-radeon_25.2.4-r2_mipsel_24kc.ipk
-Size: 13604466
-SHA256sum: 8d958eacf4cc5877fd0da1de375717a8a4410b90bb9342442d79595a18666512
+Size: 13604506
+SHA256sum: 21856e82112a14439b43bf0c3906d55118144bee4e9a6ffebda819b6c783ad0e
 Description:  RADV is a Vulkan driver for AMD GCN/RDNA GPUs.
 Provides: libvulkan-radeon-any
 URL: https://www.mesa3d.org
